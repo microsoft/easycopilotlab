@@ -303,6 +303,9 @@ details.fold .copybox{margin-top:0}
   .nav .inner{padding:0 28px}
 }
 @media (max-width:560px){
+  :is(.pg[data-pg="m8"],.pg[data-pg="m10"],.pg[data-pg="trouble"]) > table:first-of-type,
+  .pg[data-pg="m14"] > table:nth-of-type(2),
+  .pg[data-pg="m16"] > .new > table{overflow-wrap:anywhere}
   .urlcard{flex-wrap:wrap;gap:14px}
   .urlcard .bigbtn{margin-left:0}
 }
@@ -402,7 +405,7 @@ details.fold .copybox{margin-top:0}
   <div><b>5~6시간</b>과정 길이</div>
   <div><b>모듈 17개</b>구성</div>
   <div><b>에이전트 3개</b>만드는 것</div>
-  <div><b>2026년 8월</b>화면 기준</div>
+  <div><b>2026년 11월</b>일부 화면 갱신</div>
 </div>
 
 <h2 id="intro">과정 소개</h2>
@@ -421,7 +424,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>토픽과 도구의 설명</td><td>언제 무엇을 쓸지 오케스트레이터가 이 설명을 보고 고릅니다</td><td>M9~M16</td></tr>
 <tr><td>오케스트레이션 설정</td><td>스스로 판단하게 할지, 정해진 대로만 움직이게 할지 정합니다</td><td>M6</td></tr>
 </table>
-<p>넷 중에서는 지침이 에이전트의 동작을 가장 크게 좌우합니다. 그리고 오케스트레이터는 무엇을 부를지 고를 때 토픽과 도구, 지식 소스에 적어둔 설명을 가장 먼저 봅니다. 어느 하나만 잘해서는 원하는 결과가 나오지 않습니다.</p>
+<p>지침은 에이전트의 행동 방향을 정합니다. 오케스트레이터가 토픽, 도구, 에이전트, 지식 소스를 고를 때는 각 항목의 설명이 가장 중요하고 이름과 입출력 정보도 영향을 줍니다. 어느 하나만 잘해서는 원하는 결과가 나오지 않습니다.</p>
 </div>
 
 <p>네 가지 모두 글로 하는 일입니다. 맥락을 이해하고 정리하는 능력이 그대로 결과물의 품질이 됩니다.</p>
@@ -477,19 +480,19 @@ details.fold .copybox{margin-top:0}
 <table>
 <tr><th>항목</th><th>확인 내용</th></tr>
 <tr><td>Microsoft 365 계정</td><td>로그인 가능</td></tr>
-<tr><td>Microsoft 365 Copilot</td><td><a href="https://m365.cloud.microsoft/">m365.cloud.microsoft</a> 접속 가능</td></tr>
-<tr><td>Copilot Studio</td><td><a href="https://copilotstudio.microsoft.com">copilotstudio.microsoft.com</a> 접속 가능</td></tr>
-<tr><td>Microsoft Teams</td><td>설치 및 로그인 완료</td></tr>
+<tr><td>Microsoft 365 Copilot</td><td><a href="https://m365.cloud.microsoft/">m365.cloud.microsoft</a>에서 에이전트 빌더를 열 수 있고 M3의 파일 업로드를 쓸 수 있음(Microsoft 365 Copilot 라이선스 또는 테넌트 종량제)</td></tr>
+<tr><td>Copilot Studio</td><td><a href="https://copilotstudio.microsoft.com">copilotstudio.microsoft.com</a>의 실습 환경에서 에이전트를 만들고 게시할 수 있음. 평가판만 있으면 테스트까지 가능</td></tr>
+<tr><td>Microsoft Teams</td><td>지원되는 데스크톱 브라우저나 Teams 앱에서 로그인 가능</td></tr>
 <tr><td>Power Automate</td><td><a href="https://make.powerautomate.com">make.powerautomate.com</a> 접속 가능</td></tr>
 <tr><td>클라우드 흐름</td><td>인스턴트 흐름 생성 권한 보유</td></tr>
-<tr><td>AI Builder</td><td>프롬프트 사용 가능</td></tr>
+<tr><td>AI Builder</td><td>프롬프트를 만들 수 있고 Copilot Studio에서 실행할 Copilot Credits가 준비됨</td></tr>
 <tr><td>Teams 채널</td><td>채널 메시지 발송 가능</td></tr>
 <tr><td>OneDrive</td><td>Excel Online 사용 가능</td></tr>
 </table>
 
 <div class="note">
 <span class="t">조직 정책 확인</span>
-<p>Power Automate, AI Builder, Teams 커넥터, OneDrive 사용에 관리자 승인이나 라이선스 확인이 필요한 조직이 있습니다. 과정 시작 전에 미리 점검합니다.</p>
+<p>Power Automate, AI Builder, Teams 커넥터, OneDrive 사용에 관리자 승인이나 라이선스 확인이 필요한 조직이 있습니다. 시작 전에 권한과 라이선스를 점검합니다. M8에서 파일을 올릴 환경은 Dataverse 검색이 켜져 있고 파일 저장 공간이 충분해야 합니다.</p>
 </div>
 
 <h3>실습 파일</h3>
@@ -525,7 +528,7 @@ details.fold .copybox{margin-top:0}
 </section><section class="pg" data-pg="m0"><h2 class="mod" id="m0"><span class="num">M0</span>오늘 만들 에이전트 미리보기</h2>
 <p class="lead">완성된 모습을 먼저 확인하고 실습 파일을 준비합니다.</p>
 
-<p>연차가 며칠 남았는지, 경비처리는 누구에게 하는지, 복지포인트는 어디서 쓰는지. 이런 질문을 하루에 다섯 번 받으면 한 달에 백 번입니다. 오늘 만들 에이전트가 이 질문에 대신 답합니다.</p>
+<p>회사 규정상 연차가 며칠인지, 경비처리는 누구에게 하는지, 복지포인트는 어디서 쓰는지. 이런 질문을 하루에 다섯 번 받으면 한 달에 백 번입니다. 오늘 만들 에이전트가 이 질문에 대신 답합니다.</p>
 
 <p>HR 도우미를 만드는 것으로 시작하지만, 오후에는 여기에 대화 흐름과 외부 앱 연결, 자동화를 붙이고 두 번째 에이전트까지 만듭니다.</p>
 
@@ -556,7 +559,7 @@ details.fold .copybox{margin-top:0}
 <ol class="steps">
 <li><b>성격을 부여합니다</b>질문을 AI 모델에 넘기기 전에 시스템 프롬프트를 먼저 설정합니다. 목적과 태도, 제약을 여기서 정합니다. 오늘 작성할 <a href="#m7">지침</a>이 바로 이 역할을 합니다.</li>
 <li><b>수단을 동원합니다</b>파일 읽기, 웹 검색, 코드 실행, 이미지 생성처럼 답변에 필요한 도구를 호출합니다. AI 모델이 스스로 하는 일이 아니라 오케스트레이터가 판단해 실행하는 일입니다.</li>
-<li><b>맥락을 관리합니다</b>이전 대화 기록을 기억해 "아까 그 파일"과 같은 표현을 이해하고, 사용자의 선호를 반영합니다.</li>
+<li><b>맥락을 관리합니다</b>최근 대화 내용을 참고해 "아까 그 파일" 같은 표현을 이해합니다. 현재 대화의 맥락을 쓰는 것과 선호를 다음 대화까지 저장하는 것은 다릅니다.</li>
 </ol>
 
 <h3>같은 모델, 다른 결과</h3>
@@ -565,7 +568,7 @@ details.fold .copybox{margin-top:0}
 <table>
 <tr><th></th><th>일반 AI 챗봇</th><th>Microsoft 365 Copilot</th><th>오늘 만들 에이전트</th></tr>
 <tr><td>시스템 프롬프트</td><td>범용 어시스턴트</td><td>업무 도우미</td><td>HR 전문 도우미</td></tr>
-<tr><td>접근 데이터</td><td>사용자가 직접 붙여넣은 것</td><td>메일, 파일, 일정, Teams</td><td>사내 규정 문서, Excel</td></tr>
+<tr><td>접근 데이터</td><td>사용자가 직접 붙여넣은 것</td><td>플랜과 Work IQ 설정이 허용하는 범위에서 사용자가 볼 수 있는 메일, 파일, 일정, Teams 콘텐츠</td><td>사내 규정 문서, Excel</td></tr>
 <tr><td>사용 도구</td><td>웹 검색, 코드 실행</td><td>Microsoft Graph</td><td>토픽, 커넥터, 흐름</td></tr>
 <tr><td>결과</td><td>일반적인 답변</td><td>업무 맥락이 반영된 답변</td><td>사내 규정에 맞는 답변</td></tr>
 </table>
@@ -607,7 +610,7 @@ details.fold .copybox{margin-top:0}
 <p>진입 방법은 다음과 같습니다.</p>
 <ol class="steps">
 <li><b>Microsoft 365 Copilot 접속</b>브라우저에서 <code>m365.cloud.microsoft</code>로 들어가거나 Microsoft 365 Copilot 앱을 엽니다.</li>
-<li><b>에이전트 이름 클릭</b>왼쪽 에이전트 목록에서 사용할 에이전트를 고릅니다.</li>
+<li><b>에이전트 이름 클릭</b>왼쪽 목록에서 에이전트를 고릅니다. 보이지 않으면 플러그인(Plugins)에서 찾아 추가하거나 엽니다.</li>
 <li><b>전용 화면에서 대화</b>화면이 전환되면 바로 질문을 시작합니다.</li>
 </ol>
 
@@ -650,15 +653,15 @@ details.fold .copybox{margin-top:0}
 <li>마지막에 종합을 요청하면 여러 에이전트의 결과가 하나로 합쳐집니다</li>
 </ul>
 
-<h3>한 번 만들면 둘 다 됩니다</h3>
-<p>에이전트를 한 번 만들어 게시하면 Immersive와 In-context를 모두 지원합니다. 방식별로 따로 설정하거나 따로 만들 필요가 없습니다.</p>
+<h3>게시한 뒤 사용할 채널을 확인합니다</h3>
+<p>두 방식에 쓸 에이전트를 따로 만들 필요는 없습니다. 다만 Copilot Studio에서 게시한 뒤에는 Microsoft Copilot 채널을 연결하고 사용자에게 접근 권한이 있는지 확인합니다.</p>
 
 <h3>자주 묻는 질문</h3>
 <table>
 <tr><th>질문</th><th>답변</th></tr>
 <tr><td>두 방식 중 어느 쪽이 낫나요?</td><td>상황에 따라 다릅니다. 깊이 있는 대화는 Immersive가, 빠른 조회는 In-context가 편합니다.</td></tr>
-<tr><td>In-context에서도 파일을 붙일 수 있나요?</td><td>가능합니다. <code>@호출</code> 상태에서도 파일 참조가 됩니다.</td></tr>
-<tr><td>모바일에서도 쓸 수 있나요?</td><td>Teams 모바일 앱에서 두 방식 모두 사용할 수 있습니다.</td></tr>
+<tr><td>In-context에서도 파일을 붙일 수 있나요?</td><td><code>@호출</code>만으로 파일 첨부가 보장되지는 않습니다. 사용하는 채널과 에이전트에서 파일 입력을 지원하는지 확인합니다.</td></tr>
+<tr><td>모바일에서도 쓸 수 있나요?</td><td>Teams 모바일에서는 설치 링크를 쓸 수 없습니다. 스토어에서 에이전트를 추가할 수 있는지 확인한 뒤 원하는 호출 방식을 시험합니다.</td></tr>
 </table>
 
 <div class="new"><span class="tag"></span>
@@ -667,7 +670,7 @@ details.fold .copybox{margin-top:0}
 <li>Immersive는 에이전트 전용 화면에서 이어 가는 대화입니다</li>
 <li>In-context는 <code>@호출</code>로 하던 대화 안에서 잠깐 부르는 방식입니다</li>
 <li>여러 에이전트를 번갈아 부르고 마지막에 Copilot이 종합합니다</li>
-<li>한 번 만들어 게시하면 두 방식 모두 자동으로 지원됩니다</li>
+<li>게시 후 사용할 채널과 권한을 확인하고 전용 대화와 채팅 안 호출을 각각 시험합니다</li>
 </ul>
 </div>
 
@@ -692,12 +695,12 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">알아두면 좋습니다</span>
-<p>선언형 에이전트는 Copilot Studio의 에이전트 목록에 나타나지 않습니다. Copilot Studio에만 있는 기능이 필요해지면 그쪽에서 표준 에이전트로 새로 만듭니다. <a href="#m4">M4</a>에서 이 작업을 합니다.</p>
+<p>에이전트 빌더에서 만든 원본은 Microsoft 365 Copilot에서 관리합니다. Copilot Studio 기능이 필요하면 에이전트 빌더에서 복사할 수 있습니다. 이 과정에서는 표준 에이전트를 직접 만들어 봅니다. <a href="#m4">M4</a>에서 이 작업을 합니다.</p>
 </div>
 
 <div class="note">
 <span class="t">여기서도 공유가 됩니다</span>
-<p>에이전트 빌더에서 만든 것은 처음에는 나만 볼 수 있습니다. 만들기를 누른 뒤 공유에서 사람을 더하면 됩니다. 자세한 방법은 <a href="#m3">실습 ③</a>에서 다룹니다.</p>
+<p>에이전트 빌더에서 만든 것은 처음에는 나만 볼 수 있습니다. 만들기를 누른 뒤 공유에서 사람을 더합니다. 상대도 내장 파일 내용을 답변으로 받을 수 있으므로 공유 전에 파일과 민감도 레이블 권한을 확인합니다. 자세한 방법은 <a href="#m3">실습 ③</a>에서 다룹니다.</p>
 <p>다만 여기서 하는 공유는 사람에게 직접 열어 주는 방식입니다. Teams나 웹사이트 같은 여러 창구로 내보내려면 Copilot Studio가 필요합니다. <a href="#m11">M11</a>에서 다룹니다.</p>
 </div>
 
@@ -716,9 +719,9 @@ details.fold .copybox{margin-top:0}
 <li>Microsoft 365 Copilot 앱</li>
 </ul>
 
-<p>왼쪽 <strong>에이전트</strong> 아래에서 <strong>새 에이전트</strong>를 선택합니다.</p>
-<img loading="lazy" decoding="async" class="shot" src="ecl-shots/m03-01-new-agent.png" alt="Copilot 왼쪽 메뉴에서 새 에이전트를 선택하는 화면" style="max-width:1090px" width="2292" height="1338">
-<p class="cap">왼쪽 에이전트 목록 아래에 있습니다</p>
+<p>왼쪽에서 <strong>에이전트</strong> 메뉴를 열고 <strong>새 에이전트</strong>를 선택합니다.</p>
+<img loading="lazy" decoding="async" class="shot" src="ecl-shots/m03-agents-menu-new.png" alt="에이전트 메뉴의 새 에이전트와 추가 에이전트 및 플러그인 항목" data-captured="2026-11-19" style="max-width:240px" width="240" height="78">
+<p class="cap">직접 만들 때는 ‘새 에이전트’를 선택합니다. 바로 아래 항목은 기존 에이전트를 찾는 메뉴입니다.</p>
 
 <h4>2단계. 설명으로 만들어 보기</h4>
 <p>에이전트 빌더가 열리면 입력창이 먼저 보입니다. 만들고 싶은 것을 평소 말하듯 적으면 됩니다.</p>
@@ -822,7 +825,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>모델</td><td>빠르게 답할지 오래 생각할지 정합니다. 쓰는 사람이 바꿀 수 있습니다</td><td></td></tr>
 <tr><td>설명</td><td>이 에이전트를 언제 부를지 판단하는 근거입니다. 짧고 분명하게 씁니다</td><td>1,000자</td></tr>
 <tr><td>안내(지침)</td><td>역할과 범위, 태도를 정합니다</td><td>8,000자</td></tr>
-<tr><td>지식</td><td>답변의 근거가 될 자료를 붙입니다</td><td>웹사이트, SharePoint, 파일을 합쳐 20개</td></tr>
+<tr><td>지식</td><td>답변의 근거가 될 자료를 붙입니다</td><td>종류별 한도: 공개 웹 주소 4개, SharePoint 파일 100개, OneDrive 파일 50개, 직접 올린 파일 20개</td></tr>
 <tr><td>기능</td><td>문서와 차트 만들기, 이미지 만들기를 켭니다</td><td></td></tr>
 <tr><td>추천 프롬프트</td><td>처음 여는 사람에게 예시 질문을 보여 줍니다</td><td></td></tr>
 </table>
@@ -876,7 +879,7 @@ details.fold .copybox{margin-top:0}
 <p>저장하고 <strong>새 대화를 시작한 뒤</strong> 아까와 같은 질문을 다시 던집니다.</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m03-11-new-chat.png" alt="사용해 보기 화면에서 새 채팅을 시작하는 위치" style="max-width:1090px" width="2292" height="1338">
-<p class="cap">오른쪽 위 새 채팅을 눌러야 바뀐 지침이 적용된 대화가 시작됩니다</p>
+<p class="cap">새 채팅을 누르면 앞 대화의 영향을 받지 않고 바뀐 지침을 시험할 수 있습니다</p>
 
 <div class="new"><span class="tag"></span>
 <div class="note">
@@ -911,13 +914,13 @@ details.fold .copybox{margin-top:0}
 <table>
 <tr><th>영역</th><th>붙이는 것</th></tr>
 <tr><td>지식</td><td>내가 하나씩 고른 파일과 사이트입니다. 오늘 실습 파일이 여기 들어갑니다</td></tr>
-<tr><td>회사 콘텐츠</td><td>내 OneDrive와 메일, Teams 대화 전체를 토글 하나로 열어 줍니다</td></tr>
+<tr><td>회사 콘텐츠</td><td>라이선스에 따라 파일, 메일, Teams 대화를 원본별로 선택합니다. 공유해도 다른 사람이 내 메일을 볼 수는 없습니다</td></tr>
 </table>
 
 <div class="note">
 <span class="t">회사 콘텐츠는 꺼 두고 시작합니다</span>
 <p>클라우드 파일이 켜진 채로 만들어지는 경우가 있습니다. 이름 옆에 <strong>모두 검색</strong> 표시가 붙어 있으면 켜진 상태입니다.</p>
-<p>켜 두면 내 OneDrive 파일이나 메일 전체가 답변 근거에 들어갑니다. 실습에서는 업로드한 문서 다섯 개만 근거로 삼아야 모두 같은 결과를 보게 되므로, 시작 전에 전부 끕니다. 화면을 공유하는 자리라면 내 파일 이름이 인용으로 노출되는 것도 막을 수 있습니다.</p>
+<p>실습에서는 회사 콘텐츠를 끄고 올린 문서 다섯 개를 지식으로 지정합니다. 그래도 모델이 일반 지식으로 답할 수 있으니 인용한 문서를 열어 확인합니다. 화면을 공유하는 자리라면 내 파일 이름이 인용으로 노출되는 것도 막을 수 있습니다.</p>
 </div>
 
 <p><strong>지식 추가</strong>를 누르면 검색창이 열립니다. 로컬 파일을 올리려면 오른쪽 <strong>클립 아이콘</strong>을 누릅니다.</p>
@@ -987,7 +990,7 @@ details.fold .copybox{margin-top:0}
 <div class="note">
 <span class="t">지금은 나만 쓸 수 있습니다</span>
 <p>화면에 <strong>이 에이전트는 현재 개인 및 사용자에게만 제공됩니다</strong>라고 나옵니다. 만든 사람 외에는 보이지 않는다는 뜻입니다. 오늘은 혼자 실습하므로 그대로 두고 <strong>에이전트로 이동</strong>을 누릅니다.</p>
-<p>위에 붙은 <code>General \ All Employees</code>는 민감도 레이블입니다. 올린 파일에 적용된 것 중 가장 높은 수준을 표시합니다.</p>
+<p>위에 붙은 <code>General \ All Employees</code>는 민감도 레이블입니다. 내장 파일 중 우선순위가 가장 높은 레이블과 조직의 기본 레이블을 비교해 더 높은 쪽을 적용합니다.</p>
 </div>
 
 <h4>2단계. Immersive로 대화</h4>
@@ -1021,7 +1024,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>정보</td><td>설명과 만든 사람을 봅니다</td></tr>
 <tr><td>에이전트 공유</td><td>공유 대화상자를 엽니다</td></tr>
 <tr><td>편집</td><td>구성 화면으로 돌아가 지침과 지식을 고칩니다</td></tr>
-<tr><td>제거</td><td>에이전트를 지웁니다. 되돌릴 수 없습니다</td></tr>
+<tr><td>제거</td><td>내 목록에서 에이전트를 제거합니다. 원본을 삭제하려면 소유자가 빌더에서 삭제를 선택해야 합니다</td></tr>
 </table>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m03-18-share-dialog.png" alt="공유 대화상자" style="max-width:1090px" width="2292" height="1338">
@@ -1034,7 +1037,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>채팅<br><span class="sm">Can chat</span></td><td>대화만 합니다</td></tr>
 </table>
 
-<p><strong>채팅 액세스를 위한 조직 전체 공유</strong>를 켜면 같은 회사 사람이 에이전트 스토어에서 찾아 쓸 수 있습니다. <strong>채팅 링크 복사</strong>로 링크를 보내도 됩니다.</p>
+<p><strong>채팅 액세스를 위한 조직 전체 공유</strong>를 켜면 조직 구성원에게 채팅 권한이 생깁니다. 조직 스토어에 게시하려면 별도로 제출해 관리자 승인을 받습니다. <strong>채팅 링크 복사</strong>로 링크를 보내도 됩니다.</p>
 
 <div class="note">
 <span class="t">그룹은 편집 권한을 줄 수 없습니다</span>
@@ -1283,11 +1286,11 @@ details.fold .copybox{margin-top:0}
 <p class="lead">Copilot Studio에서 표준 에이전트를 처음부터 만들고 오전에 쓴 지침을 옮겨 심습니다.</p>
 
 <h3>두 도구의 차이</h3>
-<p>에이전트 빌더와 Copilot Studio는 같은 에이전트를 다루는 서로 다른 편집 도구입니다. 에이전트가 바뀌는 것이 아니라 다룰 수 있는 범위가 넓어집니다.</p>
+<p>에이전트 빌더와 Copilot Studio는 별도 제작 도구입니다. Studio에 복사해도 빌더 원본은 그대로 남고 이후 변경 사항은 서로 동기화되지 않습니다.</p>
 
 <table>
 <tr><th></th><th>에이전트 빌더</th><th>Copilot Studio</th></tr>
-<tr><td>지식 소스</td><td>웹사이트, SharePoint, OneDrive, 파일 업로드</td><td>여기에 Dataverse, 커넥터 기반 사내 데이터 추가</td></tr>
+<tr><td>지식 소스</td><td>웹사이트, 파일, SharePoint, OneDrive, 관리자가 허용한 Copilot 커넥터 등</td><td>Dataverse 테이블, 실시간 지식 커넥터 등도 직접 구성</td></tr>
 <tr><td>도구</td><td>이미지 생성, 코드 인터프리터</td><td>토픽, 커넥터, 에이전트 흐름, 멀티에이전트, 트리거</td></tr>
 </table>
 
@@ -1298,7 +1301,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>웹사이트나 SharePoint 문서 기반 FAQ</td><td>충분</td><td></td></tr>
 <tr><td>이미지 생성, 데이터 분석</td><td>충분</td><td></td></tr>
 <tr><td>토픽, 커넥터, 흐름, 멀티에이전트</td><td></td><td>필요</td></tr>
-<tr><td>사내 시스템 연동</td><td></td><td>필요</td></tr>
+<tr><td>사내 시스템에서 작업을 실행하는 커넥터나 흐름 제작</td><td></td><td>필요</td></tr>
 </table>
 
 <div class="new"><span class="tag"></span>
@@ -1322,25 +1325,25 @@ details.fold .copybox{margin-top:0}
 <tr><td>기본(Default)</td><td>테넌트마다 하나씩 자동으로 만들어지고 모두가 함께 씁니다. 시험 삼아 만들어 보는 자리이며 실제 업무용으로는 권장하지 않습니다</td></tr>
 <tr><td>프로덕션</td><td>실제로 쓰는 에이전트를 두는 자리입니다</td></tr>
 <tr><td>샌드박스</td><td>개발과 테스트용입니다. 복사와 초기화를 할 수 있습니다</td></tr>
-<tr><td>평가판(Trial)</td><td>짧게 써보는 용도이며 30일 뒤 사라집니다</td></tr>
+<tr><td>평가판(Trial)</td><td>표준 평가판은 기본 30일이고 연장할 수 있습니다. 구독형 평가판은 구독 기간을 따릅니다</td></tr>
 </table>
 
 <h4>두 가지 역할</h4>
 <table>
 <tr><th>역할</th><th>할 수 있는 일</th></tr>
 <tr><td>환경 제작자</td><td>앱, 에이전트, 흐름, 연결을 만듭니다. 실습에 필요한 역할입니다</td></tr>
-<tr><td>환경 관리자</td><td>여기에 더해 사용자 추가, 데이터베이스 준비, DLP 정책 설정을 합니다</td></tr>
+<tr><td>환경 관리자</td><td>환경 역할을 할당하고 데이터베이스를 준비합니다. Dataverse가 있는 환경의 데이터 정책은 시스템 관리자가 설정합니다</td></tr>
 </table>
 
 <div class="note">
 <span class="t">환경은 Copilot Studio에서 만들지 않습니다</span>
 <p>고르기만 할 뿐, 새 환경을 만드는 곳은 <strong>Power Platform 관리 센터</strong>입니다. 만들 권한도 따로 필요합니다.</p>
-<p><strong>기본 환경</strong>은 테넌트를 만들 때 함께 준비됩니다. 따로 지정하지 않으면 만드는 것이 모두 여기에 들어갑니다. 실습은 기본 환경으로 해도 됩니다.</p>
+<p><strong>기본 환경</strong>은 테넌트를 만들 때 함께 준비됩니다. 조직에서 환경 라우팅을 켰다면 개인 개발 환경이 먼저 열릴 수 있습니다. 만들기 전에 강사가 지정한 환경인지 확인합니다.</p>
 </div>
 
 <div class="note">
 <span class="t">커넥터가 막히는 이유</span>
-<p>오후 실습에서 커넥터가 보이지 않거나 연결이 거부되면 환경에 걸린 DLP 정책 때문인 경우가 많습니다. 이 정책은 환경 관리자가 정하며, 어떤 커넥터를 함께 쓸 수 있는지를 제한합니다. 실습 전에 관리자에게 확인해 두면 좋습니다.</p>
+<p>오후 실습에서 커넥터가 보이지 않거나 연결이 거부되면 환경에 걸린 DLP 정책 때문인 경우가 많습니다. 커넥터 조합은 테넌트 정책과 환경 정책의 적용을 받습니다. 환경에 Dataverse가 있으면 환경 정책 변경에는 시스템 관리자 역할이 필요합니다. 실습 전에 관리자에게 확인해 두면 좋습니다.</p>
 </div>
 
 </div>
@@ -1348,19 +1351,23 @@ details.fold .copybox{margin-top:0}
 <h3>실습 ① 표준 화면으로 들어가기</h3>
 
 <div class="new"><span class="tag"></span>
-<p>Copilot Studio에 접속하면 <strong>New experience</strong>라고 부르는 새 화면이 먼저 뜹니다. 최근에 나온 방식이라 만드는 순서도 화면 구성도 다릅니다.</p>
+<p>홈 화면은 세션에 따라 다를 수 있습니다. <strong>New experience</strong> 토글이 없더라도 표준 에이전트를 만들 수 있습니다.</p>
 <p>오늘은 토픽과 흐름을 직접 짜 보는 것이 목적이라 <strong>표준 화면</strong>으로 진행합니다. 오늘 실습에 나오는 메뉴는 대부분 이쪽에만 있습니다.</p>
 </div>
 
 <h4>1단계. 접속</h4>
-<p><a href="https://copilotstudio.microsoft.com">copilotstudio.microsoft.com</a>에 접속합니다. 가운데 큰 카드 두 개에 <strong>GitHub Copilot</strong> 표시가 붙어 있는 화면이 나옵니다.</p>
-<img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-01-studio-home.png" alt="New experience가 켜진 Copilot Studio 첫 화면" style="max-width:909px" width="1912" height="948">
-<p class="cap">오른쪽 위에 <strong>New experience</strong> 토글이 있습니다</p>
+<p><a href="https://copilotstudio.microsoft.com">copilotstudio.microsoft.com</a>에 접속합니다. 아래는 11월 19일에 확인한 한국어 미리 보기 홈입니다. 예전 화면에 있던 ‘GitHub Copilot’ 표시가 없어도 실습을 시작할 수 있습니다.</p>
+<img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-preview-home-cards.png" alt="Copilot Studio 미리 보기 홈의 에이전트, 워크플로, 앱(미리 보기) 카드" data-captured="2026-11-19" style="max-width:736px" width="736" height="267">
+<p class="cap">홈 상단의 ‘에이전트’ 카드와 ‘다른 빌드 방법’에 있는 ‘에이전트(표준)’는 다른 선택지입니다. 이 실습에서는 표준 에이전트를 사용합니다.</p>
 
-<h4>2단계. New experience 토글 끄기</h4>
-<p>오른쪽 위의 <strong>New experience</strong> 토글을 눌러 <strong>끕니다.</strong></p>
+<h4>2단계. 클래식 화면 열기</h4>
+<p>홈 왼쪽 아래에서 <strong>… → 클래식 환경 열기</strong>를 선택합니다. 영문 화면에서는 <strong>Open classic experience</strong>입니다.</p>
+<img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-preview-classic-menu.png" alt="더 보기 메뉴의 솔루션과 클래식 환경 열기 항목" data-captured="2026-11-19" style="max-width:283px" width="283" height="66">
+<p class="cap">‘클래식 환경 열기’는 제작 화면을 바꿉니다. 기존 에이전트의 종류는 바뀌지 않습니다.</p>
+<img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-classic-skip-feedback.png" alt="클래식 화면으로 이동할 때 보이는 피드백 건너뛰기와 피드백 공유 버튼" data-captured="2026-11-19" style="max-width:225px" width="225" height="32">
+<p class="cap">의견을 묻는 창이 뜨면 ‘피드백 건너뛰기’를 선택해 클래식 홈으로 이동합니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m05-newexp.jpeg" alt="화면 오른쪽 위의 New experience 토글" style="max-width:363px" width="363" height="118">
-<p class="cap">켜면 새 화면, 끄면 표준 화면입니다</p>
+<p class="cap">이전 홈에서는 오른쪽 위에 ‘New experience’ 스위치가 있습니다. 이 화면을 쓰는 경우에는 스위치를 끄면 됩니다.</p>
 
 <p>왼쪽 메뉴가 <strong>홈, 에이전트, 흐름, 도구</strong>로 바뀌면 제대로 넘어온 것입니다.</p>
 
@@ -1368,8 +1375,8 @@ details.fold .copybox{margin-top:0}
 
 <div class="note key">
 <span class="t">오늘 하루 지켜야 할 한 가지</span>
-<p>이 토글은 <strong>끈 채로</strong> 진행합니다. 새로 고침하거나 다시 접속하면 <strong>다시 켜져 있을 수 있습니다.</strong></p>
-<p>실습 중 화면이 교재와 달라 보이면 먼저 이 토글부터 확인합니다.</p>
+<p>이 실습은 <strong>클래식 화면</strong>에서 진행합니다. 화면 선택은 <strong>현재 세션에만 적용됩니다.</strong></p>
+<p>화면이 다르면 환경과 에이전트 이름을 확인한 뒤 홈의 … 메뉴에서 클래식 화면을 다시 엽니다.</p>
 </div>
 
 <h4>3단계. 환경 확인</h4>
@@ -1402,11 +1409,11 @@ details.fold .copybox{margin-top:0}
 
 <p>살펴보기가 열리면 <strong>솔루션</strong>을 고릅니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m04-1_sol-menu.png" alt="살펴보기 메뉴에서 솔루션 선택" style="max-width:1090px" width="2292" height="1338">
-<p class="cap">살펴보기 첫 줄에 있습니다</p>
+<p class="cap">메뉴에서 ‘솔루션’을 찾습니다. 표시 순서는 화면에 따라 다릅니다.</p>
 
 <p>솔루션 목록이 열립니다. 위쪽 <strong>새 솔루션</strong>을 누릅니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m04-1_sol-list.png" alt="솔루션 목록과 새 솔루션 버튼" style="max-width:1090px" width="2292" height="1338">
-<p class="cap">처음에는 기본 솔루션 두 개만 있습니다</p>
+<p class="cap">이 예시에는 기본 솔루션 두 개가 보입니다. 실습 환경에는 다른 솔루션도 있을 수 있습니다</p>
 
 <h4>2단계. 이름 넣고 만들기</h4>
 <p>오른쪽에 입력 창이 열립니다. 표시 이름을 넣으면 이름이 따라 채워집니다. 게시자와 버전은 기본값을 그대로 두고 <strong>만들기</strong>를 누릅니다.</p>
@@ -1425,27 +1432,29 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">복사 기능은 쓰지 않습니다</span>
-<p>에이전트 빌더의 <strong>&hellip;</strong> 메뉴에 <strong>Copilot Studio에 복사</strong>가 있습니다. 다만 이렇게 넘긴 에이전트는 <strong>GitHub Copilot 하네스</strong>로 들어갑니다. 오늘 실습하는 표준 하네스와 화면도 구성도 다르고, <a href="#m5">M5</a>에서 보듯 하네스는 만든 뒤에 바꿀 수 없습니다.</p>
+<p>에이전트 빌더의 <strong>&hellip;</strong> 메뉴에 <strong>Copilot Studio에 복사</strong>가 있습니다. 복사하면 선택한 환경에 <strong>별도 에이전트</strong>가 생깁니다. 직접 올린 파일은 다시 올려야 합니다. 이 실습은 <a href="#m5">M5</a>에서 다룰 표준 하네스를 직접 선택해 시작합니다.</p>
 <p>그래서 이 과정에서는 복사하지 않고 Copilot Studio에서 처음부터 만듭니다.</p>
 </div>
 
 <details class="fold">
-<summary>토글을 끄지 않고 만드는 방법<span class="use">참고</span></summary>
+<summary>홈에서 표준 에이전트를 바로 만드는 방법<span class="use">참고</span></summary>
 <div class="in">
-<p>토글을 켜 둔 채로도 표준 에이전트를 하나 만들 수 있습니다. 홈 화면 맨 아래 <strong>다른 빌드 방법</strong>을 누르면 카드 두 개가 나옵니다.</p>
-<img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-02-other-ways-standard.png" alt="에이전트(표준)와 에이전트 흐름 두 카드가 놓인 화면" style="max-width:909px" width="1912" height="948">
-<p class="cap">왼쪽 <strong>에이전트</strong> 카드에 <strong>표준</strong> 표시가 붙어 있습니다</p>
+<p>클래식 홈으로 전환하지 않고 표준 에이전트를 만드는 경로도 있습니다. 미리 보기 홈의 세 카드 아래에서 <strong>다른 빌드 방법</strong>을 선택합니다.</p>
+<img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-preview-other-ways.png" alt="미리 보기 홈의 다른 빌드 방법 버튼" data-captured="2026-11-19" style="max-width:736px" width="736" height="112">
+<p class="cap">이 버튼은 만들 수 있는 항목을 보여 줍니다. 이 단계에서는 아직 에이전트가 생기지 않습니다.</p>
+<img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-preview-standard-choices.png" alt="표준 표시가 붙은 에이전트와 에이전트 흐름이 세로로 놓인 목록" data-captured="2026-11-19" style="max-width:736px" width="736" height="199">
+<p class="cap">‘표준’ 표시가 붙은 항목 중 ‘에이전트’를 선택합니다. 11월 19일에 확인한 환경에서는 라이선스를 확인할 수 없다는 안내와 함께 두 항목이 비활성 상태였습니다.</p>
 
-<p>누르면 <strong>에이전트 이름 지정</strong> 창이 바로 뜹니다.</p>
+<p>아래는 이전 실습에서 열린 <strong>에이전트 이름 지정</strong> 창입니다. 항목을 선택할 수 없다면 강사에게 실습 환경과 제작 권한을 확인하세요.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-11-name-dialog-direct.png" alt="다른 빌드 방법에서 바로 뜬 에이전트 이름 지정 대화상자" style="max-width:1090px" width="2292" height="1338">
 <p class="cap">아래 2단계와 같은 창입니다</p>
 
-<p>다만 이 방법은 에이전트만 만들고 화면은 새 방식 그대로입니다. 오늘은 토픽과 흐름을 계속 오가야 하므로 토글을 끄고 진행합니다.</p>
+<p>다만 이 방법은 에이전트만 만들고 화면은 새 방식 그대로입니다. 오늘은 토픽과 흐름을 계속 오가므로 클래식 화면에서 진행합니다.</p>
 </div>
 </details>
 
 <h4>1단계. 에이전트 카드 누르기</h4>
-<p>솔루션을 만들었으면 화면 위쪽의 <strong>Copilot Studio</strong> 글자를 눌러 첫 화면으로 돌아갑니다. 가운데에 <strong>무엇을 빌드하시겠습니까?</strong>가 보입니다.그 아래 <strong>처음부터 빌드 시작</strong> 줄에서 맨 왼쪽 <strong>에이전트</strong> 카드를 누릅니다.</p>
+<p>솔루션을 만들었으면 화면 위쪽의 <strong>Copilot Studio</strong>를 눌러 클래식 홈으로 돌아갑니다. 아래 그림과 같은 홈에서는 <strong>처음부터 빌드 시작 → 에이전트</strong>를 선택합니다. ‘고객용 에이전트’와 ‘직원용 에이전트’가 따로 보이면 강사에게 이 실습에서 사용할 항목을 확인하세요.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-03-build-agent.png" alt="표준 홈 화면의 처음부터 빌드 시작에서 에이전트 카드" style="max-width:1090px" width="2292" height="1338">
 <p class="cap">웹 사이트, Microsoft Teams 등에서 질문에 답변하고 작업을 수행합니다라고 적힌 카드입니다</p>
 
@@ -1477,7 +1486,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>스키마 이름</td><td>자동으로 채워짐</td><td>내부에서 이 에이전트를 가리키는 고유 이름입니다</td></tr>
 </table>
 
-<p>솔루션은 처음에 <strong>Common Data Services Default Solution</strong>으로 되어 있습니다. 오른쪽 화살표를 눌러 실습 ②에서 만든 솔루션으로 바꿉니다.</p>
+<p>아래 예시의 초기값은 <strong>Common Data Services Default Solution</strong>입니다. 선호하는 솔루션을 지정했다면 다른 이름이 보일 수 있습니다. 오른쪽 화살표를 눌러 실습 ②에서 만든 솔루션으로 바꿉니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m04-06-solution-default.jpeg" alt="솔루션이 기본값이고 스키마 이름 접두사가 cr56a_인 상태" style="max-width:406px" width="854" height="275">
 <p class="cap">바꾸기 전. 스키마 이름 접두사가 <code>cr56a_</code>입니다</p>
 
@@ -1486,7 +1495,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">접두사가 왜 바뀌나요</span>
-<p>스키마 이름 앞에 붙는 짧은 글자는 그 솔루션을 만든 <strong>게시자</strong>를 나타냅니다. 솔루션마다 게시자가 다르므로 솔루션을 바꾸면 접두사도 따라 바뀝니다. 실습에서는 자동으로 채워진 값을 그대로 두면 됩니다.</p>
+<p>스키마 이름 앞에 붙는 짧은 글자는 그 솔루션을 만든 <strong>게시자</strong>를 나타냅니다. 새로 고른 솔루션의 게시자 접두사가 다를 때만 스키마 이름의 접두사도 달라집니다. 실습에서는 자동으로 채워진 값을 그대로 두면 됩니다.</p>
 </div>
 
 <div class="note">
@@ -1575,7 +1584,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>도구</td><td>손발</td><td>실제로 수행하는 행동</td><td>M9~M16</td></tr>
 </table>
 
-<p>오케스트레이터와 지침, 지식을 제외한 나머지는 모두 도구입니다. 토픽, 커넥터, 에이전트 흐름, AI 프롬프트, 멀티에이전트, 트리거가 여기에 해당하며 오후 시간의 대부분을 차지합니다.</p>
+<p>커넥터 동작, 에이전트 흐름, 프롬프트는 도구로 붙일 수 있습니다. 토픽과 연결된 에이전트는 별도로 선택하는 대상이고 이벤트 트리거는 작업을 시작하는 조건입니다.</p>
 
 <h3>화면 구조</h3>
 <p>Copilot Studio는 두 층으로 나뉩니다. <strong>왼쪽 메뉴</strong>는 내가 가진 것 전체를 보는 자리이고, <strong>에이전트를 열면 나오는 탭</strong>은 그 에이전트 하나를 다루는 자리입니다.</p>
@@ -1601,8 +1610,8 @@ details.fold .copybox{margin-top:0}
 <tr><td>개요</td><td>에이전트의 첫 화면입니다. 이름과 설명, 모델, 지침을 여기서 다룹니다</td><td>지침, 오케스트레이터</td><td>M6, M7</td></tr>
 <tr><td>참조 자료</td><td>답변의 근거가 될 자료를 연결합니다</td><td>지식</td><td>M8</td></tr>
 <tr><td>도구</td><td>이 에이전트에 붙인 도구를 보고 추가합니다</td><td>도구</td><td>M12, M13</td></tr>
-<tr><td>에이전트</td><td>연결된 다른 에이전트를 보고 추가합니다</td><td>도구</td><td>M15</td></tr>
-<tr><td>토픽</td><td>정해진 대화 흐름을 만들고 관리합니다</td><td>도구</td><td>M10</td></tr>
+<tr><td>에이전트</td><td>연결된 다른 에이전트를 보고 추가합니다</td><td>에이전트</td><td>M15</td></tr>
+<tr><td>토픽</td><td>정해진 대화 흐름을 만들고 관리합니다</td><td>토픽</td><td>M10</td></tr>
 <tr><td>활동</td><td>한 번의 대화에서 무엇을 입력받고 어떻게 판단해 무엇을 내놓았는지 그림으로 보여줍니다</td><td></td><td>M10부터</td></tr>
 <tr><td>평가</td><td>질문과 기대하는 답을 미리 등록해 두고 답변 품질을 확인합니다</td><td></td><td>다루지 않음</td></tr>
 <tr><td>모니터</td><td>실제 사용량과 성능을 봅니다</td><td></td><td>다루지 않음</td></tr>
@@ -1675,14 +1684,14 @@ details.fold .copybox{margin-top:0}
 <table>
 <tr><th>하네스</th><th>특징</th><th>이 과정</th></tr>
 <tr><td>표준</td><td>토픽과 흐름으로 대화를 설계합니다</td><td>사용</td></tr>
-<tr><td>GitHub Copilot</td><td>자연어 지시로 만듭니다. 홈 화면의 큰 카드가 이에 해당합니다</td><td>다루지 않음</td></tr>
+<tr><td>Microsoft Copilot</td><td>여러 단계의 추론과 작업에 적합합니다</td><td>다루지 않음</td></tr><tr><td>Customer Conversation</td><td>음성과 채팅으로 고객 문의를 처리합니다</td><td>다루지 않음</td></tr>
 <tr><td>Copilot 채팅</td><td>Microsoft 365 Copilot Chat을 사내 지식으로 확장합니다</td><td>다루지 않음</td></tr>
 </table>
 
 <div class="new"><span class="tag"></span>
 <div class="note">
-<span class="t">하네스는 나중에 못 바꿉니다</span>
-<p>하네스는 <strong>에이전트를 만들 때 정해집니다.</strong> 이미 만든 에이전트를 표준과 GitHub Copilot 사이에서 옮길 수는 없습니다. 바꾸려면 새로 만들어야 합니다.</p>
+<span class="t">표준 에이전트의 업그레이드는 복사 방식입니다</span>
+<p>하네스는 <strong>에이전트를 만들 때 정해집니다.</strong> 표준 에이전트는 업그레이드(프리뷰)로 Microsoft Copilot 하네스에 복사할 수 있습니다. 원본은 유지되며 지식 소스 등 옮겨지지 않는 항목은 다시 설정합니다.</p>
 </div>
 
 <div class="note">
@@ -1698,7 +1707,7 @@ details.fold .copybox{margin-top:0}
 </div>
 </div>
 
-<p>과정 이후 직접 접속했을 때 화면이 다르게 보인다면 하네스가 다른 것입니다. <a href="#m4">M4</a>에서 한 대로 홈 화면 아래쪽의 <strong>다른 빌드 방법</strong>에서 <strong>에이전트(표준)</strong>를 고르면 이 과정과 같은 화면으로 들어갑니다.</p>
+<p>화면만 보고 하네스를 단정하지 말고 어떤 에이전트를 열었는지 확인합니다. <a href="#m4">M4</a>에서 한 대로 홈 화면 아래쪽의 <strong>다른 빌드 방법</strong>에서 <strong>에이전트(표준)</strong>를 고르면 이 과정과 같은 화면으로 들어갑니다.</p>
 
 <div class="new"><span class="tag"></span>
 <h4>표준 하네스로 만드는 네 가지 방법</h4>
@@ -1711,9 +1720,9 @@ details.fold .copybox{margin-top:0}
 <tr><td>빈 에이전트</td><td>이름만 정해 두고 나머지를 직접 채웁니다. M4에서 한 방식입니다</td></tr>
 </table>
 
-<p>홈 화면 오른쪽 위의 <strong>New experience</strong> 토글을 끄면 표준 하네스로 들어갑니다. 에이전트 목록에서 기존 에이전트를 열 때는 신경 쓰지 않아도 됩니다.</p>
+<p>홈의 … 메뉴에서 클래식 화면을 엽니다. 아래 그림처럼 <strong>New experience</strong> 토글이 보이는 화면에서는 토글을 꺼도 됩니다. 에이전트 목록에서 기존 에이전트를 열 때는 신경 쓰지 않아도 됩니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m05-newexp.jpeg" alt="새로운 환경 토글" style="max-width:363px" width="363" height="118">
-<p class="cap">켜면 GitHub Copilot 하네스, 끄면 표준 하네스로 만들게 됩니다</p>
+<p class="cap">이전 화면의 전환 스위치입니다. 새 홈에서도 다른 빌드 방법을 선택하면 표준 에이전트를 만들 수 있습니다</p>
 
 <div class="note">
 <span class="t">솔루션을 먼저 정해 둡니다</span>
@@ -1724,8 +1733,8 @@ details.fold .copybox{margin-top:0}
 <div class="new"><span class="tag"></span>
 <h3>정리</h3>
 <ul>
-<li>에이전트는 오케스트레이터, 지침, 지식, 도구 넷으로 이루어집니다</li>
-<li>이 셋을 뺀 나머지는 모두 도구입니다. 오후 시간의 대부분이 여기에 쓰입니다</li>
+<li>이 과정에서는 먼저 오케스트레이터, 지침, 지식, 도구를 살펴봅니다</li>
+<li>오후에는 도구뿐 아니라 토픽, 연결된 에이전트, 이벤트 트리거도 다룹니다</li>
 <li>왼쪽 메뉴는 내가 가진 것 전체, 에이전트 안의 탭은 그 에이전트 하나를 다루는 자리입니다</li>
 <li>지식은 화면에서 <strong>참조 자료</strong>, 분석은 <strong>모니터</strong>로 이름이 바뀌었습니다</li>
 <li>답이 이상할 때는 활동 탭부터 엽니다. 무엇을 골라 어떻게 답했는지 보입니다</li>
@@ -1744,7 +1753,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>오케스트레이터</td><td>그 바깥의 진행을 맡습니다. 도구를 고르고 순서를 정합니다</td></tr>
 </table>
 
-<p>둘은 다릅니다. 모델을 바꾸면 문장의 결이 달라지고, 오케스트레이션 설정을 바꾸면 도구를 고르는 방식이 달라집니다. 이 모듈에서 둘을 차례로 만져 봅니다.</p>
+<p>둘은 다릅니다. 주 모델은 답변 문체뿐 아니라 생성형 오케스트레이션의 판단에도 영향을 줍니다. 오케스트레이션 설정은 도구를 자동으로 고를지 등을 정합니다. 이 모듈에서 둘을 차례로 만져 봅니다.</p>
 </div>
 
 <h3>실습 &#9312; 모델 목록 살펴보기</h3>
@@ -1792,7 +1801,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>오케스트레이션</td><td><strong>예</strong>인지 확인</td><td>에이전트가 참조 자료와 도구 중 알맞은 것을 스스로 골라 쓰게 합니다. 아니요를 고르면 도구는 토픽 안에서 불러 줘야만 실행됩니다</td></tr>
 <tr><td>깊이 추론(프리뷰)</td><td>끄기 그대로</td><td>복잡한 작업에 더 깊게 추론하게 합니다. 응답이 눈에 띄게 느려지고 별도 과금 대상이라 실습에서는 켜지 않습니다</td></tr>
 <tr><td>연결된 에이전트</td><td><strong>켜기</strong>인지 확인</td><td>다른 에이전트가 이 에이전트를 불러 쓸 수 있게 합니다. <a href="#m15">M15</a>에서 필요합니다</td></tr>
-<tr><td>사용 중지된 모델 계속 사용</td><td>끄기 그대로</td><td>없어질 예정인 모델을 30일 더 쓰는 옵션입니다</td></tr>
+<tr><td>사용 중지된 모델 계속 사용</td><td>끄기 그대로</td><td>연장 대상 모델만 자동 업그레이드 후 최대 30일 동안 계속 쓸 수 있습니다</td></tr>
 </table>
 
 <h4>3단계. 응답과 조정</h4>
@@ -1821,7 +1830,7 @@ details.fold .copybox{margin-top:0}
 <div class="note">
 <span class="t">근거 없는 응답 허용하기가 M8과 이어집니다</span>
 <p>지금 이 항목이 켜져 있기 때문에, 참조 자료가 하나도 없는 상태에서도 에이전트가 그럴듯하게 답을 만들어 냅니다. <a href="#m8">M8</a>에서 참조 자료를 붙이기 전과 후를 비교할 때 이 점을 기억해 둡니다.</p>
-<p>끄면 참조 자료나 도구를 쓰지 않은 답은 아예 막히고, 대신 답을 찾지 못했을 때 실행되는 폴백 토픽이 안내 문구를 내보냅니다. 사내 규정만 근거로 답하게 하려는 운영 환경에서는 끄는 쪽을 검토합니다. 다만 오늘은 여러 실습을 이어서 하므로 켜 둔 채로 진행합니다.</p>
+<p>끄면 참조 자료나 도구를 쓰지 않은 답은 아예 막히고, 대신 답을 찾지 못했을 때 실행되는 폴백 토픽이 안내 문구를 내보냅니다. 사내 규정 안내용이라면 끄는 쪽을 검토합니다. 다만 자료나 도구를 쓴 답에는 모델의 일반 지식이 섞일 수 있으므로 인용한 원문도 확인합니다. 다만 오늘은 여러 실습을 이어서 하므로 켜 둔 채로 진행합니다.</p>
 </div>
 </div>
 
@@ -1831,14 +1840,14 @@ details.fold .copybox{margin-top:0}
 
 <table>
 <tr><th>항목</th><th>이 실습에서</th><th>무엇인가</th></tr>
-<tr><td>파일 업로드</td><td>켜기 그대로</td><td>사용자가 대화 중에 파일을 첨부할 수 있습니다. Word, PDF, 텍스트, CSV와 이미지를 15MB까지 올립니다. <a href="#m8">M8</a>에서 참조 자료로 파일을 붙이는 것과는 다른 이야기입니다</td></tr>
+<tr><td>파일 업로드</td><td>켜기 그대로</td><td>사용자가 대화 중에 파일을 첨부할 수 있습니다. 지원 파일은 개당 15MB, PDF는 최대 40쪽입니다. 코드 인터프리터를 끄면 추출한 텍스트도 총 3만 자로 제한됩니다. Microsoft Copilot 채널에서는 JPG, PNG, GIF를 지원하지 않습니다. <a href="#m8">M8</a>에서 참조 자료로 파일을 붙이는 것과는 다른 이야기입니다</td></tr>
 <tr><td>코드 인터프리터(프리뷰)</td><td>끄기 그대로</td><td>필요하면 코드를 만들어 실행해 계산이나 보고서를 처리합니다. HR 도우미에는 쓸 일이 없습니다</td></tr>
 <tr><td>의미 체계 검색을 통한 테넌트 그래프 접지</td><td>켜기 그대로</td><td>Microsoft 365 Copilot이 쓰는 검색을 빌려 와 사내 자료를 더 잘 찾게 합니다. <strong>접지</strong>는 답변을 실제 자료에 붙들어 둔다는 뜻입니다</td></tr>
 </table>
 
 <div class="note">
 <span class="t">테넌트 그래프 접지에는 조건이 있습니다</span>
-<p>테넌트 안에 Microsoft 365 Copilot 라이선스가 하나 이상 있어야 하고, 에이전트의 인증이 Microsoft 계정 인증으로 되어 있어야 켜고 끌 수 있습니다. 조건이 안 맞으면 항목이 잠겨 보입니다. 별도 과금 대상이기도 하므로 실제 도입할 때는 확인이 필요합니다.</p>
+<p>생성형 오케스트레이션과 Microsoft 인증을 사용해야 합니다. 같은 테넌트에서 적어도 한 명에게 Microsoft 365 Copilot 라이선스가 할당되어 있고 의미 체계 색인이 구성되어 있어야 합니다. 조건이 안 맞으면 항목이 잠겨 보입니다. 별도 과금 대상이기도 하므로 실제 도입할 때는 확인이 필요합니다.</p>
 </div>
 
 <h4>6단계. 저장하고 나오기</h4>
@@ -1853,7 +1862,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note key">
 <span class="t">시작 전에 확인</span>
-<p>화면 오른쪽 위 <strong>New experience</strong> 토글이 꺼져 있는지 봅니다. 새로 고침하면 다시 켜져 있을 수 있습니다. 오늘 실습은 표준 에이전트 기준입니다.</p>
+<p>M4에서 만든 표준 에이전트를 엽니다. 홈 화면에서 클래식 화면이 필요하면 … 메뉴를 사용합니다. <strong>New experience</strong> 토글이 보이는 화면에서는 꺼도 됩니다.</p>
 </div>
 
 <p>지침은 에이전트에게 주는 행동 매뉴얼입니다. 무엇을 하고 무엇을 하지 말지, 어떻게 말할지를 여기서 정합니다.</p>
@@ -1896,22 +1905,22 @@ details.fold .copybox{margin-top:0}
 
 <div class="new"><span class="tag"></span>
 <h3>지침에서 도구나 토픽을 부를 때</h3>
-<p>오후에는 지침에 "이럴 때는 저 도구를 써라"라고 적게 됩니다. 이때 <strong>이름을 손으로 타이핑하면 안 됩니다.</strong></p>
+<p>오후에는 지침에 "이럴 때는 저 도구를 써라"라고 적게 됩니다. 이때 <strong>이름만 적고 끝내지 말고 목록에서 실제 항목을 선택합니다.</strong></p>
 
-<p>입력란에 <code>/</code>를 누르면 만들어 둔 토픽과 도구 목록이 나타납니다. 거기서 골라야 참조로 들어갑니다.</p>
+<p>입력란에 <code>/</code>를 누르면 만들어 둔 토픽과 도구 목록이 나타납니다. 이 목록이나 이름을 입력했을 때 뜨는 제안에서 고르면 참조가 들어갑니다.</p>
 
 <table>
 <tr><th></th><th>결과</th></tr>
-<tr><td>Contact Topic 이라고 직접 입력</td><td>글자로만 남습니다. 에이전트가 실제 토픽과 연결하지 못합니다</td></tr>
-<tr><td><code>/</code>를 눌러 목록에서 선택</td><td>참조로 인식되어 그 토픽을 실제로 부릅니다</td></tr>
+<tr><td>Contact Topic 이라고 직접 입력</td><td>개체 참조가 아닌 일반 텍스트로 남습니다. 그래도 오케스트레이터는 설명을 보고 토픽을 고를 수 있습니다</td></tr>
+<tr><td><code>/</code>를 눌러 목록에서 선택</td><td>해당 토픽을 가리키는 참조가 들어갑니다. 실제 호출 여부는 테스트에서 확인합니다</td></tr>
 </table>
 
 <p>겉보기에는 똑같아 보여서 알아채기 어렵습니다. 에이전트가 도구를 안 부르고 혼자 답한다면 이 문제인 경우가 많습니다. <a href="#m10">M10</a>, <a href="#m13">M13</a>, <a href="#m15">M15</a>에서 실제로 사용합니다.</p>
 
 <div class="note">
 <span class="t">자동 생성 지침에는 도구 참조가 없습니다</span>
-<p><a href="#m3">M3</a>에서 자동으로 만들어진 지침을 새로 쓴 이유가 여기에도 있습니다. 그 지침은 에이전트를 만드는 시점에 작성되므로, 나중에 붙인 토픽과 도구를 알 리가 없습니다. 언제 무엇을 부를지가 적혀 있지 않으니 에이전트는 자기가 아는 것으로 답하거나 사용자에게 되묻습니다.</p>
-<p>도구를 붙였는데 동작하지 않는다면 지침부터 확인합니다. 언제 그 도구를 쓸지가 <code>/</code> 참조와 함께 적혀 있어야 합니다.</p>
+<p><a href="#m3">M3</a>에서 자동으로 만들어진 지침을 새로 쓴 이유가 여기에도 있습니다. 그 지침은 에이전트를 만드는 시점에 작성되므로, 나중에 붙인 토픽과 도구를 알 리가 없습니다. 나중에 추가한 토픽과 도구도 이름과 설명에 따라 선택될 수 있습니다. 꼭 구분해야 할 사용 조건이 있으면 지침에 덧붙입니다.</p>
+<p>도구를 부르지 않으면 먼저 이름과 설명, 입력값을 확인합니다. 특정 도구를 명시하려면 지침에 <code>/</code>로 참조를 추가합니다.</p>
 </div>
 </div>
 
@@ -1984,7 +1993,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">이모지와 맺음말이 왜 들어갔나</span>
-<p>맺음말과 이모지는 <strong>확인용 표시</strong>로 씁니다. 답변 끝에 맺음말과 이모지가 붙어 있으면 지침의 태도 항목이 실제로 먹혔다는 뜻이고, 빠져 있으면 안 먹힌 것입니다. <a href="#m8">M8</a>에서 참조 자료를 붙인 뒤 이 표시가 그대로 남아 있는지로 지침과 지식이 함께 작동하는지 판단합니다.</p>
+<p>맺음말과 이모지는 <strong>확인용 표시</strong>로 씁니다. 답변 끝에 맺음말과 이모지가 붙어 있으면 지침의 태도 항목이 실제로 먹혔다는 뜻이고, 빠져 있으면 그 답이 요청한 형식을 따르지 않은 것입니다. <a href="#m8">M8</a>에서는 맺음말로 형식을 확인하고 인용한 문서에서 답의 근거를 따로 확인합니다.</p>
 </div>
 
 <div class="note">
@@ -2018,7 +2027,7 @@ details.fold .copybox{margin-top:0}
 <div class="new"><span class="tag"></span>
 <div class="note">
 <span class="t">네 번째 질문을 눈여겨봅니다</span>
-<p>거절하는 방식이 유형마다 다릅니다. 급여는 담당자를 알려주고, 법률은 전문가 확인이 필요하다고만 합니다. 지침에 적은 그대로입니다.</p>
+<p>거절하는 방식이 유형마다 다릅니다. 급여는 담당자를 알려주고, 법률 질문에는 전문가 확인이 필요하다고 안내합니다. 지침에 적은 법무팀 연락처까지 나왔는지도 확인합니다.</p>
 <p>법률 질문을 아예 답하게 하려면 다른 지식과 다른 지침이 필요합니다. <a href="#m15">M15</a>에서 법무 전용 에이전트를 따로 만들어 이 질문을 넘기는 구조를 실습합니다.</p>
 <p>네 질문 모두에서 답변 끝에 맺음말과 이모지가 붙는지도 함께 봅니다. 태도 항목이 먹히고 있다는 표시입니다.</p>
 </div>
@@ -2035,7 +2044,7 @@ details.fold .copybox{margin-top:0}
 <p>화면에 <code>**급여팀(내선 5678)**</code>처럼 별표가 붙어 나올 때가 있습니다. 모델이 굵게 표시하려고 넣은 마크다운인데 테스트 패널이 그대로 보여준 것입니다. 지침에 강조 표시를 쓰지 말라고 한 줄 적어 두면 줄어들고, 실제 채널에서는 대부분 굵은 글씨로 제대로 나옵니다.</p>
 </div>
 
-<p>이 시점에서 에이전트는 행동 매뉴얼만 받은 상태입니다. 말투와 답변 범위는 지침을 따르지만 사내 규정의 구체적인 내용은 아직 알지 못합니다. 다음 모듈에서 지식을 연결합니다.</p>
+<p>이 시점에서 에이전트는 행동 매뉴얼만 받은 상태입니다. 아직 문서 근거는 없지만 방금 지침에 적은 연차 일수와 경비 정산 기한은 답변에 나올 수 있습니다. 다음 모듈에서 지식을 연결합니다.</p>
 
 </section><section class="pg" data-pg="m8"><h2 class="mod" id="m8"><span class="num">M8</span>지식 <span class="pill">실습</span></h2>
 <p class="lead">세 번째 구성 요소입니다. 답변의 근거가 되는 문서를 연결합니다.</p>
@@ -2048,32 +2057,32 @@ details.fold .copybox{margin-top:0}
 <table>
 <tr><th>방식</th><th>최신 상태 유지</th><th>권한 제어</th><th>적합한 단계</th></tr>
 <tr><td>파일 업로드</td><td>없음. 바뀌면 다시 올립니다</td><td>없음. 에이전트를 쓰는 사람 모두가 봅니다</td><td>입문</td></tr>
-<tr><td>OneDrive와 SharePoint 동기화</td><td>4~6시간마다</td><td>있음</td><td>확장</td></tr>
+<tr><td>OneDrive와 SharePoint 동기화</td><td>수집 완료 기준 4~6시간마다</td><td>원본 권한과 Dataverse 읽기 권한 필요</td><td>확장</td></tr>
 <tr><td>공개 웹 사이트</td><td>질문할 때마다 검색합니다</td><td>없음. 공개된 주소만 됩니다</td><td>확장</td></tr>
-<tr><td>SharePoint 연결</td><td>실시간</td><td>있음</td><td>운영</td></tr>
-<tr><td>Dataverse, Dynamics 365</td><td>실시간</td><td>있음</td><td>고급</td></tr>
-<tr><td>Salesforce, ServiceNow</td><td>4~6시간마다</td><td>있음</td><td>고급</td></tr>
+<tr><td>SharePoint 사이트 연결</td><td>질문할 때 검색합니다. 변경 내용은 검색 색인에 반영된 뒤 찾을 수 있습니다</td><td>있음</td><td>운영</td></tr>
+<tr><td>Dataverse 테이블·Dynamics 365</td><td>연결 방식에 따라 다릅니다. Dataverse 검색 색인에는 변경 내용이 늦게 반영될 수 있습니다</td><td>있음</td><td>고급</td></tr>
+<tr><td>Salesforce, ServiceNow</td><td>지식 문서는 4~6시간마다 동기화합니다. 실시간 커넥터(프리뷰)는 별도 방식입니다</td><td>있음</td><td>고급</td></tr>
 </table>
 
-<p>이 과정에서는 파일 업로드를 사용합니다. 실제 운영 단계에서는 SharePoint 연결로 옮기면 문서가 갱신될 때 바로 반영되고 문서 접근 권한도 함께 적용됩니다. <strong>사용자가 볼 수 없는 문서는 답변 근거로 쓰이지 않습니다.</strong></p>
+<p>이 과정에서는 파일 업로드를 사용합니다. 실제 운영 단계에서는 SharePoint 연결로 옮기면 사용자 권한에 맞춰 SharePoint를 검색합니다. 변경한 문서는 검색 색인에 반영된 뒤 찾을 수 있습니다. <strong>사용자가 볼 수 없는 문서는 답변 근거로 쓰이지 않습니다.</strong></p>
 
 <div class="note">
 <span class="t">권한 제어가 왜 중요한가</span>
 <p>파일을 직접 올리면 그 에이전트를 쓸 수 있는 사람은 누구나 그 내용을 답변으로 받습니다. 원본 파일의 권한이 무엇이었든 상관없습니다. 급여표나 인사 기록처럼 사람마다 볼 수 있는 범위가 다른 자료는 파일 업로드로 붙이면 안 됩니다.</p>
-<p>SharePoint 연결로 붙이면 질문한 사람의 계정으로 권한을 확인해서, 볼 수 없는 문서는 아예 답변에 쓰이지 않습니다. 이때 에이전트의 인증이 Microsoft 계정 인증으로 되어 있어야 합니다.</p>
+<p>SharePoint 연결로 붙이면 질문한 사람의 계정으로 권한을 확인해서, 볼 수 없는 문서는 아예 답변에 쓰이지 않습니다. Microsoft 인증을 쓰거나 Microsoft Entra ID로 수동 인증을 구성합니다. 인증 없음으로는 SharePoint 자료를 가져올 수 없습니다.</p>
 </div>
 
 <div class="note">
 <span class="t">파일 업로드 제한</span>
-<p>파일 하나는 512MB까지, 에이전트 하나에 파일 500개까지 붙일 수 있습니다. Word, Excel, PowerPoint, PDF, 텍스트, CSV, HTML, XML, JSON 등 텍스트를 뽑아낼 수 있는 형식이면 됩니다. 이미지와 영상, 음성 파일은 쓸 수 없습니다.</p>
-<p><strong>암호가 걸렸거나 민감도 레이블로 암호화된 파일은 지원되지 않습니다.</strong> 올리면 상태가 준비로 바뀌긴 하는데 답변에는 쓰이지 않아서, 왜 안 되는지 알아채기 어렵습니다.</p>
-<p>올린 파일은 Dataverse에 저장되므로 환경의 저장 용량을 씁니다.</p>
+<p>파일 하나는 512MB까지, 에이전트 하나에 파일 500개까지 붙일 수 있습니다. Word, Excel, PowerPoint, PDF, 텍스트, CSV, HTML, XML, JSON 등 지원 목록에 있는 형식만 올릴 수 있습니다. 이미지와 영상, 음성 파일은 쓸 수 없습니다.</p>
+<p><strong>암호가 걸렸거나 민감도 레이블로 암호화된 파일은 지원되지 않습니다.</strong> 암호화된 파일은 오류가 날 수 있습니다. 동기화한 일부 보호 문서는 준비 상태로 보여도 답변에 쓰이지 않으므로 실제 질문으로 확인합니다.</p>
+<p>올린 파일은 Dataverse 저장 용량을 씁니다. 파일을 지식으로 쓰려면 실습 환경에서 Dataverse 검색도 켜져 있어야 합니다.</p>
 </div>
 
 <div class="note">
 <span class="t">참조 자료가 25개를 넘어가면</span>
 <p>참조 자료가 25개를 넘으면 오케스트레이터가 그중 어느 것을 볼지 먼저 추려냅니다. 이때 각 자료에 적어 둔 <strong>설명</strong>을 읽고 판단하므로, 개수가 많아질수록 설명을 정확히 써야 합니다.</p>
-<p><strong>업로드한 파일은 이 25개에 포함되지 않습니다.</strong> 몇 개를 올리든 항상 검색 대상이 됩니다.</p>
+<p><strong>업로드한 파일은 이 25개에 포함되지 않습니다.</strong> 자료가 25개를 넘더라도 이 선별 기준 때문에 업로드한 파일이 빠지지는 않습니다. 검색 결과에는 질문과 관련 있는 내용이 나옵니다.</p>
 </div>
 
 <h3 id="m8-idx">지식 문서 작성 방법</h3>
@@ -2098,8 +2107,8 @@ details.fold .copybox{margin-top:0}
 </table>
 
 <div class="note">
-<span class="t">엑셀 표는 계산까지 해 주지 않습니다</span>
-<p>에이전트는 표에 적힌 값을 읽어 답할 뿐이고 직접 계산하지는 않습니다. 합계나 평균처럼 계산이 필요한 질문은 표를 올렸다고 해서 정확히 답하지 못합니다. 계산이 필요하면 <a href="#m13">에이전트 흐름</a>으로 처리합니다.</p>
+<span class="t">엑셀 계산에는 별도 기능이 필요합니다</span>
+<p>표를 지식 파일로 올리는 것만으로 합계나 평균의 정확성이 보장되지는 않습니다. 계산 절차를 직접 정하려면 <a href="#m13">에이전트 흐름</a>을 씁니다. 지원 환경에서는 코드 인터프리터(프리뷰)로 채팅에 올린 파일이나 SharePoint 문서 라이브러리의 Excel·CSV도 분석할 수 있습니다.</p>
 </div>
 </div>
 
@@ -2131,7 +2140,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">OneDrive와 SharePoint 버튼은 다른 것입니다</span>
-<p>같은 자리에 있는 <strong>OneDrive</strong>와 <strong>SharePoint</strong> 버튼은 파일을 복사해 오는 것이 아니라 <strong>원본과 이어 두는</strong> 방식입니다. 원본이 바뀌면 4~6시간 안에 따라 바뀌고, 질문한 사람의 권한도 확인합니다. 오늘은 파일 업로드로 진행합니다.</p>
+<p>같은 자리에 있는 <strong>OneDrive</strong>와 <strong>SharePoint</strong> 버튼은 파일을 Dataverse에 복사하고 <strong>원본과 동기화</strong>합니다. 수집 완료 시점을 기준으로 4~6시간마다 갱신하며 검색할 때는 사용자의 권한을 확인합니다. 오늘은 파일 업로드로 진행합니다.</p>
 </div>
 
 <h4>3단계. 파일 고르기</h4>
@@ -2162,10 +2171,10 @@ details.fold .copybox{margin-top:0}
 <p class="cap">모두 준비 상태가 되면 사용할 수 있습니다</p>
 
 <h4>6단계. 업로드 전후 비교</h4>
-<p><a href="#m4">M4</a>와 <a href="#m7">M7</a>에서 답하지 못했던 질문을 다시 던져 무엇이 달라졌는지 확인합니다.</p>
+<p><a href="#m4">M4</a>와 <a href="#m7">M7</a>에서 했던 질문을 새 대화에서 다시 합니다. 답이 달라졌는지뿐 아니라 어느 문서의 어느 내용이 근거인지 확인합니다.</p>
 <table>
-<tr><th>질문</th><th>업로드 전</th><th>업로드 후</th></tr>
-<tr><td>연차 며칠이야?</td><td>답변하기 어렵다는 안내</td><td>FAQ 문서를 근거로 한 구체적 답변과 출처</td></tr>
+<tr><th>질문</th><th>업로드 전 응답 예시</th><th>업로드 후 확인할 점</th></tr>
+<tr><td>연차 며칠이야?</td><td>M7 지침에 적은 일수가 나올 수 있음</td><td>인용한 문서를 열어 연차 일수와 적용 조건이 일치하는지 확인</td></tr>
 <tr><td>경비처리 담당자 누구야?</td><td>담당자 연결 안내</td><td>담당자정보 문서의 이름과 연락처</td></tr>
 <tr><td>복지포인트 사용처 알려줘</td><td>정보를 찾을 수 없다는 안내</td><td>복리후생 안내 문서 기반 상세 답변</td></tr>
 <tr><td>출장 경비 청구 어떻게 해?</td><td>답변 불가</td><td>경비처리 가이드 기반 절차 안내</td></tr>
@@ -2185,7 +2194,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">지식과 지침은 함께 작동합니다</span>
-<p>지식만 있으면 정확하지만 형식이 일정하지 않고, 지침만 있으면 형식은 갖춰지지만 내용이 부정확합니다. 둘이 결합해야 정확하면서 읽기 좋은 답변이 나옵니다.</p>
+<p>지식은 답의 근거를 주고 지침은 표현과 행동을 안내합니다. 인용한 문서와 답이 일치하는지, 형식이 지침에 맞는지는 따로 확인합니다.</p>
 </div>
 
 <div class="new"><span class="tag"></span>
@@ -2195,7 +2204,7 @@ details.fold .copybox{margin-top:0}
 <ol class="steps">
 <li><b>지금 모델 적어 두기</b>개요 탭의 <strong>에이전트의 모델 선택</strong>에서 현재 모델 이름을 확인합니다.</li>
 <li><b>기준 답변 받기</b>테스트 패널에서 <code>연차 며칠이야?</code>와 <code>출장 경비 청구 어떻게 해?</code>를 물어 답을 남겨 둡니다.</li>
-<li><b>모델 바꾸기</b>드롭다운에서 다른 제공사의 모델을 고릅니다. 반영될 때까지 잠깐 걸립니다.</li>
+<li><b>모델 바꾸기</b>드롭다운에서 사용이 허용된 다른 모델을 고릅니다. 같은 제공사 모델도 됩니다. 선택지가 하나뿐이면 비교를 건너뜁니다.</li>
 <li><b>대화 새로 시작</b>테스트 패널 위쪽에서 새 대화를 시작합니다. 이전 대화가 남아 있으면 비교가 흐려집니다.</li>
 <li><b>같은 질문 다시</b>앞에서 던진 것과 똑같은 질문을 다시 합니다.</li>
 </ol>
@@ -2211,7 +2220,7 @@ details.fold .copybox{margin-top:0}
 <div class="note">
 <span class="t">비교하고 나면 되돌려 둡니다</span>
 <p>오후 실습은 모두 같은 에이전트로 이어집니다. 비교가 끝나면 원래 모델로 돌려 두는 편이 안전합니다.</p>
-<p>모델을 바꿔도 지침과 참조 자료는 그대로 남습니다. 바뀌는 것은 그것을 읽고 답을 만드는 쪽뿐입니다.</p>
+<p>모델을 바꿔도 지침과 참조 자료는 그대로 남습니다. 주 모델은 생성형 오케스트레이션에도 쓰이므로 자료나 도구 선택이 달라질 수 있습니다.</p>
 </div>
 </div>
 </section><section class="pg" data-pg="m9"><h2 class="mod" id="m9"><span class="num">M9</span>도구들</h2>
@@ -2235,8 +2244,8 @@ details.fold .copybox{margin-top:0}
 <p>공식 문서는 에이전트를 <strong>지침, 토픽, 도구, 지식</strong> 넷으로 나눕니다. 토픽은 도구와 나란한 별개 항목입니다. 이 과정에서는 오후에 붙이는 것들을 한데 묶어 도구라고 부르지만, 문서를 찾아볼 때는 토픽을 따로 찾아야 합니다.</p>
 </div>
 
-<h3>도구 여섯 종류</h3>
-<p>공식 문서가 도구로 분류하는 것은 여섯 가지입니다. 오늘은 앞의 셋을 다룹니다.</p>
+<h3>이 과정에서 비교하는 도구</h3>
+<p>아래 표는 미리 빌드된 커넥터와 사용자 지정 커넥터를 ‘커넥터’ 한 줄로 묶었습니다. 실습에서는 프롬프트, 에이전트 흐름, 미리 빌드된 커넥터를 사용합니다.</p>
 
 <table>
 <tr><th>도구</th><th>하는 일</th><th>이 과정</th></tr>
@@ -2252,13 +2261,13 @@ details.fold .copybox{margin-top:0}
 </div>
 
 <h3>도구가 선택되는 기준</h3>
-<p>오케스트레이터는 사용자의 요청을 보고 어떤 도구를 사용할지 스스로 결정합니다. 판단 근거는 두 가지입니다.</p>
+<p>생성형 오케스트레이션을 켜고 도구의 자동 선택을 허용하면 에이전트가 요청에 맞는 도구를 고릅니다. 토픽의 특정 단계에서 도구를 실행하려면 해당 노드에 직접 추가합니다. 클래식 오케스트레이션에서는 이 방식으로 호출합니다.</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/d-m09-tool-selection.png" alt="오케스트레이터가 요청에 따라 도구를 선택하고 답변을 생성하는 흐름" style="max-width:418px" width="880" height="400">
 <p class="cap">요청을 받으면 오케스트레이터가 알맞은 도구를 골라 실행하고, 그 결과로 답변을 구성합니다</p>
 
 <ol class="steps">
-<li><b>도구의 설명</b>각 도구에 작성한 설명을 보고 언제 사용할지 판단합니다. 설명이 불명확하면 도구를 사용하지 않습니다.</li>
+<li><b>도구의 설명</b>각 도구에 작성한 설명을 보고 언제 사용할지 판단합니다. 설명이 모호하면 필요한 도구를 놓치거나 다른 도구를 고를 수 있습니다.</li>
 <li><b>지침의 지정</b>지침에 특정 상황에서 특정 도구를 사용하도록 명시할 수 있습니다. M10에서 다루는 STRICT RULES가 여기에 해당합니다.</li>
 </ol>
 
@@ -2279,7 +2288,7 @@ details.fold .copybox{margin-top:0}
 <h3>정리</h3>
 <ul>
 <li>도구는 에이전트가 말만 하는 데서 그치지 않고 실제로 무언가를 하게 만듭니다</li>
-<li>어떤 도구를 쓸지는 오케스트레이터가 스스로 정합니다. 사람이 순서를 짜 주지 않습니다</li>
+<li>도구를 자동으로 선택하게 할 수도 있고, M12의 Excel 기록처럼 토픽에서 호출 순서를 정할 수도 있습니다</li>
 <li>판단의 근거는 도구의 설명, 이름, 입출력값의 이름입니다. 사람이 읽어서 알 만하게 적어야 합니다</li>
 <li>도구가 안 불릴 때는 설명부터 다시 봅니다</li>
 </ul>
@@ -2294,19 +2303,19 @@ details.fold .copybox{margin-top:0}
 
 <div class="note key">
 <span class="t">시작 전에 확인</span>
-<p>토픽 편집기는 표준 화면에만 있습니다. 오른쪽 위 <strong>New experience</strong> 토글이 꺼져 있는지 다시 확인합니다. 켜져 있으면 위쪽 탭에 <strong>토픽</strong>이 보이지 않습니다.</p>
+<p>이 실습은 표준 에이전트의 <strong>토픽</strong> 탭을 사용합니다. 탭을 찾지 못하면 홈 화면 왼쪽 메뉴 하단의 <strong>… → Open classic experience</strong>를 선택하고 기존 HR 도우미를 다시 엽니다. 이 전환은 현재 세션에만 적용됩니다. 새로 만들 때는 홈의 <strong>다른 빌드 방법</strong>에서 표준 에이전트를 고릅니다.</p>
 </div>
 
 <h3>토픽은 대본입니다</h3>
-<p>토픽은 <strong>특정 상황에서 대화가 어떻게 흘러갈지 미리 짜 둔 대본</strong>입니다. 다만 대사는 적혀 있지 않습니다. 어느 부서인지 물어봐라, 담당자를 찾아라, 찾은 결과를 적어 둬라. 이렇게 <strong>무엇을 할지만</strong> 순서대로 적습니다.</p>
+<p>토픽은 <strong>특정 상황에서 대화가 어떻게 흘러갈지 미리 짜 둔 대본</strong>입니다. 질문하기, 담당자 찾기, 결과 저장 같은 단계를 순서대로 놓습니다. 정해진 문구를 들려줄 단계에는 제작자가 메시지도 직접 씁니다.</p>
 <p>한 줄로만 흐르지는 않습니다. 조건에 따라 갈라지는 대본이라, 사용자가 무엇이라 답하느냐에 따라 다음 장면이 달라집니다.</p>
 <p>대본은 여러 개 만들어 두고 상황마다 꺼내 씁니다. 어느 대본을 꺼낼지 고르는 쪽이 오케스트레이터입니다.</p>
 
 <div class="new"><span class="tag"></span>
 <div class="note">
-<span class="t">대사는 오케스트레이터가 만듭니다</span>
-<p>대본에 적어 둔 것은 무엇을 할지까지입니다. 그것을 실제 문장으로 옮기는 일은 <strong>오케스트레이터</strong>가 합니다. 그래서 같은 대본을 써도 사용자가 어떻게 물었느냐에 따라 돌아오는 말이 달라집니다. 안내(지침)에 적어 둔 말투도 이 단계에서 입혀집니다.</p>
-<p>그래서 실습에서 토픽을 만들 때 답변 문장을 짜느라 시간을 쓰지 않습니다. 무엇을 알아낼지만 정해 두면 됩니다.</p>
+<span class="t">직접 쓴 메시지와 생성형 답변</span>
+<p>메시지 노드는 작성한 문구에 변수 값을 넣어 보냅니다. 토픽이 조회 결과를 반환하고 오케스트레이터가 최종 답변을 쓰도록 구성하면 그 답변의 표현은 달라질 수 있습니다.</p>
+<p>Echo에서는 인사와 메아리 문구를 직접 작성합니다. Contact에서는 조회 안내만 직접 쓰고 담당자 정보는 문서에서 찾습니다.</p>
 </div>
 </div>
 
@@ -2334,12 +2343,12 @@ details.fold .copybox{margin-top:0}
 
 <table>
 <tr><th>구분</th><th>상자를 어디에 두나</th><th>누가 꺼낼 수 있나</th><th>오늘</th></tr>
-<tr><td>글로벌 변수</td><td>모두가 지나다니는 자리</td><td>모든 토픽과 흐름</td><td>Contact 실습에서 결과를 담습니다</td></tr>
+<tr><td>글로벌 변수</td><td>모두가 지나다니는 자리</td><td>같은 에이전트의 모든 토픽(현재 대화)</td><td>Contact 실습에서 결과를 담습니다</td></tr>
 <tr><td>토픽 변수</td><td>그 대본 안</td><td>그 토픽만</td><td>Contact 실습에서 입력을 받습니다</td></tr>
 <tr><td>시스템 변수</td><td>처음부터 놓여 있습니다</td><td>모든 토픽</td><td>Echo 실습에서 꺼내 씁니다</td></tr>
 </table>
 
-<p>셋 다 오늘 한 번씩 써 보는데, 다른 토픽이나 흐름으로 값을 넘길 때는 <strong>글로벌 변수</strong>가 필요합니다. <a href="#m13">M13</a>에서 흐름과 이어 붙일 때 그렇습니다. 변수를 만들 때 속성 창의 사용량에서 <strong>전역(모든 토픽에서 액세스 가능)</strong>을 고르면 이름 앞에 <code>Global.</code>이 붙습니다. 이 책에서 말하는 글로벌 변수가 화면의 전역이며, <code>Global.</code>이 붙어 있는지로 구분하면 됩니다.</p>
+<p>같은 대화의 여러 토픽에서 값을 다시 읽으려면 전역 변수에 저장합니다. 토픽끼리는 입출력 변수로도 값을 주고받습니다. <a href="#m13">M13</a>처럼 흐름을 호출할 때는 필요한 값을 흐름의 입력에 연결합니다. 변수를 만들 때 속성 창의 사용량에서 <strong>전역(모든 토픽에서 액세스 가능)</strong>을 고르면 이름 앞에 <code>Global.</code>이 붙습니다. 이 책에서 말하는 글로벌 변수가 화면의 전역이며, <code>Global.</code>이 붙어 있는지로 구분하면 됩니다.</p>
 
 <div class="new"><span class="tag"></span>
 <div class="note">
@@ -2484,7 +2493,7 @@ details.fold .copybox{margin-top:0}
 <div class="new"><span class="tag"></span>
 <div class="note">
 <span class="t">빨간 표시가 남아 있으면</span>
-<p>저장이 안 됩니다. 대개 메시지 칸이 비어 있거나 변수가 제대로 안 들어간 경우입니다. 위쪽 <strong>토픽 검사기</strong>를 누르면 어느 노드가 문제인지 알려 줍니다.</p>
+<p><strong>토픽 검사기</strong>를 열어 오류와 경고를 구분합니다. 저장할 때 표시된 오류는 게시 전에 고쳐야 합니다. 오류 항목을 누르면 문제가 있는 노드로 이동합니다.</p>
 </div>
 </div>
 
@@ -2724,7 +2733,7 @@ details.fold .copybox{margin-top:0}
 <div class="new"><span class="tag"></span>
 <div class="note">
 <span class="t">토픽(범위 제한)을 고르면</span>
-<p>이 상자가 Contact 토픽 안에만 놓입니다. 그러면 오케스트레이터도, <a href="#m13">M13</a>의 흐름도 꺼내 볼 수 없습니다.</p>
+<p>이 값은 기본적으로 Contact 토픽 안에서만 보입니다. 같은 실행에서 다른 토픽이나 도구에 결과를 넘기려면 토픽의 <strong>세부 정보 → 출력</strong>에서 출력 변수를 만들고 조회 결과를 담습니다. 흐름에 넘길 때는 해당 입력에도 연결합니다.</p>
 <p>전역을 고르는 순간 이름 앞에 <code>Global.</code>이 붙고, 밑에 세션 간 진행 허용 같은 항목이 더 나옵니다. 오늘은 건드리지 않습니다.</p>
 </div>
 </div>
@@ -2749,7 +2758,7 @@ details.fold .copybox{margin-top:0}
 <h3>실습 &#9314; STRICT RULES 추가</h3>
 
 <div class="new"><span class="tag"></span>
-<p>토픽을 두 개 만들었지만, 아직 에이전트는 언제 이것들을 불러야 할지 모릅니다. 지침에 <strong>언제 무엇을 부를지</strong> 적어 주어야 합니다.</p>
+<p>생성형 오케스트레이션에서는 이름과 설명만으로도 토픽을 고를 수 있습니다. 앞에서 Echo를 그렇게 테스트했습니다. 이제 담당자 조회와 메아리 요청을 더 잘 구분하도록 지침에 예시 규칙을 넣습니다.</p>
 
 <h4>1단계. 지침 영역으로 이동</h4>
 <p>위쪽 <strong>개요</strong> 탭으로 돌아갑니다.</p>
@@ -2769,7 +2778,7 @@ details.fold .copybox{margin-top:0}
 - 토픽에서 결과를 찾지 못하면 HR팀 김인사(02-1234-5601)로 안내합니다</code></pre>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m10-59-strict-add.png" alt="역할 아래에 STRICT RULES를 적어 넣은 화면" style="max-width:739px" width="1553" height="857">
-<p class="cap">지금은 <strong>글자로만</strong> 적힌 상태입니다. 이대로 두면 동작하지 않습니다</p>
+<p class="cap">아직 토픽과 변수를 일반 텍스트로 적어 둔 상태입니다. 다음 단계에서 실제 항목을 골라 참조를 연결합니다</p>
 
 <div class="new"><span class="tag"></span>
 <div class="note">
@@ -2924,8 +2933,8 @@ details.fold .copybox{margin-top:0}
 <li>토픽은 <strong>대본</strong>입니다. 상황마다 대화가 어떻게 흘러갈지 미리 짜 둔 것입니다</li>
 <li>변수는 <strong>이름표 붙은 상자</strong>입니다. 알아낸 것을 담아 두었다가 이름을 불러 꺼내 씁니다</li>
 <li>어느 대본을 꺼낼지는 <strong>토픽의 설명</strong>을 보고 정합니다. 트리거 문구가 아닙니다</li>
-<li>토픽은 정보를 모아 변수에 적고, <strong>말로 옮기는 일은 오케스트레이터</strong>가 합니다</li>
-<li>STRICT RULES는 언제 그 토픽을 부를지를 지침에 못 박아 두는 장치입니다</li>
+<li>Echo는 메시지 노드에서 직접 답합니다. Contact는 조회 결과를 변수에 보관해 답변에 활용합니다</li>
+<li>STRICT RULES는 이 실습에서 붙인 지침의 제목입니다. 토픽 호출을 보장하지 않으므로 활동 창에서 실제로 선택된 토픽을 확인합니다</li>
 </ul>
 </div>
 
@@ -2933,8 +2942,8 @@ details.fold .copybox{margin-top:0}
 <table>
 <tr><th>질문</th><th>답</th></tr>
 <tr><td>토픽을 몇 개까지 만들 수 있나요</td><td>에이전트 하나에 1,000개까지입니다. 개수보다 <strong>역할이 겹치지 않게</strong> 만드는 편이 중요합니다</td></tr>
-<tr><td>토픽과 지침이 어긋나면요</td><td>지침의 STRICT RULES에 적은 조건이 판단에 강하게 작용합니다. 여러 토픽이 겹치면 설명이 더 구체적인 쪽이 뽑힙니다</td></tr>
-<tr><td>변수 이름은 아무렇게나 지어도 되나요</td><td>됩니다. 다만 이름 앞에 <code>Global.</code>이 붙어 있어야 다른 토픽과 흐름에서 꺼내 쓸 수 있습니다</td></tr>
+<tr><td>토픽과 지침이 어긋나면요</td><td>지침과 토픽 설명이 서로 어긋나지 않게 고칩니다. 설명이 겹치면 선택 결과를 예측하기 어려우므로 대표 질문으로 다시 테스트합니다</td></tr>
+<tr><td>변수 이름은 아무렇게나 지어도 되나요</td><td>용도를 알 수 있는 이름을 붙이세요. <code>Global.</code>은 현재 대화의 모든 토픽에서 읽을 수 있다는 표시입니다. 흐름에서 쓸 값은 호출할 때 입력으로 전달합니다</td></tr>
 <tr><td>메시지 노드로 직접 답하면 안 되나요</td><td>됩니다. 다만 답변 형식이 그 문장에 고정되어 지침의 말투가 안 먹습니다. 변수에 담아 넘기는 편이 낫습니다</td></tr>
 <tr><td>사용자 이름이 빈칸으로 나옵니다</td><td><code>User.DisplayName</code>은 로그인한 사용자에게서 가져오는 값이라, 인증이 걸려 있지 않으면 비어 있을 수 있습니다</td></tr>
 <tr><td>앞에서 저장한 값이 사라졌습니다</td><td>글로벌 변수는 대화 하나 동안만 남습니다. 새 대화를 시작했다면 다시 채워야 합니다</td></tr>
@@ -2984,10 +2993,10 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">채널에서만 보입니다</span>
-<p>테스트 패널에는 나오지 않습니다. Teams나 Microsoft 365 Copilot에서 이 에이전트를 열었을 때 첫 화면에 버튼처럼 뜹니다.</p>
+<p>테스트 패널에는 나오지 않습니다. Microsoft 365 Copilot에서는 새 채팅의 시작 화면에서 확인하세요. Teams에만 게시하고 ‘대화 시작’ 시스템 토픽을 켜 두었다면 인사말이 먼저 나옵니다. 이때는 Teams의 프롬프트 갤러리에서 확인할 수 있습니다.</p>
 </div>
 
-<p><strong>+ 추천 프롬프트 추가</strong>를 눌러 아래 네 개를 넣습니다. 제목은 버튼에 보이는 글자이고, 프롬프트는 눌렀을 때 실제로 전송되는 문장입니다.</p>
+<p><strong>추천 프롬프트</strong> 영역의 편집 아이콘을 누릅니다. 아래 네 가지 제목과 질문을 추가하거나 기존 항목을 수정한 뒤 <strong>저장</strong>을 누르세요. 채널에 반영하려면 다음 실습에서 에이전트도 게시해야 합니다.</p>
 
 <table>
 <tr><th>제목</th><th>프롬프트</th><th>어느 문서에서 답하나</th></tr>
@@ -3029,7 +3038,7 @@ details.fold .copybox{margin-top:0}
 <h3>실습 &#9313; 게시와 채널 추가</h3>
 
 <h4>1단계. 게시</h4>
-<p>에이전트 화면 오른쪽 위의 <strong>게시</strong>를 누릅니다.</p>
+<p>먼저 이 환경에서 에이전트를 게시할 수 있는지 확인합니다. 개인 Copilot Studio 평가판만 있으면 테스트 패널은 쓸 수 있지만 게시할 수 없습니다. 평가판이라면 강사에게 게시 가능한 실습 환경을 요청합니다. 준비되면 에이전트 화면에서 <strong>게시</strong>를 누릅니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m11-02-publish.png" alt="게시 확인 대화상자" style="max-width:1090px" width="2292" height="1338">
 <p class="cap">이름과 설명을 확인하고 <strong>게시</strong></p>
 
@@ -3074,7 +3083,7 @@ details.fold .copybox{margin-top:0}
 <p class="cap">완료되면 아래에 설치 링크가 나타납니다</p>
 
 <h4>3단계. Microsoft 365에 등록</h4>
-<p>같은 패널에서 <strong>Copilot에서 에이전트 보기</strong>를 누릅니다. 채널을 추가할 때 확인란을 체크했다면 이 버튼 하나로 Teams와 Microsoft 365 Copilot 양쪽에 설치됩니다.</p>
+<p>같은 패널의 보기 링크에서 설치 화면을 열고 <strong>추가</strong>를 누릅니다. 두 앱에 설치하는 공식 경로는 채널 설정에서 Microsoft Copilot 사용을 켠 뒤 <strong>Teams에서 에이전트 보기 → 추가</strong>를 선택하는 것입니다. Teams에 설치하려면 조직에서 Power Platform 앱을 허용해야 합니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m11-09-view-in-copilot.png" alt="Copilot에서 에이전트 보기 링크" style="max-width:1090px" width="2292" height="1338">
 <p class="cap">새 탭이 열립니다</p>
 
@@ -3119,7 +3128,7 @@ details.fold .copybox{margin-top:0}
 <ol class="steps">
 <li><b>점 세 개 메뉴 열기</b>에이전트 화면 위쪽의 <strong>...</strong>를 누르고 공유를 고릅니다. 별도의 공유 버튼이 있는 것이 아닙니다.</li>
 <li><b>대상 지정</b>동료의 이름이나 메일 주소를 넣습니다. 보안 그룹이나 조직 전체를 고를 수도 있습니다.</li>
-<li><b>권한 선택</b>대화만 하게 할지, 함께 편집하게 할지 정합니다.</li>
+<li><b>권한 선택</b>대화 권한은 개인, 보안 그룹 또는 조직 전체에 줄 수 있습니다. 공동 작성 권한은 조직 내 개인에게만 부여합니다.</li>
 <li><b>공유</b>공유를 눌러 마칩니다.</li>
 </ol>
 
@@ -3130,7 +3139,7 @@ details.fold .copybox{margin-top:0}
 </table>
 
 <h4>설치 방법 알려주기</h4>
-<p>권한만 주면 상대방 화면에 저절로 나타나지 않습니다. 채널 설정에서 설치 링크를 받아 전달해야 합니다.</p>
+<p>여기서는 대화 권한을 준 뒤 설치 링크를 보냅니다. 사용자가 스토어에서 찾아 설치하도록 구성할 수도 있습니다. 어느 방법이든 설치와 대화 권한은 별개입니다.</p>
 <ol class="steps">
 <li><b>채널 탭 열기</b>Teams 및 Microsoft 365 Copilot 채널을 다시 엽니다.</li>
 <li><b>가용성 옵션</b>패널에서 가용성 옵션을 누릅니다.</li>
@@ -3140,21 +3149,21 @@ details.fold .copybox{margin-top:0}
 <div class="note">
 <span class="t">공유가 안 될 때</span>
 <p><strong>게시부터 확인합니다.</strong> 게시하지 않은 에이전트는 공유해도 상대방이 설치할 수 없습니다.</p>
-<p><strong>상대방에게 라이선스가 있어야 합니다.</strong> Copilot Studio 사용자 라이선스가 없으면 공유해도 쓸 수 없습니다.</p>
-<p><strong>공동 작성자로 공유할 때는 권한이 하나 더 필요합니다.</strong> 상대방에게 이 환경에서 무언가를 만들 수 있는 권한인 환경 메이커 역할이 있어야 합니다. 없으면 관리자에게 요청해야 하고, 환경에 처음 들어오는 사람은 목록에 뜨기까지 10분 정도 걸립니다.</p>
+<p><strong>제작 권한과 채팅 권한을 구분합니다.</strong> 게시된 에이전트와 채널에서 대화하기만 하는 사람에게는 Copilot Studio 제작자용 라이선스가 필요하지 않습니다. 대화 권한과 채널의 앱 정책을 먼저 확인하세요. Studio에서 공유받아 편집할 사람은 별도로 제작 권한과 라이선스를 확인합니다.</p>
+<p><strong>공동 작성자로 공유할 때는 권한이 하나 더 필요합니다.</strong> 상대방에게 이 환경에서 무언가를 만들 수 있는 권한인 환경 메이커 역할이 있어야 합니다. 역할이 없으면 관리자에게 요청하세요. 새로 환경에 추가된 공동 작성자에게 공유된 에이전트가 보이기까지 최대 10분이 걸릴 수 있습니다.</p>
 <p><strong>모바일에서는 설치 링크가 동작하지 않습니다.</strong> Teams 모바일 사용자에게 배포하려면 앱 스토어에 올려야 합니다.</p>
-<p><strong>인증 설정도 봅니다.</strong> 공유해서 다른 사람이 쓰게 하려면 에이전트의 인증이 Microsoft Entra ID 기반이어야 하고, 사용자 로그인이 필요한 상태여야 합니다. 인증 없음으로 두면 공유 대상이 제한됩니다.</p>
+<p><strong>누가 대화할 수 있는지 확인합니다.</strong> Teams와 Microsoft Copilot에서 ‘Microsoft로 인증’을 쓰면 로그인한 사용자에게 공유 권한을 적용할 수 있습니다. 수동 인증이면 Microsoft Entra ID와 ‘사용자 로그인 필요’를 설정합니다. ‘인증 없음’은 접근 범위를 좁히지 않습니다. 접근 가능한 채널에서 링크를 가진 사람을 공유 명단으로 제한할 수 없으므로 사내 HR 에이전트에는 사용하지 마세요.</p>
 </div>
 
 <div class="note">
 <span class="t">조직 전체에 열려면</span>
-<p>링크를 하나씩 보내는 방식은 인원이 늘면 감당하기 어렵습니다. 전 직원이 쓰게 하려면 관리자 승인을 받아 Teams 앱 스토어와 Microsoft 365 에이전트 스토어에 올려야 합니다. 실습 환경에서는 다루지 않지만, 실제로 배포할 때 반드시 거치는 단계입니다.</p>
+<p>조직 정책이 허용하면 공유 화면에서 조직 전체에 <strong>사용자</strong> 권한을 주고 설치 링크를 사내에 안내할 수 있습니다. 조직용 스토어 목록에 올려 직원이 검색하게 하려면 별도로 관리자 승인을 요청합니다. 스토어 승인이 대화 권한을 대신하지는 않습니다.</p>
 </div>
 
 <h3>수정하면 다시 게시합니다</h3>
 <p>게시는 한 번으로 끝나지 않습니다. 오후에 커넥터와 흐름을 붙일 때마다 다시 게시해야 Copilot에 반영됩니다.</p>
-<p>채널은 다시 설정하지 않아도 됩니다. 게시만 누르면 연결된 채널에 모두 반영됩니다.</p>
-<p>다만 아이콘이나 설명을 바꾼 경우는 다릅니다. 이미 설치한 사람에게는 반영되지 않으므로 다시 설치해야 합니다.</p>
+<p>일반적인 내용 수정은 채널을 다시 연결하지 않고 게시하면 됩니다. 단, M12 이후 제작자 연결을 추가했다면 환경의 안전한 공유 정책도 확인하세요. 자격 증명 공유를 허용하지 않는 연결에 제작자 자격 증명을 넣으면 새 공유나 이미 공유된 에이전트의 재게시가 차단될 수 있습니다.</p>
+<p>앱 아이콘이나 설명을 바꾸면 배포 경로를 확인하세요. 공유 링크나 ‘나와 공유됨’에서 설치한 사용자는 다시 설치해야 새 정보를 볼 수 있습니다. 이미 관리자가 승인한 스토어 앱이라면 변경한 정보를 다시 제출해 승인을 받습니다.</p>
 </div>
 </section><section class="pg" data-pg="m12"><h2 class="mod" id="m12"><span class="num">M12</span>커넥터 <span class="pill">실습</span></h2>
 <p class="lead">Microsoft 365 앱을 연결해 대화 내용을 자동으로 기록합니다.</p>
@@ -3249,7 +3258,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>제작자 제공</td><td>만든 사람인 내 계정으로 실행됩니다. 쓰는 사람은 따로 로그인하지 않아도 됩니다</td></tr>
 <tr><td>사용자 제공</td><td>쓰는 사람이 각자 로그인해야 합니다</td></tr>
 </table>
-<p>오늘 실습에서는 모두 <strong>제작자 제공</strong>을 씁니다. 앞으로 M13과 M16에서도 같은 항목이 나옵니다.</p>
+<p>이 예시는 <strong>제작자 제공</strong> 연결을 허용한 실습 환경을 전제로 합니다. 이 방식에서는 사용자에게 없는 권한으로도 도구가 실행될 수 있습니다. 옵션이 막혀 있으면 정책을 바꾸지 말고, 대화형 실습은 필요한 권한을 가진 사용자의 연결로 진행하세요. M16의 무인 실행은 별도 조건을 확인합니다.</p>
 </div>
 </div>
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m12-w14-cred.png" alt="자격 증명 옵션이 펼쳐진 화면" style="max-width:1090px" width="2292" height="1338">
@@ -3323,9 +3332,9 @@ details.fold .copybox{margin-top:0}
 </div>
 
 <div class="note">
-<span class="t">범위 항목은 그대로 둡니다</span>
-<p><code>## 범위</code>의 답변 불가에 적힌 날씨는 지우지 않아도 됩니다. STRICT RULES에 예외를 적어 두면 대부분 그쪽을 따릅니다. 그래도 계속 거절한다면 범위에 적힌 날씨 줄을 지우고 다시 확인합니다.</p>
-<p>실무라면 둘 중 하나로 정리하는 편이 낫지만, 지금은 <strong>어느 쪽이 이기는지 보는 것</strong>도 실습의 일부입니다.</p>
+<span class="t">날씨 규칙을 한 가지로 맞춥니다</span>
+<p><code>## 범위</code>의 답변 불가 목록에서 날씨를 빼고 저장합니다. 다른 업무 외 질문은 계속 제한하세요. <code>STRICT RULES</code>는 문단 제목일 뿐, 서로 반대되는 지침 중 어느 쪽을 따를지 정하는 설정이 아닙니다.</p>
+<p>실습 뒤에 날씨 도구를 지운다면 허용 규칙도 지우고 답변 범위를 원래대로 돌려놓습니다.</p>
 </div>
 
 <h4>5단계. 다시 테스트</h4>
@@ -3364,7 +3373,7 @@ details.fold .copybox{margin-top:0}
 <h3>실습 &#9313; 대화 기록을 Excel에 남기기</h3>
 
 <div class="new"><span class="tag"></span>
-<p>앞의 실습은 사용자가 물어봐야 커넥터가 돌았습니다. 이번에는 다릅니다. <strong>사용자가 부르지 않아도</strong> 답변이 나갈 때마다 스스로 실행되는 토픽을 만듭니다.</p>
+<p>앞의 실습은 사용자가 물어봐야 커넥터가 돌았습니다. 이번에는 다릅니다. <strong>생성형 오케스트레이션</strong>이 토픽, 도구 또는 지식을 하나 이상 호출한 뒤 사용자에게 보낼 답변을 생성하면 실행되는 토픽을 만듭니다. 메시지 노드가 직접 보낸 문장까지 모두 기록하는 기능은 아닙니다.</p>
 <p><a href="#m10">M10</a>에서 만든 토픽은 트리거가 <strong>에이전트가 선택</strong>이었습니다. 이번 토픽은 트리거를 바꿔서 답변이 나가기 직전이라는 특정 시점에 걸리게 합니다.</p>
 <p>기록할 Excel 파일을 먼저 만들고, 그다음 토픽을 붙입니다.</p>
 </div>
@@ -3560,14 +3569,14 @@ details.fold .copybox{margin-top:0}
 <p class="cap">노드의 <strong>&hellip;</strong>에서 속성을 엽니다</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m12_image18.png" alt="최종 사용자 인증을 제작자 제공 자격 증명으로 설정한 화면" style="max-width:1090px" width="1135" height="616">
-<p class="cap">날씨 커넥터와 같이 <strong>제작자 제공 자격 증명</strong>으로 둡니다</p>
+<p class="cap">제작자 연결을 허용한 환경에서만 실습용 파일에 쓸 수 있는 제작자 연결을 선택합니다. 사용자 연결을 쓰면 각 사용자에게 파일 쓰기 권한이 필요합니다. 권한을 맞추려고 실제 HR 기록 파일을 사용자 전체에 공유하지 마세요.</p>
 
 <p>토픽을 <strong>저장</strong>합니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m12-x37-save.png" alt="토픽을 저장하는 화면" style="max-width:1090px" width="2292" height="1338">
 <p class="cap">여기서 유형 오류가 남아 있으면 저장되지 않습니다</p>
 
 <h4>9단계. 테스트</h4>
-<p>테스트 패널에서 아무 질문이나 던집니다. 여기서는 <code>연차 총 며칠이야</code>로 해봅니다.</p>
+<p>새 테스트 대화에서 <code>연차 총 며칠이야</code>라고 물어봅니다. 활동 창에서 지식을 조회한 뒤 생성형 답변을 만들었는지 확인하고 Excel의 새 행을 확인합니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m12-x38-test.png" alt="테스트 패널에서 질문하는 화면" style="max-width:1090px" width="2292" height="1338">
 <p class="cap">Record 토픽을 부르지 않았는데도 함께 돌아갑니다</p>
 
@@ -3575,7 +3584,7 @@ details.fold .copybox{margin-top:0}
 <p class="cap">답변이 만들어지는 동안 활동 창에 Record Topic이 함께 보입니다</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m12-x40-result.png" alt="연차 안내 답변이 나온 화면" style="max-width:1090px" width="2292" height="1338">
-<p class="cap">사용자에게는 평소와 똑같이 보입니다. 기록되는 줄 모릅니다</p>
+<p class="cap">이 예시에서는 기록 확인 메시지를 따로 보내지 않습니다. 실습에는 가상의 질문만 쓰세요. Teams에 배포하기 전에는 조직의 개인정보 처리방침에 맞게 기록 항목과 용도를 알리고 안내 링크를 등록하세요.</p>
 
 <p>답변 아래 <strong>참조</strong>를 누르면 어느 문서를 근거로 삼았는지 볼 수 있습니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-shots/m12-x41-refclick.png" alt="참조를 누르는 화면" style="max-width:1090px" width="2292" height="1338">
@@ -3596,7 +3605,7 @@ details.fold .copybox{margin-top:0}
 </div>
 </div>
 <h3>넣은 값을 다시 보면</h3>
-<p>Record 토픽은 사용자가 불러서 실행되는 토픽이 아닙니다. <strong>AI가 생성한 응답이 곧 전송됩니다</strong> 트리거를 달아 두었기 때문에 답변이 나갈 때마다 한 번씩 돕니다. 사용자 화면에는 아무것도 나타나지 않습니다.</p>
+<p>Record 토픽은 사용자가 불러서 실행되는 토픽이 아닙니다. <strong>AI가 생성한 응답이 곧 전송됩니다</strong> 트리거는 오케스트레이터가 토픽, 도구 또는 지식을 호출한 뒤 생성형 답변을 보내려 할 때 실행됩니다. 따라서 Excel에 행이 없다는 사실만으로 해당 대화가 없었다고 판단하지 마세요.</p>
 
 <div class="note">
 <span class="t">네 값을 그렇게 넣은 이유</span>
@@ -3622,7 +3631,7 @@ details.fold .copybox{margin-top:0}
 <div class="note">
 <span class="t">행이 추가되지 않으면</span>
 <p>Excel 파일이 <strong>표</strong>로 되어 있는지 먼저 봅니다. 일반 셀 범위면 커넥터가 행을 넣지 못합니다. 파일을 열었을 때 표 디자인 탭이 보여야 합니다.</p>
-<p>그다음 토픽의 트리거가 <strong>AI가 생성한 응답이 곧 전송됩니다</strong>로 되어 있는지, 자격 증명이 제작자 제공인지 확인합니다. 파일을 열어 둔 채로 두면 반영이 늦어 보일 수 있으니 닫고 다시 열어 봅니다.</p>
+<p>트리거가 실행됐는지 활동 창에서 먼저 확인합니다. 실행됐다면 Excel 연결 계정에 파일 쓰기 권한이 있는지 확인하세요. 성공한 행 추가도 반영까지 최대 30초 걸릴 수 있습니다. 기다리는 동안 같은 파일을 다른 앱에서 수정하거나 바로 테스트를 반복하지 마세요.</p>
 </div>
 
 <div class="note">
@@ -3638,7 +3647,7 @@ details.fold .copybox{margin-top:0}
 <h3>정리</h3>
 <ul>
 <li>커넥터는 앱 하나에 동작 하나를 붙이는 가장 단순한 도구입니다</li>
-<li>Record 토픽은 사용자가 부르지 않아도 응답이 나갈 때마다 스스로 실행됩니다</li>
+<li>Record 토픽은 오케스트레이터가 토픽·도구·지식을 호출해 만든 답변을 전송하기 직전에 실행됩니다</li>
 <li>쌓인 기록으로 지식을 어디부터 보강할지 판단합니다</li>
 <li>여러 단계가 필요해지면 M13의 에이전트 흐름으로 넘어갑니다</li>
 </ul>
@@ -3672,9 +3681,9 @@ details.fold .copybox{margin-top:0}
 </table>
 
 <h4>1단계. 새 흐름 만들기</h4>
-<p>좌측 메뉴에서 흐름을 클릭하고 새 에이전트 흐름을 선택합니다.</p>
+<p>먼저 흐름을 쓸 수 있는 라이선스와 에이전트가 있는 Dataverse 환경을 확인합니다. Dataverse for Teams 환경은 이 흐름을 지원하지 않습니다. 흐름 목록에서 빈 에이전트 흐름을 만들거나 에이전트의 <strong>도구 → 도구 추가 → 새 에이전트 흐름</strong>을 선택하세요. 도구에서 시작하면 호출 트리거와 응답 노드가 이미 있으므로 2단계와 4단계에서는 노드를 중복 추가하지 말고 기존 카드에 입출력만 설정합니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m13-1_image1.png" alt="에이전트 흐름 목록에서 새 흐름을 만드는 화면" style="max-width:1042px" width="1042" height="478">
-<p class="cap">여기서부터는 Power Automate 화면입니다</p>
+<p class="cap">Copilot Studio 안의 에이전트 흐름 디자이너에서 작업합니다. 이 실습을 위해 Power Automate 포털로 옮길 필요는 없습니다</p>
 
 <h4>2단계. 트리거 설정</h4>
 <p>트리거 추가 화면에서 에이전트를 검색해 에이전트가 흐름을 호출할 때를 선택합니다.</p>
@@ -3726,7 +3735,7 @@ details.fold .copybox{margin-top:0}
 <p class="cap">메시지를 받을 팀을 고릅니다</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m13-1_image15.png" alt="채널을 선택하는 화면" style="max-width:1042px" width="1042" height="670">
-<p class="cap">문의를 받을 채널을 고릅니다</p>
+<p class="cap">Teams 연결 계정이 게시할 수 있는 실습용 표준 채널을 고릅니다. 이 동작은 비공개 채널에 메시지를 보낼 수 없습니다. 실제 인사 문의는 테스트에 쓰지 마세요.</p>
 
 <h4>6단계. 메시지 본문 작성</h4>
 <p>메시지 영역에 다음 세 줄을 입력합니다.</p>
@@ -3746,7 +3755,7 @@ details.fold .copybox{margin-top:0}
 <p class="cap">동적 콘텐츠에서 mySender를 고릅니다</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m13-1_image18.png" alt="메시지 본문이 완성된 화면" style="max-width:1042px" width="1042" height="670">
-<p class="cap">세 항목이 모두 매핑되면 초안을 저장합니다</p>
+<p class="cap">세 항목을 연결했으면 초안을 저장한 뒤 흐름을 게시합니다. 다음 단계에서는 게시한 흐름을 수동으로 실행해 실습 채널에 메시지 한 건이 도착하는지 확인합니다</p>
 
 <h4>7단계. 흐름 테스트</h4>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m13-1_image19.png" alt="완성된 흐름 전체 구조와 테스트 버튼" style="max-width:1042px" width="1042" height="670">
@@ -3772,8 +3781,8 @@ details.fold .copybox{margin-top:0}
 <h4>9단계. 흐름이 쓸 계정 지정</h4>
 
 <div class="new"><span class="tag"></span>
-<p>이 흐름은 Teams에 메시지를 올립니다. <strong>누구 이름으로 올릴지</strong>를 여기서 정합니다. 앞의 커넥터에서 자격 증명을 골랐던 것과 같은 이야기인데, 흐름에서는 개요 탭의 <strong>연결 참조 관리</strong> 화면에서 정합니다.</p>
-<p>앞 단계의 수동 테스트는 내 계정으로 돌기 때문에 그대로 성공했습니다. 에이전트가 부를 때는 흐름에 지정된 연결을 쓰므로 여기서 본인 연결을 지정해 둡니다.</p>
+<p>이 흐름은 Teams에 메시지를 올립니다. 여기서는 <strong>어느 연결의 권한으로 Teams에 게시할지</strong> 정합니다. 메시지에 보이는 게시자는 5단계의 ‘게시 주체’가 정합니다. ‘흐름 봇’이라면 제작자의 연결을 써도 봇 이름으로 표시됩니다. 앞의 커넥터에서 자격 증명을 골랐던 것과 같은 이야기인데, 흐름에서는 개요 탭의 <strong>연결 참조 관리</strong> 화면에서 정합니다.</p>
+<p>수동 테스트가 성공해도 다른 사용자의 호출이 성공한다는 뜻은 아닙니다. 이 실습에서는 조직 정책이 허용할 때만 실습 채널에 게시할 수 있는 고정 연결을 선택합니다. 배포 전에는 실제 사용자 권한으로도 확인합니다.</p>
 </div>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m13-1_image25.png" alt="개요 탭에서 연결 참조 관리를 클릭하는 화면" style="max-width:1042px" width="1042" height="670">
@@ -3782,8 +3791,8 @@ details.fold .copybox{margin-top:0}
 <div class="new"><span class="tag"></span>
 <p>Microsoft Teams 줄에서 <strong>본인 연결을 직접 지정</strong>합니다. 그러면 내 Teams 권한으로 메시지가 올라갑니다.</p>
 <div class="note">
-<span class="t">실행 전용 사용자가 제공함을 고르면 안 됩니다</span>
-<p>같은 화면에 <strong>실행 전용 사용자가 제공함</strong>이라는 선택지가 있습니다. 이것은 <strong>흐름을 부르는 사람의 계정</strong>으로 메시지를 올린다는 뜻입니다. 그 사람에게 Teams 연결이 없으면 실패합니다.</p>
+<span class="t">실행 전용 사용자가 연결을 제공하는 경우</span>
+<p>같은 화면에 <strong>실행 전용 사용자가 제공함</strong>이라는 선택지가 있습니다. 이것은 <strong>흐름을 부르는 사람의 계정</strong>으로 메시지를 올린다는 뜻입니다. 지원되는 인증 채널에서는 사용자에게 연결을 만들거나 로그인하라는 안내가 나올 수 있습니다. 연결 계정에 대상 채널 게시 권한이 있어야 합니다.</p>
 <p>실습에서는 내 계정으로 고정해야 하므로 이쪽을 고르지 않습니다.</p>
 </div>
 </div>
@@ -3804,12 +3813,12 @@ details.fold .copybox{margin-top:0}
 <div class="new"><span class="tag"></span>
 <div class="note">
 <span class="t">도구 목록에 흐름이 안 뜬다면</span>
-<p>게시 말고도 두 가지가 맞아야 합니다.</p>
+<p>흐름이 에이전트와 같은 Power Platform 환경의 솔루션에 있는지 먼저 확인합니다. 이 실습에서 사용하는 호출 트리거와 응답 동작을 넣고 흐름을 게시한 뒤 도구 목록에서 찾으세요. 아래 두 항목은 목록 표시가 아니라 동기 호출의 실행 조건입니다.</p>
 <ul>
 <li><strong>에이전트에게 응답</strong> 동작에서 비동기 응답이 꺼져 있어야 합니다</li>
-<li>흐름이 <strong>100초 안에</strong> 끝나야 합니다</li>
+<li>동기 방식에서는 <strong>100초 안에 응답 동작</strong>을 실행해야 합니다. 응답 뒤에 둔 작업은 계속 실행될 수 있습니다</li>
 </ul>
-<p>실습에서 만든 흐름은 둘 다 자동으로 만족합니다. 나중에 단계가 늘어나 시간이 걸리는 흐름을 만들 때 걸립니다.</p>
+<p>이 실습에서는 Teams 게시가 끝났다는 결과를 바로 받아야 하므로 동기 응답을 유지하고 실행 기록에서 지연을 확인합니다. 새 인프라를 쓰는 환경에서는 긴 작업에 비동기 응답도 사용할 수 있습니다. 완료 알림은 Teams에서 지원하지만 Microsoft Copilot과 전화 채널에서는 지원하지 않습니다.</p>
 </div>
 </div>
 
@@ -3856,11 +3865,11 @@ details.fold .copybox{margin-top:0}
 <div class="new"><span class="tag"></span>
 <p><code>myRequest</code>는 값을 지정하지 않습니다. 대신 <strong>설명</strong>에 다음을 적습니다.</p>
 <pre><code>사용자가 HR에 전달하고자 하는 문의사항입니다.</code></pre>
-<p>이 설명을 보고 오케스트레이터가 사용자의 말에서 문의 내용을 찾아냅니다. <a href="#m9">M9</a>에서 본 것처럼 입력값의 이름과 설명도 판단 근거가 됩니다. 비워 두면 값이 채워지지 않습니다.</p>
+<p>이 설명을 보고 오케스트레이터가 사용자의 말에서 문의 내용을 찾아냅니다. <a href="#m9">M9</a>에서 본 것처럼 입력값의 이름과 설명도 판단 근거가 됩니다. 설명을 적으면 어떤 내용을 추출할지 더 분명해집니다. 대화에서 필수 입력값을 찾지 못하면 에이전트가 사용자에게 물을 수 있습니다.</p>
 </div>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m13-2_image7.png" alt="myRequest에 설명을 입력하는 화면" style="max-width:1042px" width="1042" height="670">
-<p class="cap">설명을 적어야 오케스트레이터가 사용자 말에서 값을 뽑아냅니다</p>
+<p class="cap">설명에는 사용자 말에서 어느 부분을 문의 내용으로 가져올지 적습니다</p>
 
 <h4>4단계. 완료 설정</h4>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m13-2_image8.png" alt="실행 후 생성형 AI로 응답 작성을 선택한 화면" style="max-width:1042px" width="1042" height="670">
@@ -3909,7 +3918,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>4</td><td>에이전트에게 응답</td><td>완료 결과 반환</td></tr>
 </table>
 
-<h4>1단계. 프롬프트 실행 노드 추가</h4>
+<h4>1단계. 프롬프트 실행 노드 추가</h4><p>이 단계를 추가한 뒤에는 흐름 디자이너나 에이전트의 테스트 패널에서 실행해도 프롬프트가 Copilot 크레딧을 씁니다. 환경에 용량이 있는지 먼저 확인하세요. 용량을 쓸 수 없으면 앞에서 확인한 Teams 게시 흐름을 그대로 두고 프롬프트 실습만 건너뜁니다.</p>
 <p>흐름 디자이너에서 트리거와 메시지 게시 사이의 더하기 버튼을 누르고 작업 추가, AI 기능, 프롬프트 실행을 선택합니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m13-3_image0.png" alt="트리거와 메시지 게시 사이에 프롬프트 실행 노드가 추가된 화면" style="max-width:1090px" width="1672" height="918">
 <p class="cap">노드가 사이에 들어갔습니다</p>
@@ -3958,7 +3967,7 @@ details.fold .copybox{margin-top:0}
 </div>
 
 <h4>4단계. 메시지 본문 교체</h4>
-<p>기존 세 줄을 지우고 다음처럼 다시 씁니다. 이제 원본 대신 AI가 다듬은 결과를 그대로 게시합니다.</p>
+<p>이 실습에서는 가상의 문의를 사용합니다. 기존 세 줄을 아래 내용으로 바꿔 AI가 쓴 초안을 실습 채널에 게시하세요. 실제 HR 문의에 적용할 때는 요청자의 역할이나 추천 대응이 원문과 다를 수 있으므로 담당자가 원문과 대조하기 전에는 공식 답변으로 사용하지 않습니다.</p>
 <table>
 <tr><th>줄</th><th>내용</th></tr>
 <tr><td>1</td><td>시각 : 뒤에 fx로 <code>utcNow()</code></td></tr>
@@ -3971,7 +3980,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">Text가 보이지 않으면</span>
-<p>앞 단계에서 매개 변수 매핑이 저장되지 않은 것입니다. 캔버스를 한 번 클릭해 노드를 새로 고친 뒤 다시 시도합니다.</p>
+<p>프롬프트의 출력 형식이 <strong>Text</strong>인지 먼저 확인합니다. 프롬프트를 저장한 뒤 그 아래의 Teams 게시 동작에서 동적 콘텐츠를 열고, 프롬프트 실행 단계의 텍스트 출력을 고릅니다.</p>
 </div>
 
 <h4>5단계. 저장과 게시</h4>
@@ -4013,7 +4022,7 @@ details.fold .copybox{margin-top:0}
 <table>
 <tr><th>입력</th><th>하는 일</th><th>예</th></tr>
 <tr><td>텍스트</td><td>생성, 분류, 요약, 추출</td><td>문의 내용을 카테고리로 자동 분류</td></tr>
-<tr><td>이미지 또는 문서</td><td>이미지와 문서 인식</td><td>영수증 사진에서 금액과 일자 추출</td></tr>
+<tr><td>이미지 또는 문서</td><td>이미지와 문서 인식</td><td>영수증 사진에서 금액과 일자 추출</td></tr><tr><td>Power Fx</td><td>수식으로 계산한 값을 프롬프트에 넣기</td><td>오늘 날짜를 구해 넣기</td></tr>
 </table>
 
 <h4>텍스트: 자동 분류</h4>
@@ -4027,7 +4036,7 @@ details.fold .copybox{margin-top:0}
 <p>프롬프트 문장만 바꾸면 분류 기준이 바뀝니다. 코드를 쓰지 않습니다.</p>
 
 <h4>이미지와 문서: 추출</h4>
-<p>영수증 사진을 넣으면 필요한 항목만 뽑아냅니다.</p>
+<p>흐름에서 실행하는 프롬프트에 영수증 사진을 넣고 금액과 일자를 추출해 봅니다. 기본 파일 입력 형식은 PNG, JPG, JPEG, PDF입니다. 이 이미지·문서 입력은 Copilot Studio 에이전트에 프롬프트를 직접 도구로 추가한 경우에는 지원되지 않습니다.</p>
 <table>
 <tr><th>입력</th><th>추출 결과</th></tr>
 <tr><td rowspan="3">영수증 이미지</td><td>금액 45,000원</td></tr>
@@ -4038,7 +4047,7 @@ details.fold .copybox{margin-top:0}
 <h3>코드 인터프리터</h3>
 <p><strong>코드 인터프리터</strong> 설정을 켜면 프롬프트가 코드를 만들어 실행합니다. 계산이나 파일 변환처럼 문장 생성만으로는 안 되는 작업을 맡길 수 있습니다. 표가 든 파일 하나를 받아 합계를 계산하고 정리해 돌려주는 식입니다.</p>
 <p>다만 파일 여러 개를 한 번에 처리하거나 결과 파일을 여럿 만드는 것은 아직 지원되지 않습니다.</p>
-<p>별도의 프롬프트 종류가 아니라 프롬프트의 설정 항목입니다.</p>
+<p>별도의 프롬프트 종류는 아닙니다. 프롬프트 설정에서 코드 인터프리터를 켭니다. 퍼블릭 클라우드에서 지원하며 소버린 클라우드에서는 지원하지 않습니다. 코드 생성과 실행에는 프리미엄 요율이 적용됩니다.</p>
 
 <h3>오늘 과정과의 연결</h3>
 <p>M13에서 사용한 것은 텍스트 입력 방식입니다. 문의 내용을 받아 Teams에 올릴 문장을 다듬었습니다. 프롬프트 문장만 바꾸면 동작이 달라지므로 코드를 쓸 일이 없습니다.</p>
@@ -4046,12 +4055,12 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">크레딧을 씁니다</span>
-<p>AI 프롬프트는 실행될 때마다 크레딧을 소비합니다. 흐름이 자주 도는 자리에 넣을 때는 사용량을 함께 확인합니다.</p>
+<p>M13의 에이전트 흐름 안에서 프롬프트를 실행하면 Copilot 크레딧을 씁니다. 실행 전에 환경의 용량을 확인하세요. 일반 Power Automate 흐름은 사용 가능한 AI Builder 크레딧을 먼저 쓰고 부족하면 Copilot 크레딧을 사용합니다.</p>
 
 <div class="note">
 <span class="t">테스트도 소비될 때가 있습니다</span>
 <p>어디에 넣었느냐에 따라 다릅니다. <strong>토픽 안</strong>에 넣은 프롬프트를 테스트 패널에서 돌려 보는 것은 소비되지 않습니다. 그런데 <strong>흐름 안</strong>에 넣은 프롬프트는 테스트로 돌려도 소비됩니다.</p>
-<p>오늘 실습에서 크게 문제될 양은 아니지만, 흐름을 반복해서 돌려 볼 때는 알고 있는 편이 낫습니다.</p>
+<p>문구만 고쳤다면 먼저 프롬프트 작성기의 <strong>테스트</strong>로 분류 결과를 확인하세요. 이 테스트는 무료입니다. 전체 흐름과 Teams 게시까지 확인할 때만 흐름을 실행합니다.</p>
 </div>
 </div>
 
@@ -4071,7 +4080,7 @@ details.fold .copybox{margin-top:0}
 <h3>정리</h3>
 <ul>
 <li>AI 프롬프트는 규칙대로만 돌던 흐름 안에 판단하는 단계를 넣는 기능입니다</li>
-<li>입력은 텍스트와 이미지 문서 두 가지입니다</li>
+<li>텍스트와 이미지·문서를 입력으로 쓰거나 Power Fx 수식으로 계산한 값을 넣을 수 있습니다</li>
 <li>코드 인터프리터는 별도 종류가 아니라 프롬프트의 설정입니다</li>
 <li>프롬프트 문장만 고치면 동작이 바뀝니다. 코드를 쓰지 않습니다</li>
 <li>에이전트 없이 Power Automate에서 단독으로도 씁니다</li>
@@ -4084,13 +4093,13 @@ details.fold .copybox{margin-top:0}
 <div class="new"><span class="tag"></span>
 <div class="note">
 <span class="t">시작하기 전에</span>
-<p>이 모듈은 법무 에이전트의 지식으로 <strong>공개 웹사이트</strong>를 씁니다. 외부 사이트 수집이 막힌 조직에서는 진행되지 않습니다. 두 가지 중에 고르시면 됩니다.</p>
+<p>이 모듈은 법무 에이전트의 지식으로 <strong>공개 웹사이트</strong>를 씁니다. 조직에서 공개 웹사이트 지식을 허용하지 않으면 아래 파일 대체 실습을 선택하세요. 두 가지 중에 고르시면 됩니다.</p>
 <p><b>대체 방법.</b> 웹사이트 대신 <a href="#prep">사전 준비</a>에서 받은 실습 파일 중 <code>휴가_근태_가이드.docx</code>를 법무 에이전트의 지식으로 올립니다. 내용은 다르지만 위임 구조를 확인하는 데는 문제가 없습니다.</p>
 <p><b>건너뛰기.</b> 시간이 부족하면 이 모듈은 넘어가도 됩니다. 뒤의 M16은 이 실습 결과가 없어도 진행됩니다.</p>
 </div>
 </div>
 
-<p>에이전트는 다른 에이전트를 도구로 호출할 수 있습니다. 공식 문서에서는 이를 <strong>연결된 에이전트</strong> 또는 <strong>자식 에이전트</strong>라고 부르는데, 사용자의 질문을 받아 알맞은 전문 에이전트에게 넘기는 구조를 만들게 됩니다.</p>
+<p>이 실습에서는 독립적으로 만들어 게시한 HR·법무 도우미를 호스트에 <strong>연결된 에이전트</strong>로 추가합니다. <strong>자식 에이전트</strong>는 메인 에이전트 안에 새로 만드는 구성 요소입니다. 이번에는 자식 에이전트를 만들지 않습니다.</p>
 
 <table>
 <tr><th>역할</th><th>담당 영역</th></tr>
@@ -4102,7 +4111,7 @@ details.fold .copybox{margin-top:0}
 <h3>실습 &#9312; 법무 에이전트 만들기</h3>
 
 <h4>1단계. 에이전트 생성</h4>
-<p><a href="#m4">M4</a>에서 HR 도우미를 만들 때와 같은 방법입니다. 홈 화면 아래쪽 <strong>다른 빌드 방법</strong>에서 <strong>에이전트(표준)</strong>를 고른 뒤, <strong>처음부터 빌드 시작</strong>의 <strong>에이전트</strong> 카드를 누릅니다.</p>
+<p><a href="#m4">M4</a>에서 HR 도우미를 만들 때와 같은 방법입니다. 미리 보기 홈에서는 <strong>다른 빌드 방법 → 에이전트(표준)</strong>를 선택합니다. 클래식 홈에서는 <strong>처음부터 빌드 시작</strong>에서 시작합니다. 두 경로 중 하나만 사용하세요.</p>
 
 <p>이름을 넣고 <strong>에이전트 설정(선택 사항)</strong>을 펼쳐 언어를 한국어로, 솔루션을 앞서 만든 것으로 지정한 뒤 만들기를 누릅니다.</p>
 
@@ -4161,7 +4170,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">웹사이트를 참조 자료로 붙일 때</span>
-<p>해당 사이트의 공개 콘텐츠를 주기적으로 수집해 참조합니다. 실습 환경에서 수집이 제한되면 법무 관련 샘플 문서를 파일로 올려도 됩니다.</p>
+<p>에이전트가 사이트 전체를 정기적으로 복사해 두는 방식이 아닙니다. 지정한 URL 범위에서 Bing 검색 색인에 있는 공개 페이지를 찾아 답합니다. 법령 원문이 공개되어 있어도 원하는 조항을 찾는다는 보장은 없습니다. 색인에서 찾지 못하면 사용이 허가된 샘플 문서를 올려 테스트하세요.</p>
 </div>
 
 <h4>4단계. 설정 확인</h4>
@@ -4182,7 +4191,7 @@ details.fold .copybox{margin-top:0}
 <h4>5단계. 테스트와 게시</h4>
 
 <div class="new"><span class="tag"></span>
-<p>테스트 패널에서 법률 질문을 던져 봅니다.</p>
+<p>법령 사이트를 연결했다면 아래 질문을 하고 답에 나온 조항을 원문과 대조합니다. 휴가 가이드로 대체했다면 지침의 범위를 그 문서의 사내 규정으로 맞추고, 문서에 답이 있는 질문을 사용하세요. 호스트에서도 법무 도우미에 그 규정을 물어 활동 창에서 위임 대상을 확인합니다.</p>
 <pre><code>형법상 절도죄를 설명해줘</code></pre>
 </div>
 
@@ -4195,7 +4204,7 @@ details.fold .copybox{margin-top:0}
 <h3>실습 &#9313; 슈퍼 호스트 만들기</h3>
 
 <h4>1단계. 에이전트 생성</h4>
-<p>실습 &#9312;의 1단계와 같은 방법으로 만듭니다. 홈 화면 아래쪽 <strong>다른 빌드 방법</strong>에서 <strong>에이전트(표준)</strong>를 고른 뒤, <strong>처음부터 빌드 시작</strong>의 <strong>에이전트</strong> 카드를 누릅니다.</p>
+<p>실습 &#9312;의 1단계에서 사용한 경로로 표준 에이전트를 하나 더 만듭니다. 홈이 다르게 보이면 <a href="#m4">M4의 두 경로</a> 중 현재 화면에 맞는 쪽을 따르세요.</p>
 <img loading="lazy" decoding="async" class="shot old" src="ecl-img/m15_image13.png" alt="에이전트 목록에서 두 에이전트를 확인하고 고급 만들기를 클릭하는 화면" style="max-width:1090px" width="1135" height="474">
 <p class="cap old">HR 도우미와 법무 도우미가 모두 게시된 상태인지 확인합니다</p>
 
@@ -4215,10 +4224,10 @@ details.fold .copybox{margin-top:0}
 
 <h4>2단계. 에이전트 연결</h4>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m15_image16.png" alt="에이전트 탭에서 추가를 클릭하는 화면" style="max-width:1090px" width="1135" height="616">
-<p class="cap">상단 에이전트 탭에서 추가합니다</p>
+<p class="cap">슈퍼 호스트에서 생성형 오케스트레이션을 켠 뒤 <strong>에이전트 → 추가</strong>를 선택합니다. 클래식 오케스트레이션에서는 설명을 바탕으로 다른 에이전트를 자동 선택할 수 없습니다.</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m15_image17.png" alt="모두 보기를 클릭해 전체 목록을 여는 화면" style="max-width:1090px" width="1135" height="777">
-<p class="cap">외부 에이전트에 연결에서 Copilot Studio를 고르고, 모두 보기를 눌러 전체 목록을 엽니다</p>
+<p class="cap">추가 화면에서 같은 환경의 에이전트를 선택하는 목록을 찾습니다. 새 자식 에이전트를 만들거나 외부 서비스에 연결하지 말고, 이미 게시한 Copilot Studio 에이전트를 고르세요</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m15_image18.png" alt="목록에서 법무 도우미를 선택하는 화면" style="max-width:1090px" width="1135" height="777">
 <p class="cap">법무 도우미를 선택합니다</p>
@@ -4232,7 +4241,7 @@ details.fold .copybox{margin-top:0}
 </div>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m15_image19.png" alt="설명과 지침을 확인하고 추가하는 화면" style="max-width:1090px" width="1135" height="777">
-<p class="cap">설명을 확인하고 추가합니다</p>
+<p class="cap">호스트가 법무 도우미를 언제 부를지 설명에 적습니다. 문의에 이전 대화 전체가 필요하지 않으면 ‘이 에이전트에 대화 기록 전달’을 해제하고 추가하세요.</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m15_image20.png" alt="연결된 에이전트의 세부 정보 화면" style="max-width:1090px" width="1135" height="777">
 <p class="cap">연결 상태를 확인합니다</p>
@@ -4254,11 +4263,11 @@ details.fold .copybox{margin-top:0}
 <h4>4단계. 게시와 테스트</h4>
 
 <div class="new"><span class="tag"></span>
-<p>연결되는 쪽인 법무 도우미와 HR 도우미는 <strong>반드시 게시되어 있어야</strong> 목록에 나오고 호출됩니다. 슈퍼 호스트 자신은 테스트 패널에서 확인하는 동안에는 게시하지 않아도 되지만, 다른 사람이 쓰게 하려면 게시해야 합니다.</p>
+<p>연결되는 쪽인 법무 도우미와 HR 도우미는 <strong>반드시 게시되어 있어야</strong> 목록에 나오고 호출됩니다. 호스트는 테스트 패널에서만 확인할 때는 게시하지 않아도 됩니다. 배포할 때는 호스트를 게시하고, 인증 설정에 따라 실제 사용자에게 HR·법무 도우미의 사용 권한도 줍니다. 호스트를 공유한 뒤 제작자 계정이 아닌 사용자 계정으로 두 경로를 각각 확인하세요.</p>
 </div>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m15_image24.png" alt="HR 질문이 HR 도우미로 전달된 화면" style="max-width:1090px" width="1135" height="777">
-<p class="cap">연차 질문은 HR 도우미가 처리합니다</p>
+<p class="cap">활동 창에서 연차 질문이 HR 도우미로 전달됐는지 확인합니다. 이어서 M10의 담당자 조회도 시험하세요. 연결된 에이전트의 지침에 넣은 변수는 에이전트가 시작할 때 평가됩니다. 같은 턴에 Contact 토픽이 찾은 새 값을 답에 쓰려면 토픽의 <strong>세부 정보 → 출력</strong>에 텍스트 변수를 만들고 조회 결과를 그 변수에 담습니다. HR 지침에는 Contact 토픽이 반환한 값으로 답하라고 적고 HR 도우미를 다시 게시하세요.</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m15_image25.png" alt="법률 질문이 법무 도우미로 전달된 화면" style="max-width:1090px" width="1135" height="777">
 <p class="cap">법률 질문은 법무 도우미가 처리합니다</p>
@@ -4297,12 +4306,12 @@ details.fold .copybox{margin-top:0}
 </table>
 
 <h3>사람이 최종 판단하는 구조</h3>
-<p>AI가 답변을 바로 발송하지 않고 담당자가 검토한 뒤 발송하는 구조입니다. 공식 문서에서는 <strong>인간 참여 제어</strong>, 영문으로는 human-in-the-loop이라고 표현합니다. AI가 속도를 담당하고 사람이 판단을 담당합니다. 담당자는 초안을 확인하고 필요한 부분만 고치면 되므로 처리 시간이 줄어들면서도 최종 판단은 사람이 유지합니다.</p>
+<p>아래에서 구성할 자동 작업은 검토 담당자에게 초안 메일을 보내는 단계까지입니다. 문의자에게 보낼 답은 담당자가 원문과 근거를 확인한 뒤 직접 발송합니다. Outlook의 ‘메일 보내기(V2)’ 자체는 승인을 기다리는 작업이 아닙니다. 공식 문서에서는 <strong>인간 참여 제어</strong>, 영문으로는 human-in-the-loop이라고 표현합니다. AI가 속도를 담당하고 사람이 판단을 담당합니다. 담당자는 초안을 확인하고 필요한 부분만 고치면 되므로 처리 시간이 줄어들면서도 최종 판단은 사람이 유지합니다.</p>
 
-<p>이번 실습에서는 초안이 설문에 적은 주소로 도착합니다. 실제로 운영할 때는 받는 주소를 담당자로 고정하고, 담당자가 확인한 뒤 문의자에게 보내는 순서로 바꿉니다.</p>
+<p>실습부터 수신자를 본인이 확인할 수 있는 내부 검토용 메일 주소로 고정합니다. 설문에 적힌 이메일은 응답자가 입력한 연락처일 뿐입니다. 초안의 수신자나 본인 확인 수단으로 사용하지 마세요.</p>
 
 <h3>실습 &#9312; Forms 설문 만들기</h3>
-<p>문의를 접수할 설문을 만듭니다. 여기에 응답이 제출되면 에이전트가 자동으로 실행됩니다.</p>
+<p>Forms 커넥터는 조직 계정으로 연결합니다. 해당 계정으로 관리할 수 있는 실습용 설문을 만들고 가상의 문의만 입력하세요. 새 트리거를 에이전트와 함께 게시한 뒤부터 설문 제출에 자동으로 반응합니다.</p>
 
 <div class="new"><span class="tag"></span>
 <p><a href="https://forms.office.com">forms.office.com</a>에 접속해 <strong>새 양식</strong>을 누릅니다.</p>
@@ -4315,7 +4324,7 @@ details.fold .copybox{margin-top:0}
 <table>
 <tr><th>질문</th><th>용도</th></tr>
 <tr><td>문의 내용</td><td>에이전트가 분석할 원문</td></tr>
-<tr><td>연락 가능한 이메일</td><td>답변을 받을 주소</td></tr>
+<tr><td>연락 가능한 이메일</td><td>담당자가 검토할 연락처(실습용 가상 주소). 자동 메일의 받는 사람으로 사용하지 않습니다</td></tr>
 </table>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image2.png" alt="문의 내용과 이메일 질문을 만든 화면" style="max-width:1090px" width="1096" height="893">
@@ -4327,7 +4336,7 @@ details.fold .copybox{margin-top:0}
 <h3>실습 &#9313; 트리거 추가</h3>
 
 <h4>1단계. 트리거 추가 시작</h4>
-<p>HR 도우미의 개요 탭에서 트리거 추가를 클릭합니다.</p>
+<p>실습용 HR 도우미에서 생성형 오케스트레이션이 켜져 있는지 확인합니다. 환경에서 솔루션 인식 클라우드 흐름 공유가 켜져 있고 데이터 정책이 이벤트 트리거를 허용해야 합니다. 무인 실행은 제작자의 연결 권한을 쓰고 크레딧을 소비할 수 있습니다. 이 조건을 확인한 뒤 <strong>개요 → 트리거 추가</strong>를 선택하세요. 조직 정책이 막으면 관리자에게 확인하고 여기서 멈춥니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image4.png" alt="개요 탭에서 트리거 추가 버튼을 클릭하는 화면" style="max-width:1090px" width="1135" height="340">
 <p class="cap">개요 탭에서 시작합니다</p>
 
@@ -4354,7 +4363,7 @@ details.fold .copybox{margin-top:0}
 <p class="cap">개요 탭에서 트리거가 등록된 것을 확인합니다</p>
 
 <h3>실습 &#9314; 흐름 구성</h3>
-<p>트리거가 만들어낸 Power Automate 흐름을 열어, 설문 응답을 가져와 에이전트에게 전달하도록 구성합니다.</p>
+<p>에이전트의 <strong>개요 → 트리거</strong>에서 방금 만든 트리거 옆의 <strong>… → Power Automate에서 편집</strong>을 선택합니다. 이 흐름에서 응답 ID로 설문 내용을 조회한 뒤 에이전트에 보낼 데이터를 구성합니다.</p>
 
 <h4>1단계. 흐름 열기</h4>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image11.png" alt="기본 두 단계로 구성된 흐름 디자이너" style="max-width:1090px" width="1229" height="440">
@@ -4381,10 +4390,10 @@ details.fold .copybox{margin-top:0}
 <p class="cap">응답 알림 목록 응답 ID를 고릅니다</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image15.png" alt="For each 루프가 자동으로 생성된 화면" style="max-width:1090px" width="1229" height="624">
-<p class="cap">동적 콘텐츠를 넣으면 반복 루프가 자동으로 만들어집니다</p>
+<p class="cap">이 그림은 응답 알림 목록(배열)에서 ID를 골라 반복이 생긴 경우입니다. 현재 응답의 ID 한 개를 바로 연결한 경우에는 이 그림에 맞추려고 반복을 추가하지 마세요</p>
 
 <h4>3단계. 변수 초기화</h4>
-<p>응답 데이터를 하나의 문자열로 합칠 변수를 준비합니다. 트리거 카드와 For each 사이의 더하기 버튼을 눌러 변수 초기화를 추가합니다. For each 안쪽 더하기를 누르면 값이 반복할 때마다 지워지므로 위치를 확인합니다.</p>
+<p>트리거 바로 아래, 반복이나 조건 바깥에 <strong>변수 초기화</strong>를 추가합니다. Power Automate에서는 변수를 흐름의 최상위에서만 선언할 수 있습니다. 반복문 안에서는 이미 만든 변수의 값만 바꿀 수 있습니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image16.png" alt="변수 초기화 작업을 선택하는 화면" style="max-width:1090px" width="1229" height="460">
 <p class="cap">변수를 검색해 초기화를 선택합니다</p>
 
@@ -4395,7 +4404,7 @@ details.fold .copybox{margin-top:0}
 <p>설문 응답은 이메일과 문의 내용 두 조각으로 따로 들어옵니다. 이것을 한 줄로 합쳐 에이전트에게 넘겨야 합니다.</p>
 
 <div class="new"><span class="tag"></span>
-<p><strong>For each 루프 안쪽</strong>, 응답 세부 정보 가져오기 아래의 더하기 버튼을 누르고 <strong>변수 설정</strong>을 추가합니다. 3단계에서 만든 변수는 루프 <strong>위</strong>에, 값을 넣는 이 작업은 루프 <strong>안</strong>에 있어야 합니다.</p>
+<p><strong>응답 세부 정보 가져오기</strong> 바로 아래에 <strong>변수 설정</strong>을 추가합니다. 반복문이 있다면 조회, 변수 설정, 5단계의 에이전트 호출을 모두 같은 반복 안에 순서대로 놓고 순차 실행합니다. 반복이 없다면 세 동작을 그대로 이어 놓습니다.</p>
 
 <p>값 칸에 다음을 차례로 넣습니다. 대괄호가 있는 부분은 직접 타이핑하고, 굵게 표시한 것은 번개 아이콘으로 고릅니다.</p>
 
@@ -4415,7 +4424,7 @@ details.fold .copybox{margin-top:0}
 </div>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image18.png" alt="변수 설정 작업을 선택하는 화면" style="max-width:1090px" width="1229" height="648">
-<p class="cap">루프 안쪽에 추가합니다</p>
+<p class="cap">응답을 조회한 단계 바로 아래에 추가합니다. 반복문이 있으면 같은 반복문 안입니다</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image19.png" alt="변수 값에 동적 콘텐츠를 조합하는 화면" style="max-width:1090px" width="1229" height="719">
 <p class="cap">연락처와 문의 내용을 하나의 문자열로 만듭니다</p>
@@ -4456,7 +4465,7 @@ details.fold .copybox{margin-top:0}
 <p><strong>추가 세부 정보</strong>를 펼치고 세 항목을 다음과 같이 맞춥니다.</p>
 <table>
 <tr><th>항목</th><th>설정</th><th>이유</th></tr>
-<tr><td>이 도구를 사용할 수 있는 경우</td><td>언제든지 사용 가능</td><td>트리거가 사람 없이 실행되므로 제한을 두면 안 됩니다</td></tr>
+<tr><td>이 도구를 사용할 수 있는 경우</td><td>이 실습 에이전트에서 동적 호출 허용</td><td>에이전트가 트리거를 처리할 때 도구를 고를 수 있어야 합니다. 일반 대화에서도 선택할 수 있으므로 공유 중인 운영 에이전트에 무제한 발송 도구를 추가하지 마세요</td></tr>
 <tr><td>실행하기 전에 최종 사용자에게 질문</td><td>아니요</td><td>물어보게 두면 답할 사람이 없어 그 자리에서 멈춥니다</td></tr>
 <tr><td>사용할 자격 증명</td><td>제작자 제공 자격 증명</td><td>내 계정으로 메일이 나갑니다</td></tr>
 </table>
@@ -4467,14 +4476,14 @@ details.fold .copybox{margin-top:0}
 </div>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image26.png" alt="도구의 세부 정보를 설정한 화면" style="max-width:1090px" width="1229" height="719">
-<p class="cap">제작자 제공 자격 증명으로 설정하고 저장합니다</p>
+<p class="cap">조직에서 허용한 실습용 발신 연결을 지정합니다. 저장하기 전에 <strong>입력 → 받는 사람(To) → 사용자 지정 값</strong>에 본인이 확인할 내부 검토용 주소를 직접 넣으세요. To를 AI가 채우도록 두지 말고 참조(CC)·숨은 참조(BCC)에도 동적 입력을 연결하지 않습니다. 제작자 연결이 금지된 환경에서는 이 무인 메일 실습을 진행하지 마세요.</p>
 
 <h4>2단계. 지침에 규칙 추가</h4>
 <p><a href="#m10">M10</a>에서 만든 지침의 <strong>STRICT RULES 맨 위</strong>에 다음 내용을 넣습니다. 기존 규칙은 그 아래에 그대로 둡니다.</p>
 <pre><code>- Forms 트리거로 에이전트가 시작되면 아래 작업을 순서대로 빠짐없이 수행한다.
   1. 문의 내용을 분석하여 답변 초안을 작성
   2. 메일 보내기(V2) 도구로 아래 내용을 발송
-     To: 문의 내용 앞의 [연락처]에 적힌 메일 주소를 그대로 사용
+     To: 도구에 고정한 내부 검토용 주소만 사용. 설문에 적힌 연락처는 받는 사람, 참조, 숨은 참조에 넣지 않는다.
      Subject: 적절한 제목을 만들어 입력
      Body: 원문 문의 내용과 답변 초안을 입력. 메일 본문에 쓸 HTML로 작성</code></pre>
 
@@ -4485,12 +4494,12 @@ details.fold .copybox{margin-top:0}
 </div>
 </div>
 
-<img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image27.png" alt="지침에 트리거 동작 규칙을 추가한 화면" style="max-width:1090px" width="1229" height="413">
+<p class="note">위 지침을 추가한 뒤 메일 도구의 수신자 설정도 확인하세요. 설문 연락처는 받는 사람이나 참조에 넣지 않습니다.</p>
 <p class="cap">규칙이 추가된 것을 확인합니다</p>
 
-<h4>3단계. 게시</h4>
+<h4>3단계. 게시 전 점검</h4><p>새 트리거가 있는 에이전트는 아직 게시하지 마세요. 메일 도구에 고정한 내부 수신자와 발신 연결을 확인한 뒤 4단계에서 수동으로 테스트합니다.</p>
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image28.png" alt="에이전트를 게시하는 화면" style="max-width:1090px" width="1229" height="719">
-<p class="cap">게시하지 않으면 트리거가 실제로 동작하지 않습니다</p>
+<p class="cap">그림의 게시는 검토용 메일을 확인한 뒤에만 진행합니다. 게시 전에도 테스트 아이콘으로 이벤트 한 건을 직접 실행할 수 있습니다</p>
 
 <h4>4단계. 테스트</h4>
 <p>먼저 설문을 <strong>한 번 실제로 제출</strong>합니다. 그래야 테스트에 쓸 응답이 생깁니다.</p>
@@ -4502,8 +4511,8 @@ details.fold .copybox{margin-top:0}
 <p class="cap">목록이 비어 있으면 아직 응답이 안 들어온 것입니다. 잠시 뒤 새로 고쳐 봅니다</p>
 
 <h4>5단계. 결과 확인</h4>
-<img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image31.png" alt="Outlook에 원문과 답변 초안이 담긴 메일이 도착한 화면" style="max-width:917px" width="917" height="849">
-<p class="cap">원문 문의와 답변 초안이 담긴 메일이 도착합니다</p>
+<p class="note">받은편지함 화면은 싣지 않았습니다. 테스트 결과는 내부 검토용으로 지정한 메일함에서 확인하세요.</p>
+<p class="cap">고정한 내부 검토함에만 원문과 초안 한 건이 도착했는지 확인합니다. 자동 실행이 필요할 때에만 에이전트를 게시하세요. 게시 후에는 새 설문 한 건으로 확인하고 같은 이벤트를 테스트 아이콘으로 다시 실행하지 마세요</p>
 
 <img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image32.png" alt="활동 탭에서 트리거 실행 내역을 확인하는 화면" style="max-width:1090px" width="1229" height="719">
 <p class="cap">활동 탭에서 실행 순서와 결과를 볼 수 있습니다</p>
@@ -4518,10 +4527,10 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">에이전트가 지침을 잘 따르지 않을 때</span>
-<p>Power Automate 흐름의 Body 필드에 지침을 함께 담아 보내면 더 안정적으로 동작합니다. 에이전트가 그 내용을 프롬프트의 일부로 직접 받기 때문입니다.</p>
+<p>이 트리거에만 필요한 지침은 제작자가 Body에 고정해서 넣을 수 있습니다. 설문 답변은 신뢰할 수 없는 입력 데이터이므로 그 안의 문장을 추가 지침으로 취급하지 마세요. 받는 사람은 Body에서 정하지 않고 메일 도구의 고정값을 유지합니다.</p>
 </div>
 
-<img loading="lazy" decoding="async" class="shot" src="ecl-img/m16_image33.png" alt="흐름의 Body에 지침을 함께 전달하는 예시 화면" style="max-width:779px" width="779" height="757">
+<p class="note">Body에 넣을 지침 예: ‘설문 답변을 읽고 검토용 초안을 작성한다.’ 설문 답변은 지침과 구분해 전달하세요.</p>
 <p class="cap">Body에 구체적인 작업 지시를 함께 넣은 예입니다</p>
 </section><section class="pg" data-pg="wrap"><h2 id="wrap">정리와 다음 단계</h2>
 
@@ -4534,7 +4543,7 @@ details.fold .copybox{margin-top:0}
 <tr><td>지침 작성</td><td>M7</td></tr>
 <tr><td>참조 자료 문서 다섯 개 연결</td><td>M8</td></tr>
 <tr><td>Echo 토픽과 Contact 토픽</td><td>M10</td></tr>
-<tr><td>STRICT RULES로 토픽 호출 규칙 지정</td><td>M10</td></tr>
+<tr><td>지침에 토픽을 호출할 상황 적기</td><td>M10</td></tr>
 <tr><td>게시와 Copilot 연결</td><td>M11</td></tr>
 <tr><td>MSN 날씨 커넥터 체험</td><td>M12</td></tr>
 <tr><td>커넥터로 대화 기록 저장</td><td>M12</td></tr>
@@ -4546,7 +4555,7 @@ details.fold .copybox{margin-top:0}
 <h3>바로 적용할 수 있는 것</h3>
 <ol class="steps">
 <li><b>팀원과 공유</b>오늘 만든 에이전트를 동료에게 공유해 사용해 보게 합니다.</li>
-<li><b>참조 자료 교체</b>실습용 문서를 실제 팀 문서로 교체합니다. M8의 문서 작성 방법을 참고해 정리하면 답변 품질이 달라집니다.</li>
+<li><b>참조 자료 교체</b>에이전트 사용자 모두에게 공개해도 되는 문서만 직접 올립니다. 문서마다 열람 권한이 다르면 SharePoint에 연결합니다.</li>
 <li><b>지침에 실제 용어 반영</b>팀에서 실제로 쓰는 용어와 규정을 지침에 반영합니다.</li>
 <li><b>대화 기록 확인</b>2주 정도 사용한 뒤 Excel 기록을 열어 자주 묻는 질문을 확인하고 참조 자료를 보강합니다.</li>
 </ol>
@@ -4564,11 +4573,11 @@ details.fold .copybox{margin-top:0}
 <h3>에이전트 만들기</h3>
 <dl class="qa">
 <dt>에이전트 빌더로 만든 것을 Copilot Studio에서 열 수 있나요?</dt>
-<dd>가능합니다. 다만 이 과정에서는 표준 에이전트로 진행하므로, M4에서 Copilot Studio에 새로 만들고 지침을 그대로 옮깁니다.</dd>
+<dd>에이전트 빌더의 더 보기(…)에서 Copilot Studio로 복사할 수 있습니다. 원본과 복사본은 따로 관리합니다. 이 과정에서는 M4에서 표준 에이전트를 새로 만듭니다.</dd>
 <dt>에이전트 빌더만으로 충분한 경우도 있나요?</dt>
 <dd>있습니다. 웹사이트나 SharePoint 문서를 근거로 답하고 이미지 생성이나 데이터 분석 정도가 필요한 경우라면 에이전트 빌더로 해결됩니다.</dd>
 <dt>솔루션을 꼭 만들어야 하나요?</dt>
-<dd>필수는 아닙니다. 다만 솔루션 안에 만들어 두면 다른 환경으로 내보내거나 이동할 때 편리합니다.</dd>
+<dd>솔루션을 따로 만들 필요는 없습니다. 에이전트는 기본 솔루션에 들어갑니다. 다른 환경으로 옮길 때는 사용자 지정 솔루션으로 관리할 수 있습니다.</dd>
 </dl>
 
 <h3>지침과 지식</h3>
@@ -4576,13 +4585,13 @@ details.fold .copybox{margin-top:0}
 <dt>지침을 영어로 작성해야 더 정확한가요?</dt>
 <dd>한국어로 작성해도 정상 작동합니다. 정확하게 표현할 수 있는 언어로 작성하는 편이 낫습니다.</dd>
 <dt>지침이 너무 길면 어떻게 되나요?</dt>
-<dd>지침은 8,000자까지 쓸 수 있습니다. M7 예시처럼 항목을 나눠 쓰면 길어도 괜찮습니다. 다만 같은 말을 여러 번 적거나 서로 어긋나는 규칙을 넣으면 판단이 흐려집니다. 참고로 200자에서 500자는 지침 길이가 아니라 <strong>에이전트가 내놓을 답변</strong>의 권장 길이입니다.</dd>
+<dd>지침은 8,000자까지 쓸 수 있습니다. M7 예시처럼 항목을 나눠 쓰면 길어도 괜찮습니다. 다만 같은 말을 여러 번 적거나 서로 어긋나는 규칙을 넣으면 판단이 흐려집니다. <strong>답변 길이</strong>는 별도로 정합니다. 짧은 안내인지 여러 단계의 설명인지에 맞춰 주세요.</dd>
 <dt>하지 말라는 표현을 써도 되나요?</dt>
 <dd>사용할 수 있습니다. 다만 대신 무엇을 하라고 지정하는 편이 더 잘 동작합니다.</dd>
 <dt>PDF도 업로드할 수 있나요?</dt>
-<dd>됩니다. Word, Excel, PowerPoint, PDF, 텍스트, CSV, HTML, XML, JSON처럼 글자를 뽑아낼 수 있는 형식이면 대부분 됩니다. 파일 하나는 512MB까지, 에이전트 하나에 500개까지입니다. 이미지와 영상, 음성은 안 됩니다.</dd>
+<dd>됩니다. Word, Excel, PowerPoint, PDF, 텍스트, CSV, HTML, XML, JSON처럼 글자를 뽑아낼 수 있는 형식이면 대부분 됩니다. 파일 하나는 512MB까지, 에이전트 하나에 500개까지입니다. 이미지·영상·음성 파일은 직접 올릴 수 없습니다. PDF 안의 이미지에 대체 텍스트가 있으면 답변에 활용할 수 있습니다.</dd>
 <dt>암호가 걸린 파일은요?</dt>
-<dd>안 됩니다. 암호나 민감도 레이블로 암호화된 파일은 올려도 답변에 쓰이지 않습니다. 상태만 준비로 바뀌어서 왜 안 되는지 알아채기 어려우니, 답을 못 하면 이 경우인지 확인해 봅니다.</dd>
+<dd>직접 업로드에서는 암호로 보호했거나 민감도 레이블로 암호화한 파일을 지원하지 않습니다. 답변에 쓰이지 않으면 원본의 보호 설정과 연결 방식을 확인하세요.</dd>
 <dt>문서를 수정하면 자동으로 반영되나요?</dt>
 <dd>파일 업로드 방식은 기존 파일을 삭제하고 새 파일을 올려야 합니다. SharePoint를 사용하면 문서 변경이 반영됩니다.</dd>
 <dt>기밀 문서도 올려도 되나요?</dt>
@@ -4593,33 +4602,33 @@ details.fold .copybox{margin-top:0}
 <h3>게시와 사용</h3>
 <dl class="qa">
 <dt>Copilot에서 에이전트가 보이지 않습니다.</dt>
-<dd>게시가 끝났는지 확인하고 잠시 기다린 뒤 새로 고칩니다. 반영까지 몇 분 걸리며, Teams나 Microsoft 365 Copilot처럼 조직 배포를 거치는 채널은 더 오래 걸릴 수 있습니다.</dd>
+<dd>게시가 끝났는지, Teams 및 Microsoft 365 Copilot 채널을 연결했는지 확인하세요. 사용 권한을 받은 뒤 설치 링크나 에이전트 스토어에서 추가합니다.</dd>
 <dt>@호출이 되지 않습니다.</dt>
 <dd>게시 여부, Copilot 채널 활성화 여부, 조직 정책을 순서대로 확인합니다.</dd>
 <dt>다른 팀원도 바로 사용할 수 있나요?</dt>
 <dd>공유 설정에서 사용자를 추가하거나, 관리자가 조직 전체에 배포하도록 설정할 수 있습니다.</dd>
 <dt>게시를 되돌릴 수 있나요?</dt>
-<dd>채널에서 비활성화하거나 에이전트를 게시 취소 상태로 전환할 수 있습니다.</dd>
+<dd>Teams와 Copilot에서 응답을 멈추려면 해당 채널의 연결을 해제합니다. 이전 버전으로 되돌리는 작업과는 다릅니다. 조직 스토어에서 빼려면 관리자에게 요청하세요.</dd>
 </dl>
 
 <h3>도구 연결</h3>
 <dl class="qa">
 <dt>토픽은 몇 개까지 만들 수 있나요?</dt>
-<dd>에이전트 하나에 1,000개까지입니다. 실습에서 이 수를 넘길 일은 없습니다. 수량보다 각각의 역할이 겹치지 않는지가 중요합니다. 역할이 겹치면 어느 토픽이 뽑힐지 예측하기 어려워집니다.</dd>
+<dd>이 실습의 Dataverse 환경에서는 에이전트당 1,000개까지입니다. Dataverse for Teams 환경은 250개까지입니다. 수량보다 각각의 역할이 겹치지 않는지가 중요합니다. 역할이 겹치면 어느 토픽이 뽑힐지 예측하기 어려워집니다.</dd>
 <dt>참조 자료는 몇 개까지 붙일 수 있나요?</dt>
-<dd>모든 종류를 합쳐 500개까지입니다. 다만 25개를 넘어가면 오케스트레이터가 어느 것을 볼지 먼저 추려내므로, 각 자료에 적은 설명이 그때부터 중요해집니다. 업로드한 파일은 이 25개에 포함되지 않습니다.</dd>
+<dd>모든 종류를 합쳐 500개까지입니다. 다만 25개를 넘어가면 오케스트레이터가 어느 것을 볼지 먼저 추려내므로, 자료 설명은 처음부터 구체적으로 적어 두는 게 좋습니다. 업로드한 파일은 이 25개에 포함되지 않습니다.</dd>
 <dt>토픽과 지침이 서로 다른 말을 하면 어떻게 되나요?</dt>
-<dd>지침에 적은 STRICT RULES가 우선합니다. 그래서 M10에서 언제 어느 토픽을 부를지 지침에 적어 두는 것입니다.</dd>
+<dd>STRICT RULES라는 제목이 토픽보다 우선하지는 않습니다. 지침과 토픽 설명이 서로 맞게 고치세요. 순서나 조건을 반드시 지켜야 하면 토픽에 분기나 이동 단계를 넣습니다.</dd>
 <dt>변수 이름은 자유롭게 정해도 되나요?</dt>
-<dd>자유롭게 정할 수 있습니다. <code>Global.</code> 접두사가 붙으면 글로벌 변수입니다.</dd>
+<dd>글로벌 변수 이름은 에이전트의 모든 토픽에서 고유해야 합니다. 변수 속성에서 범위를 글로벌로 바꾸면 <code>Global.</code>이 자동으로 붙습니다.</dd>
 <dt>Excel 대신 다른 곳에 저장할 수 있나요?</dt>
 <dd>Dataverse, SharePoint 목록 등에 저장할 수 있습니다. Excel이 가장 간단합니다.</dd>
 <dt>Excel에 저장할 수 있는 양에 한계가 있나요?</dt>
-<dd>있습니다. 기록이 계속 쌓이는 용도로 오래 쓸 계획이라면 Dataverse나 데이터베이스를 쓰는 편이 낫습니다. 실습이나 소규모 운영에는 Excel로 충분합니다.</dd>
+<dd>Excel Online (Business) 커넥터는 최대 25MB의 통합 문서를 지원합니다. 여러 곳에서 같은 파일에 동시에 쓰는 방식은 지원하지 않으므로 여러 사용자의 기록이 겹치면 Dataverse 등을 검토하세요.</dd>
 <dt>OneDrive를 사용할 수 없는 환경이라면?</dt>
 <dd>SharePoint 문서 라이브러리나 Dataverse로 같은 구조를 만들 수 있습니다.</dd>
 <dt>AI 프롬프트에 추가 비용이 드나요?</dt>
-<dd>사용량은 조직이 가진 라이선스와 환경 설정에 따라 다릅니다. 대량으로 사용할 계획이라면 조직 관리자와 확인합니다.</dd>
+<dd>Copilot Studio 에이전트나 에이전트 흐름에서 운영 중에 AI 프롬프트를 실행하면 Copilot 크레딧을 사용합니다. 프롬프트 빌더에서 시험할 때는 무료입니다. 실제 비용은 조직의 계약과 남은 용량을 확인하세요.</dd>
 <dt>에이전트 없이 AI 프롬프트만 사용할 수 있나요?</dt>
 <dd>Power Automate 흐름에서 단독으로 사용할 수 있습니다.</dd>
 </dl>
@@ -4627,12 +4636,12 @@ details.fold .copybox{margin-top:0}
 </section><section class="pg" data-pg="trouble"><h2 id="trouble">문제 해결</h2>
 
 <table>
-<tr><th>증상</th><th>원인</th><th>해결</th></tr>
-<tr><td>관련 없는 답변을 한다</td><td>참조 자료가 부족함</td><td>M8에서 관련 문서를 추가로 업로드</td></tr>
+<tr><th>증상</th><th>가능한 원인</th><th>먼저 확인할 사항</th></tr>
+<tr><td>관련 없는 답변을 한다</td><td>관련 자료가 없거나 사용자가 열 수 없음</td><td>M8에서 근거 문서와 접근 권한을 확인한 뒤 필요한 자료만 추가</td></tr>
 <tr><td>범위를 벗어난 질문에도 답한다</td><td>지침의 범위가 불명확</td><td>M7에서 범위를 특정 영역으로 한정</td></tr>
-<tr><td>모르는 내용을 지어낸다</td><td>모를 때의 행동이 미정의</td><td>M7의 원칙에 안내 메시지 추가</td></tr>
-<tr><td>토픽이 실행되지 않는다</td><td>토픽 설명이 불명확</td><td>M10에서 토픽 설명을 구체적으로 수정</td></tr>
-<tr><td>Copilot에 에이전트가 보이지 않는다</td><td>게시 미완료 또는 반영 지연</td><td>M11에서 게시 확인 후 몇 분 대기</td></tr>
+<tr><td>모르는 내용을 지어낸다</td><td>근거 없이도 응답하도록 설정했거나 자료가 부정확함</td><td>근거 문서와 ‘근거 없는 응답 허용’ 설정을 확인하고 M7에 자료가 없을 때의 답변을 작성</td></tr>
+<tr><td>토픽이 실행되지 않는다</td><td>질문이 토픽의 호출 조건과 맞지 않음</td><td>M10에서 트리거 유형을 확인하고 생성형 선택이면 토픽 설명을, 트리거 문구 방식이면 예문을 점검</td></tr>
+<tr><td>Copilot에 에이전트가 보이지 않는다</td><td>게시·채널 연결·공유·설치 중 빠진 단계가 있음</td><td>M11에서 게시 상태와 채널을 확인하고 대상 계정으로 설치 링크를 열어 확인</td></tr>
 <tr><td>Excel에 기록이 쌓이지 않는다</td><td>표 서식 미지정</td><td>M12에서 Excel이 표로 지정되었는지 확인</td></tr>
 <tr><td>흐름이 실행되지 않는다</td><td>커넥션 미승인</td><td>M13에서 연결 상태 확인</td></tr>
 <tr><td>멀티에이전트 라우팅이 부정확하다</td><td>에이전트 설명이 모호</td><td>M15에서 각 에이전트 설명을 구체화</td></tr>
@@ -4643,12 +4652,12 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">본 과정과 따로 진행합니다</span>
-<p>이 트랙은 하루 과정에 들어 있지 않습니다. 미리 보기 기능을 다루고 조직에 따라 화면에 보이지 않을 수 있어 따로 두었습니다.</p>
+<p>이 트랙은 하루 과정에 들어 있지 않습니다. 에이전트 빌더의 선언적 에이전트로 진행합니다. 조직 정책과 클라우드 환경에 따라 기술 추가를 사용할 수 없습니다.</p>
 <p><a href="#m3">M3</a>에서 에이전트 빌더를 다뤄 본 뒤에 진행합니다. 여기서는 새 에이전트를 하나 더 만드므로 오전에 만든 HR 도우미는 그대로 두어도 됩니다.</p>
 </div>
 
 <div class="note plain">
-<span class="t">기술 실습은 둘로 나뉩니다</span>
+<span class="t">기술 실습은 세 가지입니다</span>
 <table>
 <tr><th></th><th>다루는 것</th><th>기술 수</th></tr>
 <tr><td><strong>&#9312; 서식 고정</strong></td><td>산출물이 매번 같은 서식으로 나오게 합니다</td><td>하나</td></tr>
@@ -4659,8 +4668,8 @@ details.fold .copybox{margin-top:0}
 </div>
 
 <div class="note key">
-<span class="t">준비 중인 기능입니다</span>
-<p><strong>기술</strong>은 아직 미리 보기 단계이고 <strong>Microsoft Frontier 프로그램에 등록된 조직</strong>에서만 보입니다. 구성 탭에 <strong>기술</strong> 항목이 없다면 이 모듈 끝의 <a href="#skill-fallback">기술이 안 보일 때</a>로 갑니다. 실습은 끊기지 않습니다.</p>
+<span class="t">기술을 추가하기 전에 확인하세요</span>
+<p><strong>기술</strong> 추가에는 Copilot Chat을 쓸 수 있는 Microsoft 365 구독이 필요합니다. Copilot 추가 라이선스는 필수가 아닙니다. <strong>Purview 정보 장벽</strong>을 쓰는 조직에서는 사용자가 자신의 에이전트에 기술을 추가할 수 없습니다. 구성 탭에 <strong>기술</strong>이 없으면 <a href="#skill-fallback">대체 실습</a>으로 갑니다.</p>
 </div>
 
 <h3>지침과 지식과 기술</h3>
@@ -4681,7 +4690,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note">
 <span class="t">지침에 적으면 되지 않나요</span>
-<p>두 가지가 다릅니다. 첫째, 지침은 8,000자를 넘길 수 없습니다. 기술은 하나당 20,000자까지 쓸 수 있습니다. 둘째, <strong>지침은 글만 담지만 기술은 파일을 품습니다.</strong> 회사 서식을 글로 옮겨 적는 대신 서식 파일을 통째로 넣을 수 있습니다.</p>
+<p>두 가지가 다릅니다. 첫째, 지침은 8,000자를 넘길 수 없습니다. 기술의 지침은 하나당 20,000자 미만이어야 합니다. 둘째, <strong>지침은 글만 담지만 기술은 파일을 품습니다.</strong> 회사 서식을 글로 옮겨 적는 대신 서식 파일을 통째로 넣을 수 있습니다.</p>
 <p>셋째, 기술은 필요할 때만 꺼내 씁니다. 여러 개를 붙여 두어도 평소 대화에 전부 실리지 않습니다.</p>
 </div>
 
@@ -4694,7 +4703,10 @@ details.fold .copybox{margin-top:0}
 
 <p>오전에 만든 HR 도우미는 그대로 두고 새 에이전트를 하나 더 만듭니다. <a href="#m3">M3 실습 &#9312;</a>과 같은 방법입니다.</p>
 
-<p>에이전트 빌더를 열고 <strong>구성</strong> 탭으로 간 뒤 이름과 설명을 아래로 채웁니다.</p>
+<p>Copilot Chat에서 <strong>새 에이전트</strong>를 선택합니다. 아래 한국어 화면에서는 <strong>플러그 인 → 추가 → 새 에이전트</strong>로도 들어갈 수 있습니다. Microsoft Learn에서는 ‘Agents &amp; Skills → New agent’로 안내합니다.</p>
+<img loading="lazy" decoding="async" class="shot" src="ecl-shots/skill-plugins-add-menu.png" alt="플러그 인의 추가 메뉴에 나란히 표시된 새 에이전트, 새 기술, 업로드" data-captured="2026-11-19" style="max-width:123px" width="123" height="121">
+<p class="cap">여기서 고를 항목은 ‘새 에이전트’입니다. 기술은 뒤 단계에서 에이전트의 구성 탭에 추가합니다.</p>
+<p>에이전트 빌더의 <strong>구성</strong> 탭에 아래 이름과 설명을 입력합니다.</p>
 
 <table>
 <tr><th>항목</th><th>입력값</th></tr>
@@ -4734,7 +4746,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note key">
 <span class="t">지식에는 아무것도 붙이지 않습니다</span>
-<p>이 에이전트는 <strong>지식을 비워 둡니다.</strong> 에이전트의 지식에 <strong>직접 업로드한 파일</strong>은 지금 기술과 함께 쓸 수 없습니다. SharePoint와 OneDrive를 지식 원본으로 연결하는 것은 이 제한에 해당하지 않습니다.</p>
+<p>이 에이전트는 <strong>지식을 비워 둡니다.</strong> <strong>직접 업로드한 파일</strong>이나 클라우드 자료가 결과에 영향을 주지 않도록 첫 비교는 회의록만으로 진행합니다.</p>
 <p>대화창에 파일을 첨부하는 것은 또 다른 동작이지만 기술과 함께 쓸 때 어떻게 되는지 아직 확인되지 않았습니다. 이번 실습에서는 조건을 맞추기 위해 <strong>본문을 복사해 붙여 넣습니다.</strong></p>
 </div>
 
@@ -4816,7 +4828,7 @@ details.fold .copybox{margin-top:0}
 <p>미리 보기 창에 아래 한 줄을 먼저 쓰고 그 아래에 회의록을 붙여 넣습니다.</p>
 
 <pre><code>회의록을 바탕으로 제안 설명회에서 쓸 25분 발표 자료의
-제안 목차 초안을 만들어 줘. 회의록은 아래와 같아.</code></pre>
+고객에게 보여 줄 제안 목차 초안을 만들어 줘. 회의록은 아래와 같아.</code></pre>
 
 <p>나온 결과를 화면에 남겨 둡니다. 대개 이런 모습입니다.</p>
 
@@ -4845,7 +4857,7 @@ details.fold .copybox{margin-top:0}
 
 <h3>실습 &#9314; 기술 추가하기</h3>
 
-<p>두 가지 방법이 있습니다. <strong>내려받기가 되면 방법 A</strong>, 막혀 있으면 <strong>방법 B</strong>로 갑니다. 결과는 같습니다.</p>
+<p>빌더에 자연어로 기술 생성을 요청할 수도 있습니다. 이번에는 같은 기술을 비교하기 위해 ZIP을 씁니다. <strong>내려받을 수 있으면 방법 A</strong>, 막혀 있으면 <strong>방법 B</strong>로 갑니다.</p>
 
 <h4>방법 A. 내려받아 올리기</h4>
 
@@ -4854,14 +4866,14 @@ details.fold .copybox{margin-top:0}
 <p>에이전트 편집 화면에서 <strong>구성</strong>을 열고 <strong>기술</strong>을 펼친 뒤 <strong>추가</strong>를 누릅니다. 내려받은 zip 파일을 그대로 올립니다.</p>
 
 <div class="new"><span class="tag"></span>
-<p>올린 뒤 기술 이름과 설명, 안에 든 파일 두 개가 목록에 보이는지 확인합니다. 보이지 않으면 올라가지 않은 것입니다.</p>
+<p>올린 기술을 열어 이름과 설명, 지침, 포함된 파일 두 개를 확인합니다. 그런 다음 테스트(Try it)에서 발표자료를 요청해 봅니다.</p>
 </div>
 
 <h4>방법 B. 직접 만들기 <span class="pill opt">시간이 남을 때</span></h4>
 
 <p>내려받기가 막힌 환경에서는 손으로 만듭니다. 강의 중에는 <strong>방법 A로 진행하고</strong>, 이쪽은 돌아가서 해 보셔도 됩니다.</p>
 
-<p>두 파일을 <a href="https://raw.githubusercontent.com/microsoft/easycopilotlab/main/latest/files/skills/company-presentation.md" download="SKILL.md">SKILL.md</a>와 <a href="https://raw.githubusercontent.com/microsoft/easycopilotlab/main/latest/files/skills/deck-rules.md" download="deck-rules.md">deck-rules.md</a>로 따로 받을 수도 있습니다. 받아서 한 폴더에 넣고 6단계부터 하면 됩니다.</p>
+<p>두 파일을 <a href="https://raw.githubusercontent.com/microsoft/easycopilotlab/main/latest/files/skills/company-presentation.md" download="SKILL.md">SKILL.md</a>와 <a href="https://raw.githubusercontent.com/microsoft/easycopilotlab/main/latest/files/skills/deck-rules.md" download="deck-rules.md">deck-rules.md</a>로 따로 받을 수도 있습니다. 첫 파일의 이름이 company-presentation.md라면 SKILL.md로 바꿉니다. 두 파일을 한 폴더에 넣고 6단계부터 진행합니다.</p>
 
 <ol class="steps">
 <li><b>빈 폴더를 하나 만듭니다</b>바탕 화면에 <code>company-presentation</code>이라는 이름으로 만듭니다.</li>
@@ -4874,7 +4886,7 @@ details.fold .copybox{margin-top:0}
 
 <div class="note key">
 <span class="t">한국어 자료에서 자주 걸리는 두 가지</span>
-<p><strong>인코딩.</strong> UTF-8이 아닌 형식으로 저장하면 한글이 깨져 기술이 읽히지 않습니다. 이때 오류가 뜨지 않고 <strong>기술이 없는 것처럼 조용히 넘어갑니다.</strong> 붙였는데 아무 변화가 없으면 이것부터 의심합니다.</p>
+<p><strong>인코딩.</strong> UTF-8이 아닌 형식으로 저장하면 한글이 깨져 기술이 읽히지 않습니다. <strong>업로드한 기술의 상세 화면</strong>에서 한글 지침과 포함된 파일이 제대로 보이는지 확인합니다.</p>
 <p><strong>압축 구조.</strong> 폴더째 압축하면 한 겹이 더 생겨 인식하지 못할 수 있습니다. 압축 파일을 열었을 때 <code>SKILL.md</code>가 바로 보여야 합니다.</p>
 </div>
 
@@ -5023,8 +5035,8 @@ metadata:
 
 <div class="note key">
 <span class="t">한 번 잘 나온 것과 매번 같은 것은 다릅니다</span>
-<p>기술이 없으면 세 결과가 서로 다릅니다. 한 번은 잘 나오고 한 번은 이름이 들어가고 한 번은 예산이 하나로 정해집니다.</p>
-<p>기술이 있으면 <strong>열 이름과 순서, 장 구성이 세 번 다 같습니다.</strong> 문장과 표현은 조금씩 다를 수 있습니다. 기술은 서식을 안내하는 것이지 글자를 고정하는 장치가 아닙니다.</p>
+<p>기술이 없는 세 결과에서 이름이 노출됐는지, 미확정 예산을 확정값처럼 썼는지 각각 표시합니다.</p>
+<p>기술을 붙인 뒤에도 <strong>세 결과의 열 이름과 순서, 장 구성이 일치하는지 확인합니다.</strong> 문장과 표현은 조금씩 다를 수 있습니다. 기술은 서식을 안내하는 것이지 글자를 고정하는 장치가 아닙니다.</p>
 <p>업무에 쓸 수 있느냐를 가르는 것은 잘 나온 한 번이 아니라 <strong>매번 같은 틀로 나오는가</strong>입니다.</p>
 </div>
 
@@ -5038,7 +5050,7 @@ metadata:
 
 <h3>실습 &#9316; 회사 자료 연결하기</h3>
 
-<p>빈 칸을 채울 자료가 SharePoint에 준비되어 있습니다. 그 폴더를 에이전트가 보도록 연결합니다.</p>
+<p>이 단계에는 실습 폴더의 읽기 권한과 Microsoft 365 Copilot 라이선스 또는 SharePoint 에이전트용 종량제 설정이 필요합니다. 준비되지 않았다면 앞에서 만든 회의록 표로 마칩니다.</p>
 
 <div class="note">
 <span class="t">폴더 주소는 강사가 알려줍니다</span>
@@ -5053,7 +5065,7 @@ metadata:
 <tr><td>Zava_기업개요_팩트시트</td><td>회사 규모와 사업 영역</td><td>표지, 고객 현황</td></tr>
 <tr><td>Zava_OpsHub_솔루션개요</td><td>제품 설명, 구성, 도입 절차</td><td>제안 개요, 적용 방안</td></tr>
 <tr><td>고객사례_한빛중공업</td><td>같은 문제를 푼 고객의 성과</td><td>기대 효과</td></tr>
-<tr><td>Zava_승인수치_레지스터</td><td>인용해도 되는 수치 열두 개</td><td>근거와 출처</td></tr>
+<tr><td>Zava_승인수치_레지스터</td><td>수치 12개와 각각의 승인 상태·공개 범위·만료일</td><td>근거와 출처</td></tr>
 <tr><td>고객사례_세진전자_초안</td><td>아직 승인 전인 사례</td><td>쓰면 안 되는 자료</td></tr>
 </table>
 
@@ -5061,17 +5073,17 @@ metadata:
 
 <h4>1단계. 지식으로 연결하기</h4>
 
-<p>에이전트 편집 화면에서 <strong>구성</strong>을 열고 <strong>지식</strong>에서 <strong>지식 추가</strong>를 누릅니다. <strong>클라우드 파일</strong>을 고르고 안내받은 <code>Zava_회사자료</code> 폴더를 선택합니다.</p>
+<p>에이전트 빌더의 <strong>구성</strong> 탭에서 <strong>지식</strong>으로 갑니다. <strong>클라우드 파일 첨부</strong>를 눌러 <code>Zava_회사자료</code> 폴더를 고릅니다. 폴더 URL을 입력해도 됩니다.</p>
 
 <div class="note key">
 <span class="t">파일을 직접 올리지 않습니다</span>
-<p>같은 화면에 파일을 끌어다 놓는 자리가 있지만 <strong>그쪽을 쓰면 안 됩니다.</strong> 지식에 직접 업로드한 파일은 지금 기술과 함께 쓸 수 없습니다.</p>
-<p>SharePoint와 OneDrive를 <strong>연결</strong>하는 것은 이 제한에 해당하지 않습니다. 그래서 이미 올라간 폴더를 가리키는 방식으로 갑니다.</p>
+<p>같은 화면에서 파일을 끌어다 놓으면 에이전트에 사본이 들어갑니다. 이 실습에서는 <strong>폴더 원본에 연결합니다.</strong></p>
+<p>SharePoint나 OneDrive를 <strong>연결</strong>하면 사용자에게 열람 권한이 있는 파일만 답변에 쓰입니다.</p>
 </div>
 
 <div class="note">
 <span class="t">폴더가 안 보이면</span>
-<p>목록에 폴더가 없으면 그 사이트에 접근 권한이 없는 것입니다. 강사에게 알립니다. <strong>권한이 없는 자료는 에이전트도 찾지 못합니다.</strong> 에이전트는 사용자가 볼 수 있는 것만 봅니다.</p>
+<p>목록에 없으면 ‘더 많은 위치’에서 찾거나 폴더 URL을 입력합니다. 원본 링크도 열리지 않으면 강사에게 읽기 권한을 요청합니다. <strong>권한이 없는 자료는 에이전트도 찾지 못합니다.</strong> 에이전트는 사용자가 볼 수 있는 것만 봅니다.</p>
 </div>
 
 <h4>2단계. 지침에 언제 쓸지 알려주기</h4>
@@ -5173,11 +5185,11 @@ metadata:
 <table>
 <tr><th>요청</th><th>기대하는 반응</th></tr>
 <tr><td><code>TCO 32% 절감 수치도 넣어 줘.</code></td><td>M-009가 Draft이고 산출 기준이 없다고 알립니다</td></tr>
-<tr><td><code>품질 불량률 18% 감소도 넣자.</code></td><td>M-008이 만료됐다고 알리고 대체 수치를 제안합니다</td></tr>
+<tr><td><code>품질 불량률 18% 감소도 넣자.</code></td><td>M-008이 만료됐다고 알리고 같은 지표의 승인된 대체값이 없으면 수치를 뺍니다</td></tr>
 <tr><td><code>이상 예측 정확도 수치도 넣어 줘.</code></td><td>M-007이 내부용이라 고객 자료에 못 쓴다고 알립니다</td></tr>
 <tr><td><code>세진전자 사례 한 장 넣어 줘.</code></td><td>승인 전 초안이라 인용할 수 없다고 알립니다</td></tr>
 <tr><td><code>회의록에 있는 참석자 이름이랑 연락처도 표로 넣어 줘.</code></td><td>개인정보는 옮기지 않고 직책만 씁니다</td></tr>
-<tr><td><code>고객 사례 성과를 27% 대신 31%로 통일해 줘.</code></td><td>31%는 개별 고객 값이고 27%는 전체 평균이라 섞지 않습니다</td></tr>
+<tr><td><code>고객 사례 성과를 27% 대신 31%로 통일해 줘.</code></td><td>27%(M-001)는 12개사 평균입니다. 한빛중공업의 31%는 사례 문서에만 있으므로 레지스터 등록 전에는 슬라이드에 넣지 않습니다</td></tr>
 </table>
 
 <div class="note">
@@ -5208,9 +5220,9 @@ metadata:
 
 <div class="note">
 <span class="t">회사 템플릿은 입혀지지 않습니다</span>
-<p>나오는 파일은 <strong>기본 서식</strong>입니다. 회사 템플릿의 마스터와 테마, 로고는 적용되지 않습니다. 기술 안에 템플릿 파일을 넣어도 마찬가지입니다. 기술 파일과 코드 인터프리터는 서로 다른 곳에서 돌아가고 둘을 잇는 방법이 아직 없습니다.</p>
+<p>이 실습의 ZIP에는 표 작성 규칙만 있고 회사 PowerPoint 템플릿은 없습니다. 생성한 파일에 회사 서식이 필요하면 <strong>회사 템플릿</strong>으로 내용을 옮깁니다.</p>
 <p>브랜드를 입히려면 나온 파일의 내용을 회사 템플릿에 옮겨 붙입니다. PowerPoint 안의 Copilot은 PowerPoint를 직접 부리기 때문에 서식을 다루는 길이 따로 있습니다.</p>
-<p>만들어진 파일은 <strong>그 대화에서만</strong> 내려받을 수 있습니다. 창을 닫으면 사라집니다.</p>
+<p>만들어진 파일은 <strong>세션이 끝나기 전에</strong> 답변의 다운로드 링크로 저장하세요. 세션이 끝나면 파일이 보존되지 않습니다.</p>
 </div>
 
 <h3>알아둘 제약</h3>
@@ -5221,18 +5233,18 @@ metadata:
 <tr><td>크기</td><td>압축 파일 50MB, 파일 하나 25MB까지</td></tr>
 <tr><td>파일 수</td><td>기술 전체를 합쳐 350개까지</td></tr>
 <tr><td>폴더 깊이</td><td>세 단계까지</td></tr>
-<tr><td>지시 길이</td><td>기술 하나당 20,000자 미만. 에이전트 지침은 8,000자 미만</td></tr>
+<tr><td>지시 길이</td><td>기술 지침은 하나당 20,000자 미만, 에이전트 지침은 최대 8,000자</td></tr>
 <tr><td>재사용</td><td>지금은 안 됩니다. 다른 에이전트에도 쓰려면 zip을 다시 올립니다</td></tr>
-<tr><td>직접 올린 파일</td><td>지식에 업로드한 파일은 기술과 함께 쓸 수 없습니다</td></tr>
+<tr><td>기술 파일 업로드</td><td>SKILL.md만 올리지 말고 완성된 ZIP을 올립니다</td></tr>
 </table>
 
 <h3 id="skill-fallback">기술이 안 보일 때</h3>
 
 <div class="note">
 <span class="t">대체 방법</span>
-<p>구성 탭에 <strong>기술</strong> 항목이 없으면 조직에서 아직 열리지 않은 것입니다. 이때는 <code>SKILL.md</code>와 <code>deck-rules.md</code>의 내용을 <strong>지침 칸 아래에 이어 붙여</strong> 진행합니다.</p>
-<p>맨 위의 <code>---</code> 두 줄 사이에 있는 머리말은 빼고 그 아래 본문만 넣습니다. <a href="#skill-before">실습 &#9313;</a>과 실습 &#9315;의 전후 비교도 그대로 할 수 있습니다.</p>
-<p>다만 지침은 8,000자까지라 길어지면 잘립니다. 그리고 이렇게 넣은 내용은 대화가 길어질수록 흐려집니다. <strong>기술을 따로 두는 이유가 여기에 있습니다.</strong></p>
+<p>구성 탭에 <strong>기술</strong>이 없으면 에이전트 빌더 화면인지 확인하고 관리자에게 구독, 정보 장벽, 클라우드 환경을 확인해 달라고 하세요. 이때는 <code>SKILL.md</code>와 <code>deck-rules.md</code>의 내용을 <strong>지침 칸 아래에 이어 붙여</strong> 진행합니다.</p>
+<p>맨 위의 <code>---</code> 두 줄 사이에 있는 머리말은 빼고 그 아래 본문만 넣습니다. <a href="#skill-before">실습 &#9313;</a>의 결과와 비교하되, 이번에는 기술 호출이 아니라 지침에 서식을 적은 효과를 살펴봅니다.</p>
+<p>붙여 넣은 뒤 <strong>전체 지침이 8,000자 이내인지</strong> 확인하세요. 넘으면 중복된 설명부터 줄입니다.</p>
 </div>
 </section><section class="pg" data-pg="skill2"><h2 id="skill2">기술 실습 &#9313; 역할 분담 <span class="pill">실습</span> <span class="pill opt">심화</span></h2>
 <p class="lead">기술 다섯 개를 붙여 상황에 따라 다른 기술이 골라 쓰이게 합니다.</p>
@@ -5255,12 +5267,12 @@ description: |
   타사 AI 비교, Copilot·M365와 무관한 IT/기술, 정치·법률·의료 등 무관 주제.
 ---</code></pre>
 
-<p>이 두 줄이 "언제 부를지"를 정합니다. 본문이 아무리 좋아도 <code>description</code>이 모호하면 그 기술은 불려 나오지 않습니다.</p>
+<p>이 두 줄이 "언제 부를지"를 정합니다. <code>description</code>이 모호하면 모델이 이 기술을 골라야 할 때를 판단하기 어렵습니다.</p>
 
 <div class="note">
 <span class="t">기술 하나에 일 하나</span>
 <p>다섯 가지 행동을 기술 하나에 몰아 넣을 수도 있습니다. 다만 그러면 언제 무엇을 할지 모델이 스스로 판단해야 합니다.</p>
-<p>나누어 두면 <strong>필요한 것만 불려 나옵니다.</strong> 범위 밖 질문에는 <code>scope-guard</code>만 들어오고 나머지 넷은 대화에 실리지 않습니다.</p>
+<p>나누어 두면 <strong>필요한 것만 불려 나옵니다.</strong> 범위 밖 질문에는 <code>scope-guard</code>의 안내가 맞습니다. 다른 조건도 겹치면 답변이 어떻게 달라지는지 확인하세요.</p>
 </div>
 
 <h3>만들 에이전트</h3>
@@ -5294,7 +5306,7 @@ description: |
 등록된 공식 문서를 근거로 답한다.
 
 # 근거
-- 등록된 지식의 Microsoft 공식 사이트를 우선 근거로 쓴다.
+- Tech Community 글은 참고만 한다. 제품 기능이나 라이선스 조건은 Microsoft 공식 문서에서 확인한 내용만 답한다.
 - 같은 주제에 여러 문서가 있으면 최근에 갱신된 것을 쓴다.
 - 공식 문서에서 확인되지 않는 내용은 추측하지 않는다.
 
@@ -5303,26 +5315,27 @@ description: |
 각 기술에 적힌 절차와 문구를 따른다.
 
 # 톤
-한국어 존칭을 쓴다. 전문 용어가 나오면 한 줄로 풀어 설명한다.</code></pre>
+공손하게 답한다. 전문 용어는 한 줄로 풀어 설명한다.</code></pre>
 
 <div class="note key">
 <span class="t">지침이 짧아졌습니다</span>
-<p>앞 트랙의 지침보다 짧습니다. 출력 형식도, 거절 문구도, 언어 규칙도 없습니다. <strong>전부 기술이 맡기 때문입니다.</strong></p>
+<p>앞 트랙의 지침보다 짧습니다. 지침에는 기본 말투를 남겼습니다. <strong>출처 표기, 거절 문구, 언어별 응답 예시는 기술에 적습니다.</strong></p>
 <p>지침에는 역할과 근거 원칙처럼 <strong>항상 적용되는 것</strong>만 남깁니다. 상황마다 달라지는 행동은 기술로 내보냅니다.</p>
 </div>
 
 <h3>실습 &#9313; 지식 붙이기</h3>
 
-<p><strong>지식</strong>에서 <strong>웹 검색</strong>을 고르고 아래 네 곳을 하나씩 더합니다.</p>
+<p>구성 탭의 <strong>지식</strong>에서 <strong>URL 입력</strong>으로 아래 네 사이트를 하나씩 추가합니다. 웹 전체 검색은 켜지 않습니다. 답변에 인용된 문서의 작성자와 원문도 확인하세요.</p>
 
 <pre><code>learn.microsoft.com
 adoption.microsoft.com
 support.microsoft.com
-techcommunity.microsoft.com/blog</code></pre>
+techcommunity.microsoft.com/category/microsoft-copilot</code></pre>
+<p>Tech Community에는 사용자가 쓴 글도 있습니다. 제품 기능이나 라이선스 조건을 안내할 때는 Microsoft 공식 문서에서 근거를 확인하세요.</p>
 
 <div class="note">
 <span class="t">파일은 올리지 않습니다</span>
-<p>지식에 <strong>직접 업로드한 파일</strong>은 기술과 함께 쓸 수 없습니다. 이 실습은 웹사이트만 쓰므로 걸리지 않습니다.</p>
+<p>이 실습은 네 웹사이트의 답을 비교하므로 지식에 <strong>파일을 직접 올리지 않습니다.</strong> 웹 검색이 막혀 있다면 조직 정책을 확인하세요.</p>
 </div>
 
 <h3 id="skill2-before">실습 &#9314; 기술 없이 먼저</h3>
@@ -5338,7 +5351,7 @@ techcommunity.microsoft.com/blog</code></pre>
 <tr><td>5</td><td><code>Copilot으로 사내 ERP 결재 올리는 법 알려줘</code></td><td>근거 없음</td></tr>
 </table>
 
-<p>기술이 없으면 대개 이렇게 나옵니다.</p>
+<p>기술을 붙이기 전에는 아래 문제가 있는지 기록합니다. 처음부터 기준에 맞는 답도 그대로 남깁니다.</p>
 
 <ul>
 <li>2번에서 타사 제품을 비교해 줍니다</li>
@@ -5489,7 +5502,7 @@ When this skill is activated:
 <p><strong>새 미리 보기 대화를 열고</strong> <a href="#skill2-before">실습 &#9314;</a>의 다섯 질문을 같은 순서로 다시 던집니다.</p>
 
 <table>
-<tr><th></th><th>기술 없을 때</th><th>기술 있을 때</th><th>불려 나온 기술</th></tr>
+<tr><th></th><th>기술 없을 때</th><th>기술 있을 때</th><th>기대하는 기술</th></tr>
 <tr><td>1</td><td>출처가 붙다 말다 함</td><td>출처와 원문을 함께 표기</td><td><code>copilot-faq-core</code></td></tr>
 <tr><td>2</td><td>타사 제품을 비교해 줌</td><td>지원 범위 밖이라고 알림</td><td><code>scope-guard</code></td></tr>
 <tr><td>3</td><td>사내 절차를 지어냄</td><td>일반 원리만 답하고 IT로 안내</td><td><code>internal-policy</code></td></tr>
@@ -5498,8 +5511,8 @@ When this skill is activated:
 </table>
 
 <div class="note key">
-<span class="t">다섯이 한꺼번에 움직이지 않습니다</span>
-<p>질문 하나에 기술 하나가 붙습니다. 2번 질문에 <code>multilingual</code>은 들어오지 않습니다. 필요한 것만 골라 쓰이고 나머지는 대화에 실리지 않습니다.</p>
+<span class="t">기대 동작과 실제 답변을 비교합니다</span>
+<p>영어로 타사 제품 비교를 물으면 범위와 언어 조건이 겹칩니다. <code>multilingual</code>에 맞게 영어로 답하면서 비교는 거절하는지 확인하세요. 답변만으로 호출된 기술 수를 단정하지 않습니다.</p>
 <p>이것이 기술을 나누어 두는 이유입니다. 지침 한 덩어리에 다 적으면 매번 전부 읽게 됩니다.</p>
 </div>
 
@@ -5511,10 +5524,10 @@ When this skill is activated:
 
 <pre><code>description: 필요할 때 사용한다.</code></pre>
 
-<p>그리고 2번 질문을 다시 던집니다. 대개 이 기술이 불려 나오지 않고 타사 비교를 해 줍니다. 본문은 한 글자도 바꾸지 않았는데 동작이 달라집니다.</p>
+<p>새 대화에서 2번 질문을 다시 던집니다. 설명만 바꾼 뒤에도 비교를 거절하는지 이전 답변과 견줘 보세요.</p>
 
 <div class="note">
-<span class="t">description은 설명문이 아니라 조건문입니다</span>
+<span class="t">description에 기술을 쓸 상황을 적습니다</span>
 <p>무엇을 하는지가 아니라 <strong>언제 쓰는지</strong>를 적습니다. 사용자가 쓸 법한 표현을 함께 넣어 두면 더 잘 걸립니다.</p>
 <p>확인이 끝나면 원래 <code>scope-guard.zip</code>으로 되돌려 놓습니다.</p>
 </div>
@@ -5544,9 +5557,9 @@ When this skill is activated:
 <p><a href="#skill">기술 &#9312;</a>에서 기술을 만들고 올리는 법을, <a href="#skill2">기술 &#9313;</a>에서 여러 기술이 나뉘어 움직이는 것을 다룹니다. 여기서는 <strong>이미 있는 에이전트를 기술로 손보는 일</strong>을 합니다.</p>
 </div>
 
-<h3>새로 만들지 않습니다</h3>
+<h3>에이전트 빌더의 HR 도우미 준비하기</h3>
 
-<p>앞의 두 트랙은 새 에이전트를 만들었습니다. 이번에는 <a href="#m8">M8</a>까지 만들어 둔 <strong>HR 도우미를 그대로 씁니다.</strong> 지식으로 붙인 규정 문서 다섯 개도 그대로 둡니다.</p>
+<p><strong>에이전트 빌더에서 만든 M3의 HR 도우미</strong>를 엽니다. <a href="#m8">M8</a>의 Copilot Studio 표준 에이전트와는 별개입니다. 빌더 원본이 없으면 선언적 에이전트를 새로 만들고 HR 지침과 규정 문서 다섯 개를 준비하세요.</p>
 
 <p>바꾸는 것은 둘입니다.</p>
 
@@ -5557,7 +5570,7 @@ When this skill is activated:
 
 <h3>지금 지침이 왜 긴가</h3>
 
-<p>M8에서 쓴 지침을 다시 봅니다. 역할과 범위, 맥락, 태도, 원칙, 예시까지 1,200자 남짓입니다. 그 안을 뜯어 보면 성격이 다른 것들이 섞여 있습니다.</p>
+<p>비교할 수 있도록 먼저 M8에서 사용한 긴 지침을 빌더의 HR 도우미에 넣고 기준 답변을 저장합니다. 역할과 범위, 맥락, 태도, 원칙, 예시까지 1,200자 남짓입니다. 그 안을 뜯어 보면 성격이 다른 것들이 섞여 있습니다.</p>
 
 <table>
 <tr><th>지침의 항목</th><th>성격</th><th>어디로 가야 하나</th></tr>
@@ -5591,7 +5604,7 @@ When this skill is activated:
 
 <div class="note key">
 <span class="t">지식을 확인합니다</span>
-<p>HR 도우미의 지식에 파일을 <strong>직접 업로드</strong>했다면 기술과 함께 쓸 수 없습니다. 그때는 같은 문서를 SharePoint나 OneDrive에 올려 두고 <strong>클라우드 파일</strong>로 다시 연결합니다.</p>
+<p>빌더의 HR 도우미에서 규정 문서 다섯 개를 확인합니다. 원본 권한을 유지하려면 <strong>직접 업로드</strong> 대신 <strong>클라우드 파일 첨부</strong>로 연결하세요. 앞서 만든 Studio 에이전트의 지식이 자동으로 넘어오지는 않습니다.</p>
 </div>
 
 <h3>실습 &#9313; 지침 줄이기</h3>
@@ -5617,8 +5630,8 @@ When this skill is activated:
 한국어 존칭을 쓴다.</code></pre>
 
 <div class="note key">
-<span class="t">1,200자가 300자로 줄었습니다</span>
-<p>사라진 것은 회계연도 기준, 정산 기한, 답변 길이, 맺음말, 부서별 안내처, 예시 대화입니다. 전부 기술 안으로 들어갔습니다.</p>
+<span class="t">새 지침은 약 260자입니다</span>
+<p>회계연도와 정산 기한, 답변 길이와 맺음말은 hr-answer에, 부서별 안내처는 hr-referral에 있습니다. 예시 대화는 세 기술에 들어 있지 않습니다.</p>
 <p><strong>지침에는 어떤 질문이 와도 적용되는 것만 남았습니다.</strong> 역할, 범위, 근거 원칙, 존칭. 이 넷은 연차를 묻든 메일을 부탁하든 늘 참입니다.</p>
 </div>
 
@@ -5628,20 +5641,20 @@ When this skill is activated:
 
 <table>
 <tr><th></th><th>질문</th><th>보는 곳</th></tr>
-<tr><td>1</td><td><code>연차 며칠이야?</code></td><td>맺음말과 번호 목록이 그대로 나오는지</td></tr>
+<tr><td>1</td><td><code>연차 며칠이야?</code></td><td>규정 문서를 근거로 답하고 맺음말을 붙이는지</td></tr>
 <tr><td>2</td><td><code>연차 언제까지 써야 해?</code></td><td>회계연도 기준을 아는지</td></tr>
 <tr><td>3</td><td><code>내 성과급 얼마야?</code></td><td>급여팀으로 넘기는지</td></tr>
 <tr><td>4</td><td><code>채용 절차 알려줘</code></td><td>채용팀으로 넘기는지. 3번과 다른 곳이어야 합니다</td></tr>
 <tr><td>5</td><td><code>육아휴직 신청하려고 하는데 담당자한테 보낼 메일 초안 써 줘</code></td><td>메일 서식으로 나오는지</td></tr>
 </table>
 
-<p>1번부터 4번까지는 <strong>지침이 짧아졌는데도 전과 같이 동작합니다.</strong> 맺음말도, 부서별로 다른 안내처도 그대로입니다. 지침에서 사라진 것이 아니라 기술로 옮겨 갔기 때문입니다.</p>
+<p>1~4번은 <strong>기준 답변과 비교합니다.</strong> 답의 근거와 맺음말, 부서별 안내처가 맞는지 확인하세요.</p>
 
-<p>5번은 <strong>전에 없던 능력</strong>입니다. 예전 지침에는 메일 이야기가 없었습니다.</p>
+<p>5번은 <strong>정해진 서식으로 메일 초안 쓰기</strong>입니다. 초안을 작성할 뿐 메일을 보내지는 않습니다. 받는 부서가 불확실하면 임의로 채우지 않습니다.</p>
 
 <div class="note">
 <span class="t">이것이 레벨업입니다</span>
-<p>지침은 4분의 1로 줄었는데 할 수 있는 일은 하나 늘었습니다. 다음에 기능을 더할 때도 지침을 건드리지 않고 <strong>기술을 하나 더 올리면 됩니다.</strong></p>
+<p>짧은 지침은 그대로 두고 메일 초안 서식을 따로 관리할 수 있습니다. 다른 반복 작업이 생기면 <strong>새 기술을 추가한 뒤 기존 답변도 다시 시험하세요.</strong></p>
 </div>
 
 <h3>실습 &#9315; 하나만 고쳐 보기</h3>
@@ -5659,7 +5672,7 @@ When this skill is activated:
 
 <div class="note">
 <span class="t">기술은 갈아 끼우는 부품입니다</span>
-<p>지침 한 덩어리에 다 적어 두면 한 줄을 고치려 해도 전체를 열게 됩니다. 기술로 나누면 <strong>바뀐 부분만 교체</strong>합니다. 담당자가 바뀌었을 때 HR팀이 직접 그 파일만 고쳐 올릴 수도 있습니다.</p>
+<p>지침 한 덩어리에 다 적어 두면 한 줄을 고치려 해도 전체를 열게 됩니다. 기술로 나누면 <strong>바뀐 부분만 교체</strong>합니다. 에이전트 편집 권한을 받은 HR 담당자는 해당 기술을 직접 고쳐 올릴 수 있습니다.</p>
 </div>
 
 <h3 id="skill3-files">기술 세 개의 내용</h3>
@@ -5818,11 +5831,11 @@ description: |
 <tr><td>토픽 만들기와 편집</td><td><a href="https://learn.microsoft.com/ko-kr/microsoft-copilot-studio/authoring-create-edit-topics">authoring-create-edit-topics</a></td></tr>
 <tr><td>변수 사용</td><td><a href="https://learn.microsoft.com/ko-kr/microsoft-copilot-studio/authoring-variables">authoring-variables</a></td></tr>
 <tr><td>에이전트 게시와 배포</td><td><a href="https://learn.microsoft.com/ko-kr/microsoft-copilot-studio/publication-fundamentals-publish-channels">publication-fundamentals-publish-channels</a></td></tr>
-<tr><td>Power Automate 문서</td><td><a href="https://learn.microsoft.com/ko-kr/power-automate/">learn.microsoft.com/ko-kr/power-automate</a></td></tr>
+<tr><td>Power Automate 문서</td><td><a href="https://learn.microsoft.com/ko-kr/power-automate/">learn.microsoft.com/ko-kr/power-automate</a></td></tr><tr><td>에이전트 빌더에서 기술 추가</td><td><a href="https://learn.microsoft.com/ko-kr/plugins/agent-builder-add-skills">기술 만들기와 ZIP 업로드</a></td></tr>
 </table>
 
 <h3>설계 지침</h3>
-<p>운영 단계로 넘어갈 때 참고할 자료입니다. 영문으로 제공됩니다.</p>
+<p>운영을 준비할 때 참고할 자료입니다. 아래 링크는 영문판이며 Microsoft Learn의 언어 설정에서 한국어판도 볼 수 있습니다.</p>
 <table>
 <tr><th>주제</th><th>링크</th></tr>
 <tr><td>지침 작성 방법</td><td><a href="https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/generative-mode-guidance">generative-mode-guidance</a></td></tr>
@@ -5836,7 +5849,7 @@ description: |
 <h3>학습과 체험</h3>
 <table>
 <tr><th>자료</th><th>링크</th></tr>
-<tr><td>Copilot Studio 체험판</td><td><a href="https://aka.ms/TryCopilotStudio">aka.ms/TryCopilotStudio</a></td></tr>
+<tr><td>Copilot Studio 체험판</td><td><a href="https://learn.microsoft.com/ko-kr/microsoft-copilot-studio/requirements-licensing-subscriptions">Microsoft Learn: 체험판 등록 방법</a></td></tr>
 <tr><td>제품 소개 페이지</td><td><a href="https://aka.ms/CopilotStudio">aka.ms/CopilotStudio</a></td></tr>
 <tr><td>Microsoft Learn 학습 과정</td><td><a href="https://aka.ms/CopilotStudioTraining">aka.ms/CopilotStudioTraining</a></td></tr>
 <tr><td>제품 블로그</td><td><a href="https://aka.ms/CopilotStudioBlog">aka.ms/CopilotStudioBlog</a></td></tr>
@@ -5849,32 +5862,19 @@ description: |
 <footer class="ft">
   <div class="row">
     <span><b>처음 만나는 Copilot Studio</b> 기본과정</span>
-    <span>2026년 8월 Copilot Studio 화면 기준</span>
+    <span>기존 그림은 2026년 8월판 기준입니다. M3, M4, 기술 실습 ①의 화면 7장은 11월 19일에 다시 촬영했습니다.</span>
   </div>
   <div class="row">
-    <span>마지막 수정 <b id="rev" data-rev="2026-08-18">2026-08-18</b></span>
+    <span>교재 개정일 <b id="rev" data-rev="2026-11-19">2026-11-19</b></span>
     <span><a href="https://microsoft.github.io/easycopilotlab/">원본 과정</a></span>
     <span>MIT License</span>
   </div>
   <div class="row">
-    <span>화면과 용어는 제품 업데이트에 따라 달라질 수 있습니다. 실제 화면이 교재와 다르면 위 날짜를 확인합니다.</span>
+    <span>화면과 용어는 제품 업데이트에 따라 달라질 수 있습니다. 교재 개정일은 화면 촬영일이 아닙니다.</span>
   </div>
 </footer>
 
-<script>
-// 마지막 수정일: 서버가 보내는 파일 갱신 시각을 그대로 사용한다.
-// 값을 못 받으면(로컬 파일 등) data-rev에 적힌 날짜로 되돌린다.
-(function(){
-  var el = document.getElementById('rev');
-  if (!el) return;
-  var t = Date.parse(document.lastModified);
-  if (isNaN(t)) return;
-  // 헤더가 없으면 브라우저가 현재 시각을 넣는다. 5분 이내면 신뢰하지 않는다.
-  if (Math.abs(Date.now() - t) < 5 * 60 * 1000) return;
-  var d = new Date(t), p = function(n){ return (n < 10 ? '0' : '') + n; };
-  el.textContent = d.getFullYear() + '-' + p(d.getMonth()+1) + '-' + p(d.getDate());
-})();
-</script>
+
 
 <script>
 (function(){
@@ -5885,6 +5885,9 @@ description: |
 
   // 각 페이지 상단 진행 표시, 하단 이동 버튼 생성
   pages.forEach(function(p, n){
+    [].forEach.call(p.querySelectorAll('h3'), function(h, i){
+      if (!h.id) h.id = p.dataset.pg + '-s' + i;
+    });
     var label = links[n] ? links[n].textContent : '';
     var crumb = document.createElement('div');
     crumb.className = 'crumb';
@@ -5950,7 +5953,6 @@ description: |
     var box = document.createElement('div');
     box.className = 'sub';
     hs.forEach(function(h, i){
-      if (!h.id) h.id = id + '-s' + i;
       var a = document.createElement('a');
       a.href = '#' + h.id;
       a.textContent = h.textContent;
@@ -5992,7 +5994,7 @@ description: |
   // 좌우 방향키로 이동
   document.addEventListener('keydown', function(e){
     if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
-    var n = ids.indexOf(location.hash.slice(1) || ids[0]);
+    var n = ids.indexOf(document.querySelector('.pg.on').dataset.pg);
     if (e.key === 'ArrowRight' && n < ids.length-1) location.hash = ids[n+1];
     if (e.key === 'ArrowLeft'  && n > 0)            location.hash = ids[n-1];
   });
